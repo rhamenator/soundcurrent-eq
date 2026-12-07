@@ -689,6 +689,10 @@ Do you want to delete it anyway?</source>
       <translation>Выберите название, которое не принадлежит встроенному пресету.</translation>
     </message>
     <message>
+      <source>Choose a playback source</source>
+      <translation>Выберите источник воспроизведения</translation>
+    </message>
+    <message>
       <source>Choose one audio setup action.</source>
       <translation>Выберите только одно действие настройки аудио.</translation>
       <extracomment>Exactly one helper action switch must be selected; this is action validation, not an audio-device choice.</extracomment>
@@ -1693,6 +1697,10 @@ Do you want to delete it anyway?</source>
       <translation>Сохранить текущие настройки EQ</translation>
     </message>
     <message>
+      <source>Kept the previous playback source.</source>
+      <translation>Сохранён предыдущий источник воспроизведения.</translation>
+    </message>
+    <message>
       <source>Known component responses</source>
       <translation>Известные характеристики компонентов</translation>
     </message>
@@ -2244,6 +2252,14 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Playback monitor</source>
       <translation>Монитор воспроизведения</translation>
+    </message>
+    <message>
+      <source>Playback source</source>
+      <translation>Источник воспроизведения</translation>
+    </message>
+    <message>
+      <source>Playback source device</source>
+      <translation>Устройство источника воспроизведения</translation>
     </message>
     <message>
       <source>Playing a logarithmic sweep from 20 Hz to 25 kHz</source>
@@ -3465,6 +3481,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Waveform</source>
       <translation>Форма волны</translation>
+    </message>
+    <message>
+      <source>Where Windows sends sound for processing: SoundCurrent Audio or another virtual audio driver. It must use 48 kHz and is hidden from the output list while selected.</source>
+      <translation>Куда Windows отправляет звук для обработки: SoundCurrent Audio или другой виртуальный аудиодрайвер. Он должен работать на 48 kHz и скрывается из списка выходов, пока выбран.</translation>
     </message>
     <message>
       <source>White noise</source>
