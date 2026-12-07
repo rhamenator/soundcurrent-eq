@@ -4558,9 +4558,9 @@ private:
 
 // Printed before any Qt or audio start-up, so `soundcurrent-eq --help` works from a terminal without a display and never launches the window.
 static int printCommandLineHelp(bool versionOnly) {
-    if (versionOnly) { std::printf("SoundCurrent EQ %s\n", SOUNDCURRENT_VERSION); return 0; }
+    if (versionOnly) { std::printf("SoundCurrent EQ %s%s\n", SOUNDCURRENT_VERSION, qPrintable(soundcurrent::commitSuffix())); return 0; }
     std::printf(
-        "SoundCurrent EQ %s\n"
+        "SoundCurrent EQ %s%s\n"
         "Equalizer and analysis for your system audio.\n\n"
         "Usage: soundcurrent-eq [options]\n\n"
         "Options:\n"
@@ -4575,7 +4575,7 @@ static int printCommandLineHelp(bool versionOnly) {
         "                      (read-only; used to record documentation videos).\n\n"
         "Developer tests: --ui-self-test and --localization-ui-test (no audio devices are changed);\n"
         "--self-test and --mic-self-test briefly create audio devices.\n",
-        SOUNDCURRENT_VERSION);
+        SOUNDCURRENT_VERSION, qPrintable(soundcurrent::commitSuffix()));
     return 0;
 }
 
