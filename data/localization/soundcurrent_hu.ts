@@ -689,6 +689,10 @@ Mindenképp törölni szeretné?</translation>
       <translation>Válasszon olyan nevet, amely nem egy beépített előbeállítás neve.</translation>
     </message>
     <message>
+      <source>Choose a playback source</source>
+      <translation>Válasszon lejátszási forrást</translation>
+    </message>
+    <message>
       <source>Choose one audio setup action.</source>
       <translation>Válasszon pontosan egy hangbeállítási műveletet.</translation>
       <extracomment>Exactly one helper action switch must be selected; this is action validation, not an audio-device choice.</extracomment>
@@ -1004,6 +1008,18 @@ Mindenképp törölni szeretné?</translation>
       <source>Display sensitivity</source>
       <translation>Kijelzés érzékenysége</translation>
       <extracomment>Displayed dynamic range in dB. Does not change hardware microphone gain.</extracomment>
+    </message>
+    <message>
+      <source>Downloading update %1…</source>
+      <translation>A(z) %1 frissítés letöltése…</translation>
+    </message>
+    <message>
+      <source>Downloading update %1… %2%</source>
+      <translation>A(z) %1 frissítés letöltése… %2%</translation>
+    </message>
+    <message>
+      <source>Downloads the installer from this app's GitHub release, checks the release's signature and SHA-256 checksums, then asks before installing.</source>
+      <translation>Letölti a telepítőt az alkalmazás GitHub-kiadásából, ellenőrzi a kiadás aláírását és az SHA-256 ellenőrzőösszegeket, majd telepítés előtt rákérdez.</translation>
     </message>
     <message>
       <source>Drag curve points or tune the selected band below.</source>
@@ -1547,6 +1563,10 @@ Mindenképp törölni szeretné?</translation>
       <translation>Telepítse a Windows hangútját a hangillesztőprogram beállításával, majd nyissa meg újra az alkalmazást.</translation>
     </message>
     <message>
+      <source>Install update</source>
+      <translation>Frissítés telepítése</translation>
+    </message>
+    <message>
       <source>Installed version: %1</source>
       <translation>Telepített verzió: %1</translation>
     </message>
@@ -1691,6 +1711,10 @@ Mindenképp törölni szeretné?</translation>
     <message>
       <source>Keep current EQ</source>
       <translation>Jelenlegi EQ megtartása</translation>
+    </message>
+    <message>
+      <source>Kept the previous playback source.</source>
+      <translation>Az előző lejátszási forrás megmaradt.</translation>
     </message>
     <message>
       <source>Known component responses</source>
@@ -2246,6 +2270,14 @@ Mindenképp törölni szeretné?</translation>
       <translation>Lejátszásfigyelő</translation>
     </message>
     <message>
+      <source>Playback source</source>
+      <translation>Lejátszási forrás</translation>
+    </message>
+    <message>
+      <source>Playback source device</source>
+      <translation>Lejátszási forráseszköz</translation>
+    </message>
+    <message>
       <source>Playing a logarithmic sweep from 20 Hz to 25 kHz</source>
       <translation>Logaritmikus söprés lejátszása 20 Hz és 25 kHz között</translation>
       <extracomment>Calibration worker progress while playing a logarithmic frequency sweep. Preserve the physical 20 Hz and 25 kHz bounds; do not change synthesis or sample rate.</extracomment>
@@ -2364,6 +2396,10 @@ Mindenképp törölni szeretné?</translation>
     <message>
       <source>Published update %1 is available. Open release downloads, then install over this version and reopen.</source>
       <translation>Elérhető a(z) %1 közzétett frissítés. Nyissa meg a kiadásletöltéseket, telepítse erre a verzióra, majd nyissa meg újra.</translation>
+    </message>
+    <message>
+      <source>Published update %1 is available. Use Install update to download, verify and install it.</source>
+      <translation>Elérhető a közzétett %1 frissítés. A Frissítés telepítése gombbal letöltheti, ellenőrizheti és telepítheti.</translation>
     </message>
     <message>
       <source>Punchy Bass</source>
@@ -3138,6 +3174,18 @@ Mindenképp törölni szeretné?</translation>
       <translation>Az egyéni könyvtár legfeljebb 256 profilt tárolhat.</translation>
     </message>
     <message>
+      <source>The downloaded installer changed after it was verified. Nothing was installed.</source>
+      <translation>A letöltött telepítő az ellenőrzés után megváltozott. Semmi sem lett telepítve.</translation>
+    </message>
+    <message>
+      <source>The downloaded installer does not match the release's published checksum and was deleted. Nothing was installed.</source>
+      <translation>A letöltött telepítő nem felel meg a kiadás közzétett ellenőrzőösszegének, ezért törölve lett. Semmi sem lett telepítve.</translation>
+    </message>
+    <message>
+      <source>The downloaded installer has an invalid digital signature and was deleted. Nothing was installed.</source>
+      <translation>A letöltött telepítő digitális aláírása érvénytelen, ezért törölve lett. Semmi sem lett telepítve.</translation>
+    </message>
+    <message>
       <source>The driver manager is not signed. Install a signed SoundCurrent release.</source>
       <translation>Az illesztőprogram-kezelő nincs aláírva. Telepítse a SoundCurrent aláírt kiadását.</translation>
     </message>
@@ -3150,6 +3198,10 @@ Mindenképp törölni szeretné?</translation>
       <translation>A hiányos VB-CABLE-telepítést eltávolították. Indítsa újra a Windowst, nyissa meg újra a %1 lehetőséget, kattintson az Install Driver gombra, majd indítsa újra még egyszer.</translation>
     </message>
     <message>
+      <source>The installer could not be started. Open the update folder and run it after you quit.</source>
+      <translation>A telepítőt nem sikerült elindítani. Nyissa meg a frissítési mappát, és a kilépés után futtassa.</translation>
+    </message>
+    <message>
       <source>The route-preserving setup helper is missing.</source>
       <translation>Hiányzik a hangútvonalakat megőrző beállítási segédprogram.</translation>
       <extracomment>The installed executable that preserves prior default audio routing while launching driver setup is missing. Route refers to audio endpoints, not navigation/network routing.</extracomment>
@@ -3159,8 +3211,24 @@ Mindenképp törölni szeretné?</translation>
       <translation>Hiányzik a közösen használt illesztőprogram-kezelő. Javítsa az alkalmazás telepítését.</translation>
     </message>
     <message>
+      <source>The update could not be saved in the update folder. Nothing was installed.</source>
+      <translation>A frissítést nem sikerült menteni a frissítési mappába. Semmi sem lett telepítve.</translation>
+    </message>
+    <message>
+      <source>The update could not be verified because its published checksum is missing. Nothing was installed.</source>
+      <translation>A frissítést nem sikerült ellenőrizni, mert hiányzik a közzétett ellenőrzőösszeg. Semmi sem lett telepítve.</translation>
+    </message>
+    <message>
+      <source>The update download did not finish. Nothing was installed.</source>
+      <translation>A frissítés letöltése nem fejeződött be. Semmi sem lett telepítve.</translation>
+    </message>
+    <message>
       <source>The update response was invalid. No installer was opened.</source>
       <translation>A frissítési válasz érvénytelen volt. Nem nyílt meg telepítő.</translation>
+    </message>
+    <message>
+      <source>The update's release signature is missing or invalid. Nothing was installed.</source>
+      <translation>A frissítés kiadási aláírása hiányzik vagy érvénytelen. Semmi sem lett telepítve.</translation>
     </message>
     <message>
       <source>This imports measured RESPONSE, not already-inverted EQ gains. Confirm equipment type. Absolute SPL needs normalization before import.</source>
@@ -3316,8 +3384,20 @@ Mindenképp törölni szeretné?</translation>
       <extracomment>Button opening the official software-release downloads. Does not refresh audio data or install automatically.</extracomment>
     </message>
     <message>
+      <source>Update %1 is downloaded and verified: %2.</source>
+      <translation>A(z) %1 frissítés letöltve és ellenőrizve: %2.</translation>
+    </message>
+    <message>
       <source>Update %1 is downloaded: %2. Quit, install over the existing app, then reopen.</source>
       <translation>A(z) %1 frissítés letöltve: %2. Lépjen ki, telepítse a meglévő alkalmazásra, majd nyissa meg újra.</translation>
+    </message>
+    <message>
+      <source>Update %1 is signed with the SoundCurrent release key and matches its published checksums.
+
+%2 will quit and the installer will open. Install now?</source>
+      <translation>A(z) %1 frissítés a SoundCurrent kiadási kulcsával van aláírva, és megfelel a közzétett ellenőrzőösszegeknek.
+
+A(z) %2 kilép, és megnyílik a telepítő. Telepíti most?</translation>
     </message>
     <message>
       <source>Update download folder</source>
@@ -3465,6 +3545,10 @@ Mindenképp törölni szeretné?</translation>
     <message>
       <source>Waveform</source>
       <translation>Hullámforma</translation>
+    </message>
+    <message>
+      <source>Where Windows sends sound for processing: SoundCurrent Audio or another virtual audio driver. It must use 48 kHz and is hidden from the output list while selected.</source>
+      <translation>Ahová a Windows feldolgozásra küldi a hangot: SoundCurrent Audio vagy egy másik virtuális hangillesztő. 48 kHz-et kell használnia, és amíg ki van választva, rejtve marad a kimenetek listájában.</translation>
     </message>
     <message>
       <source>White noise</source>

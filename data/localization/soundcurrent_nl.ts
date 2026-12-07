@@ -689,6 +689,10 @@ Wilt u het toch verwijderen?</translation>
       <translation>Kies een naam die geen ingebouwde preset is.</translation>
     </message>
     <message>
+      <source>Choose a playback source</source>
+      <translation>Kies een afspeelbron</translation>
+    </message>
+    <message>
       <source>Choose one audio setup action.</source>
       <translation>Kies precies één actie voor audio-instellingen.</translation>
       <extracomment>Exactly one helper action switch must be selected; this is action validation, not an audio-device choice.</extracomment>
@@ -1004,6 +1008,18 @@ Wilt u het toch verwijderen?</translation>
       <source>Display sensitivity</source>
       <translation>Weergavegevoeligheid</translation>
       <extracomment>Displayed dynamic range in dB. Does not change hardware microphone gain.</extracomment>
+    </message>
+    <message>
+      <source>Downloading update %1…</source>
+      <translation>Update %1 downloaden…</translation>
+    </message>
+    <message>
+      <source>Downloading update %1… %2%</source>
+      <translation>Update %1 downloaden… %2%</translation>
+    </message>
+    <message>
+      <source>Downloads the installer from this app's GitHub release, checks the release's signature and SHA-256 checksums, then asks before installing.</source>
+      <translation>Downloadt het installatieprogramma uit de GitHub-release van deze app, controleert de handtekening van de release en de SHA-256-controlesommen en vraagt het vóór de installatie.</translation>
     </message>
     <message>
       <source>Drag curve points or tune the selected band below.</source>
@@ -1547,6 +1563,10 @@ Wilt u het toch verwijderen?</translation>
       <translation>Installeer de Windows-audioroute via de installatie van het audiostuurprogramma en open de app opnieuw.</translation>
     </message>
     <message>
+      <source>Install update</source>
+      <translation>Update installeren</translation>
+    </message>
+    <message>
       <source>Installed version: %1</source>
       <translation>Geïnstalleerde versie: %1</translation>
     </message>
@@ -1691,6 +1711,10 @@ Wilt u het toch verwijderen?</translation>
     <message>
       <source>Keep current EQ</source>
       <translation>Huidige EQ behouden</translation>
+    </message>
+    <message>
+      <source>Kept the previous playback source.</source>
+      <translation>De vorige afspeelbron is behouden.</translation>
     </message>
     <message>
       <source>Known component responses</source>
@@ -2246,6 +2270,14 @@ Wilt u het toch verwijderen?</translation>
       <translation>Afspeelmonitor</translation>
     </message>
     <message>
+      <source>Playback source</source>
+      <translation>Afspeelbron</translation>
+    </message>
+    <message>
+      <source>Playback source device</source>
+      <translation>Apparaat voor afspeelbron</translation>
+    </message>
+    <message>
       <source>Playing a logarithmic sweep from 20 Hz to 25 kHz</source>
       <translation>Logaritmische sweep van 20 Hz tot 25 kHz wordt afgespeeld</translation>
       <extracomment>Calibration worker progress while playing a logarithmic frequency sweep. Preserve the physical 20 Hz and 25 kHz bounds; do not change synthesis or sample rate.</extracomment>
@@ -2364,6 +2396,10 @@ Wilt u het toch verwijderen?</translation>
     <message>
       <source>Published update %1 is available. Open release downloads, then install over this version and reopen.</source>
       <translation>Gepubliceerde update %1 is beschikbaar. Open de versiedownloads, installeer over deze versie en open de app opnieuw.</translation>
+    </message>
+    <message>
+      <source>Published update %1 is available. Use Install update to download, verify and install it.</source>
+      <translation>De gepubliceerde update %1 is beschikbaar. Gebruik Update installeren om deze te downloaden, te controleren en te installeren.</translation>
     </message>
     <message>
       <source>Punchy Bass</source>
@@ -3138,6 +3174,18 @@ Wilt u het toch verwijderen?</translation>
       <translation>De aangepaste bibliotheek bevat maximaal 256 profielen.</translation>
     </message>
     <message>
+      <source>The downloaded installer changed after it was verified. Nothing was installed.</source>
+      <translation>Het gedownloade installatieprogramma is na de controle gewijzigd. Er is niets geïnstalleerd.</translation>
+    </message>
+    <message>
+      <source>The downloaded installer does not match the release's published checksum and was deleted. Nothing was installed.</source>
+      <translation>Het gedownloade installatieprogramma komt niet overeen met de gepubliceerde controlesom van de release en is verwijderd. Er is niets geïnstalleerd.</translation>
+    </message>
+    <message>
+      <source>The downloaded installer has an invalid digital signature and was deleted. Nothing was installed.</source>
+      <translation>Het gedownloade installatieprogramma heeft een ongeldige digitale handtekening en is verwijderd. Er is niets geïnstalleerd.</translation>
+    </message>
+    <message>
       <source>The driver manager is not signed. Install a signed SoundCurrent release.</source>
       <translation>De stuurprogrammabeheerder is niet ondertekend. Installeer een ondertekende versie van SoundCurrent.</translation>
     </message>
@@ -3150,6 +3198,10 @@ Wilt u het toch verwijderen?</translation>
       <translation>De onvolledige VB-CABLE-installatie is verwijderd. Start Windows opnieuw op, open %1 opnieuw, klik op Install Driver en start daarna nogmaals opnieuw op.</translation>
     </message>
     <message>
+      <source>The installer could not be started. Open the update folder and run it after you quit.</source>
+      <translation>Het installatieprogramma kon niet worden gestart. Open de updatemap en voer het uit nadat u de app hebt afgesloten.</translation>
+    </message>
+    <message>
       <source>The route-preserving setup helper is missing.</source>
       <translation>De installatiehulp die audioroutes behoudt ontbreekt.</translation>
       <extracomment>The installed executable that preserves prior default audio routing while launching driver setup is missing. Route refers to audio endpoints, not navigation/network routing.</extracomment>
@@ -3159,8 +3211,24 @@ Wilt u het toch verwijderen?</translation>
       <translation>De gedeelde stuurprogrammabeheerder ontbreekt. Herstel de installatie van de app.</translation>
     </message>
     <message>
+      <source>The update could not be saved in the update folder. Nothing was installed.</source>
+      <translation>De update kon niet worden opgeslagen in de updatemap. Er is niets geïnstalleerd.</translation>
+    </message>
+    <message>
+      <source>The update could not be verified because its published checksum is missing. Nothing was installed.</source>
+      <translation>De update kon niet worden gecontroleerd omdat de gepubliceerde controlesom ontbreekt. Er is niets geïnstalleerd.</translation>
+    </message>
+    <message>
+      <source>The update download did not finish. Nothing was installed.</source>
+      <translation>Het downloaden van de update is niet voltooid. Er is niets geïnstalleerd.</translation>
+    </message>
+    <message>
       <source>The update response was invalid. No installer was opened.</source>
       <translation>De updaterespons was ongeldig. Er is geen installatieprogramma geopend.</translation>
+    </message>
+    <message>
+      <source>The update's release signature is missing or invalid. Nothing was installed.</source>
+      <translation>De releasehandtekening van de update ontbreekt of is ongeldig. Er is niets geïnstalleerd.</translation>
     </message>
     <message>
       <source>This imports measured RESPONSE, not already-inverted EQ gains. Confirm equipment type. Absolute SPL needs normalization before import.</source>
@@ -3316,8 +3384,20 @@ Wilt u het toch verwijderen?</translation>
       <extracomment>Button opening the official software-release downloads. Does not refresh audio data or install automatically.</extracomment>
     </message>
     <message>
+      <source>Update %1 is downloaded and verified: %2.</source>
+      <translation>Update %1 is gedownload en gecontroleerd: %2.</translation>
+    </message>
+    <message>
       <source>Update %1 is downloaded: %2. Quit, install over the existing app, then reopen.</source>
       <translation>Update %1 is gedownload: %2. Sluit af, installeer over de bestaande app en open deze opnieuw.</translation>
+    </message>
+    <message>
+      <source>Update %1 is signed with the SoundCurrent release key and matches its published checksums.
+
+%2 will quit and the installer will open. Install now?</source>
+      <translation>Update %1 is ondertekend met de SoundCurrent-releasesleutel en komt overeen met de gepubliceerde controlesommen.
+
+%2 wordt afgesloten en het installatieprogramma wordt geopend. Nu installeren?</translation>
     </message>
     <message>
       <source>Update download folder</source>
@@ -3465,6 +3545,10 @@ Wilt u het toch verwijderen?</translation>
     <message>
       <source>Waveform</source>
       <translation>Golfvorm</translation>
+    </message>
+    <message>
+      <source>Where Windows sends sound for processing: SoundCurrent Audio or another virtual audio driver. It must use 48 kHz and is hidden from the output list while selected.</source>
+      <translation>Waar Windows geluid naartoe stuurt voor verwerking: SoundCurrent Audio of een ander virtueel audiostuurprogramma. Het moet 48 kHz gebruiken en wordt verborgen in de uitvoerlijst zolang het is geselecteerd.</translation>
     </message>
     <message>
       <source>White noise</source>

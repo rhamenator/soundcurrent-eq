@@ -689,6 +689,10 @@ Unataka kuifuta hata hivyo?</translation>
       <translation>Chagua jina ambalo si la mpangilio uliowekwa tayari ndani ya programu.</translation>
     </message>
     <message>
+      <source>Choose a playback source</source>
+      <translation>Chagua chanzo cha uchezaji</translation>
+    </message>
+    <message>
       <source>Choose one audio setup action.</source>
       <translation>Chagua kitendo kimoja tu cha kusanidi sauti.</translation>
       <extracomment>Exactly one helper action switch must be selected; this is action validation, not an audio-device choice.</extracomment>
@@ -1004,6 +1008,18 @@ Unataka kuifuta hata hivyo?</translation>
       <source>Display sensitivity</source>
       <translation>Unyeti wa mwonekano</translation>
       <extracomment>Displayed dynamic range in dB. Does not change hardware microphone gain.</extracomment>
+    </message>
+    <message>
+      <source>Downloading update %1…</source>
+      <translation>Inapakua sasisho %1…</translation>
+    </message>
+    <message>
+      <source>Downloading update %1… %2%</source>
+      <translation>Inapakua sasisho %1… %2%</translation>
+    </message>
+    <message>
+      <source>Downloads the installer from this app's GitHub release, checks the release's signature and SHA-256 checksums, then asks before installing.</source>
+      <translation>Hupakua kisakinishi kutoka toleo la GitHub la programu hii, hukagua sahihi ya toleo na checksum za SHA-256, kisha huuliza kabla ya kusakinisha.</translation>
     </message>
     <message>
       <source>Drag curve points or tune the selected band below.</source>
@@ -1547,6 +1563,10 @@ Unataka kuifuta hata hivyo?</translation>
       <translation>Sakinisha njia ya sauti ya Windows kupitia usanidi wa kiendeshi cha sauti, kisha ufungue programu tena.</translation>
     </message>
     <message>
+      <source>Install update</source>
+      <translation>Sakinisha sasisho</translation>
+    </message>
+    <message>
       <source>Installed version: %1</source>
       <translation>Toleo lililosakinishwa: %1</translation>
     </message>
@@ -1691,6 +1711,10 @@ Unataka kuifuta hata hivyo?</translation>
     <message>
       <source>Keep current EQ</source>
       <translation>Weka EQ ya sasa</translation>
+    </message>
+    <message>
+      <source>Kept the previous playback source.</source>
+      <translation>Chanzo cha awali cha uchezaji kimebakizwa.</translation>
     </message>
     <message>
       <source>Known component responses</source>
@@ -2246,6 +2270,14 @@ Unataka kuifuta hata hivyo?</translation>
       <translation>Kichunguzi cha uchezaji</translation>
     </message>
     <message>
+      <source>Playback source</source>
+      <translation>Chanzo cha uchezaji</translation>
+    </message>
+    <message>
+      <source>Playback source device</source>
+      <translation>Kifaa cha chanzo cha uchezaji</translation>
+    </message>
+    <message>
       <source>Playing a logarithmic sweep from 20 Hz to 25 kHz</source>
       <translation>Inacheza mfululizo wa masafa wa kilogarithimu kutoka 20 Hz hadi 25 kHz</translation>
       <extracomment>Calibration worker progress while playing a logarithmic frequency sweep. Preserve the physical 20 Hz and 25 kHz bounds; do not change synthesis or sample rate.</extracomment>
@@ -2364,6 +2396,10 @@ Unataka kuifuta hata hivyo?</translation>
     <message>
       <source>Published update %1 is available. Open release downloads, then install over this version and reopen.</source>
       <translation>Sasisho lililochapishwa %1 linapatikana. Fungua vipakuliwa vya matoleo, kisha usakinishe juu ya toleo hili na ufungue tena.</translation>
+    </message>
+    <message>
+      <source>Published update %1 is available. Use Install update to download, verify and install it.</source>
+      <translation>Sasisho lililochapishwa %1 linapatikana. Tumia Sakinisha sasisho kulipakua, kulithibitisha na kulisakinisha.</translation>
     </message>
     <message>
       <source>Punchy Bass</source>
@@ -3138,6 +3174,18 @@ Unataka kuifuta hata hivyo?</translation>
       <translation>Maktaba maalumu huhifadhi hadi wasifu 256.</translation>
     </message>
     <message>
+      <source>The downloaded installer changed after it was verified. Nothing was installed.</source>
+      <translation>Kisakinishi kilichopakuliwa kilibadilika baada ya kuthibitishwa. Hakuna kilichosakinishwa.</translation>
+    </message>
+    <message>
+      <source>The downloaded installer does not match the release's published checksum and was deleted. Nothing was installed.</source>
+      <translation>Kisakinishi kilichopakuliwa hakilingani na checksum iliyochapishwa ya toleo na kimefutwa. Hakuna kilichosakinishwa.</translation>
+    </message>
+    <message>
+      <source>The downloaded installer has an invalid digital signature and was deleted. Nothing was installed.</source>
+      <translation>Kisakinishi kilichopakuliwa kina sahihi ya dijitali isiyo halali na kimefutwa. Hakuna kilichosakinishwa.</translation>
+    </message>
+    <message>
       <source>The driver manager is not signed. Install a signed SoundCurrent release.</source>
       <translation>Kidhibiti cha viendeshi hakijatiwa sahihi. Sakinisha toleo la SoundCurrent lililotiwa sahihi.</translation>
     </message>
@@ -3150,6 +3198,10 @@ Unataka kuifuta hata hivyo?</translation>
       <translation>Usakinishaji wa VB-CABLE ambao haujakamilika umeondolewa. Anzisha Windows upya, fungua %1 tena, bofya Install Driver, kisha uanzishe upya mara nyingine.</translation>
     </message>
     <message>
+      <source>The installer could not be started. Open the update folder and run it after you quit.</source>
+      <translation>Kisakinishi hakikuweza kuanzishwa. Fungua folda ya masasisho na ukiendeshe baada ya kufunga programu.</translation>
+    </message>
+    <message>
       <source>The route-preserving setup helper is missing.</source>
       <translation>Programu saidizi ya usanidi inayohifadhi njia za sauti haipo.</translation>
       <extracomment>The installed executable that preserves prior default audio routing while launching driver setup is missing. Route refers to audio endpoints, not navigation/network routing.</extracomment>
@@ -3159,8 +3211,24 @@ Unataka kuifuta hata hivyo?</translation>
       <translation>Kidhibiti cha viendeshi kinachotumiwa kwa pamoja hakipo. Rekebisha usakinishaji wa programu.</translation>
     </message>
     <message>
+      <source>The update could not be saved in the update folder. Nothing was installed.</source>
+      <translation>Sasisho halikuweza kuhifadhiwa kwenye folda ya masasisho. Hakuna kilichosakinishwa.</translation>
+    </message>
+    <message>
+      <source>The update could not be verified because its published checksum is missing. Nothing was installed.</source>
+      <translation>Sasisho halikuweza kuthibitishwa kwa sababu checksum iliyochapishwa haipo. Hakuna kilichosakinishwa.</translation>
+    </message>
+    <message>
+      <source>The update download did not finish. Nothing was installed.</source>
+      <translation>Upakuaji wa sasisho haukukamilika. Hakuna kilichosakinishwa.</translation>
+    </message>
+    <message>
       <source>The update response was invalid. No installer was opened.</source>
       <translation>Jibu la sasisho halikuwa sahihi. Hakuna kisakinishi kilichofunguliwa.</translation>
+    </message>
+    <message>
+      <source>The update's release signature is missing or invalid. Nothing was installed.</source>
+      <translation>Sahihi ya toleo la sasisho haipo au si halali. Hakuna kilichosakinishwa.</translation>
     </message>
     <message>
       <source>This imports measured RESPONSE, not already-inverted EQ gains. Confirm equipment type. Absolute SPL needs normalization before import.</source>
@@ -3316,8 +3384,20 @@ Unataka kuifuta hata hivyo?</translation>
       <extracomment>Button opening the official software-release downloads. Does not refresh audio data or install automatically.</extracomment>
     </message>
     <message>
+      <source>Update %1 is downloaded and verified: %2.</source>
+      <translation>Sasisho %1 limepakuliwa na kuthibitishwa: %2.</translation>
+    </message>
+    <message>
       <source>Update %1 is downloaded: %2. Quit, install over the existing app, then reopen.</source>
       <translation>Sasisho %1 limepakuliwa: %2. Toka, sakinisha juu ya programu iliyopo, kisha ufungue tena.</translation>
+    </message>
+    <message>
+      <source>Update %1 is signed with the SoundCurrent release key and matches its published checksums.
+
+%2 will quit and the installer will open. Install now?</source>
+      <translation>Sasisho %1 limetiwa sahihi kwa ufunguo wa matoleo wa SoundCurrent na linalingana na checksum zilizochapishwa.
+
+%2 itafungwa na kisakinishi kitafunguka. Sakinisha sasa?</translation>
     </message>
     <message>
       <source>Update download folder</source>
@@ -3465,6 +3545,10 @@ Unataka kuifuta hata hivyo?</translation>
     <message>
       <source>Waveform</source>
       <translation>Umbo la wimbi</translation>
+    </message>
+    <message>
+      <source>Where Windows sends sound for processing: SoundCurrent Audio or another virtual audio driver. It must use 48 kHz and is hidden from the output list while selected.</source>
+      <translation>Mahali ambapo Windows hutuma sauti ili ichakatwe: SoundCurrent Audio au kiendeshi kingine cha sauti pepe. Lazima kitumie 48 kHz na hufichwa kwenye orodha ya vifaa vya kutoa sauti kikiwa kimechaguliwa.</translation>
     </message>
     <message>
       <source>White noise</source>

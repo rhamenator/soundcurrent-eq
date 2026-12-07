@@ -689,6 +689,10 @@ Do you want to delete it anyway?</source>
       <translation>نامی انتخاب کنید که با نام یک پیش‌تنظیم داخلی یکسان نباشد.</translation>
     </message>
     <message>
+      <source>Choose a playback source</source>
+      <translation>یک منبع پخش انتخاب کنید</translation>
+    </message>
+    <message>
       <source>Choose one audio setup action.</source>
       <translation>فقط یک اقدام برای راه‌اندازی صدا انتخاب کنید.</translation>
       <extracomment>Exactly one helper action switch must be selected; this is action validation, not an audio-device choice.</extracomment>
@@ -1004,6 +1008,18 @@ Do you want to delete it anyway?</source>
       <source>Display sensitivity</source>
       <translation>حساسیت نمایش</translation>
       <extracomment>Displayed dynamic range in dB. Does not change hardware microphone gain.</extracomment>
+    </message>
+    <message>
+      <source>Downloading update %1…</source>
+      <translation>در حال دانلود به‌روزرسانی %1…</translation>
+    </message>
+    <message>
+      <source>Downloading update %1… %2%</source>
+      <translation>در حال دانلود به‌روزرسانی %1… %2%</translation>
+    </message>
+    <message>
+      <source>Downloads the installer from this app's GitHub release, checks the release's signature and SHA-256 checksums, then asks before installing.</source>
+      <translation>نصب‌کننده را از انتشار GitHub این برنامه دانلود می‌کند، امضای انتشار و چک‌سام‌های SHA-256 را بررسی می‌کند و پیش از نصب سؤال می‌کند.</translation>
     </message>
     <message>
       <source>Drag curve points or tune the selected band below.</source>
@@ -1547,6 +1563,10 @@ Do you want to delete it anyway?</source>
       <translation>مسیر صوتی Windows را از طریق تنظیم راه‌انداز صوتی نصب کنید، سپس برنامه را دوباره باز کنید.</translation>
     </message>
     <message>
+      <source>Install update</source>
+      <translation>نصب به‌روزرسانی</translation>
+    </message>
+    <message>
       <source>Installed version: %1</source>
       <translation>نسخه نصب‌شده: %1</translation>
     </message>
@@ -1691,6 +1711,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Keep current EQ</source>
       <translation>حفظ تنظیمات فعلی اکولایزر</translation>
+    </message>
+    <message>
+      <source>Kept the previous playback source.</source>
+      <translation>منبع پخش قبلی حفظ شد.</translation>
     </message>
     <message>
       <source>Known component responses</source>
@@ -2246,6 +2270,14 @@ Do you want to delete it anyway?</source>
       <translation>پایش پخش</translation>
     </message>
     <message>
+      <source>Playback source</source>
+      <translation>منبع پخش</translation>
+    </message>
+    <message>
+      <source>Playback source device</source>
+      <translation>دستگاه منبع پخش</translation>
+    </message>
+    <message>
       <source>Playing a logarithmic sweep from 20 Hz to 25 kHz</source>
       <translation>پخش جاروب لگاریتمی از 20 Hz تا 25 kHz</translation>
       <extracomment>Calibration worker progress while playing a logarithmic frequency sweep. Preserve the physical 20 Hz and 25 kHz bounds; do not change synthesis or sample rate.</extracomment>
@@ -2364,6 +2396,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Published update %1 is available. Open release downloads, then install over this version and reopen.</source>
       <translation>به‌روزرسانی منتشرشده %1 در دسترس است. دانلودهای نسخه‌ها را باز کنید، سپس روی این نسخه نصب کرده و دوباره باز کنید.</translation>
+    </message>
+    <message>
+      <source>Published update %1 is available. Use Install update to download, verify and install it.</source>
+      <translation>به‌روزرسانی منتشرشده %1 در دسترس است. برای دانلود، بررسی و نصب آن از نصب به‌روزرسانی استفاده کنید.</translation>
     </message>
     <message>
       <source>Punchy Bass</source>
@@ -3138,6 +3174,18 @@ Do you want to delete it anyway?</source>
       <translation>کتابخانه سفارشی تا 256 پروفایل نگه می‌دارد.</translation>
     </message>
     <message>
+      <source>The downloaded installer changed after it was verified. Nothing was installed.</source>
+      <translation>نصب‌کننده دانلودشده پس از بررسی تغییر کرد. چیزی نصب نشد.</translation>
+    </message>
+    <message>
+      <source>The downloaded installer does not match the release's published checksum and was deleted. Nothing was installed.</source>
+      <translation>نصب‌کننده دانلودشده با چک‌سام منتشرشده انتشار مطابقت ندارد و حذف شد. چیزی نصب نشد.</translation>
+    </message>
+    <message>
+      <source>The downloaded installer has an invalid digital signature and was deleted. Nothing was installed.</source>
+      <translation>نصب‌کننده دانلودشده امضای دیجیتال نامعتبر دارد و حذف شد. چیزی نصب نشد.</translation>
+    </message>
+    <message>
       <source>The driver manager is not signed. Install a signed SoundCurrent release.</source>
       <translation>مدیر درایورها امضا نشده است. یک نسخهٔ امضاشدهٔ SoundCurrent نصب کنید.</translation>
     </message>
@@ -3150,6 +3198,10 @@ Do you want to delete it anyway?</source>
       <translation>نصب ناقص VB-CABLE حذف شد. Windows را دوباره راه‌اندازی کنید، %1 را دوباره باز کنید، روی Install Driver کلیک کنید و سپس یک بار دیگر سیستم را دوباره راه‌اندازی کنید.</translation>
     </message>
     <message>
+      <source>The installer could not be started. Open the update folder and run it after you quit.</source>
+      <translation>نصب‌کننده اجرا نشد. پوشه به‌روزرسانی را باز کنید و پس از خروج آن را اجرا کنید.</translation>
+    </message>
+    <message>
       <source>The route-preserving setup helper is missing.</source>
       <translation>ابزار کمکی راه‌اندازی که مسیریابی صدا را حفظ می‌کند موجود نیست.</translation>
       <extracomment>The installed executable that preserves prior default audio routing while launching driver setup is missing. Route refers to audio endpoints, not navigation/network routing.</extracomment>
@@ -3159,8 +3211,24 @@ Do you want to delete it anyway?</source>
       <translation>مدیر مشترک درایورها موجود نیست. نصب برنامه را تعمیر کنید.</translation>
     </message>
     <message>
+      <source>The update could not be saved in the update folder. Nothing was installed.</source>
+      <translation>به‌روزرسانی در پوشه به‌روزرسانی ذخیره نشد. چیزی نصب نشد.</translation>
+    </message>
+    <message>
+      <source>The update could not be verified because its published checksum is missing. Nothing was installed.</source>
+      <translation>به‌روزرسانی بررسی نشد زیرا چک‌سام منتشرشده آن موجود نیست. چیزی نصب نشد.</translation>
+    </message>
+    <message>
+      <source>The update download did not finish. Nothing was installed.</source>
+      <translation>دانلود به‌روزرسانی کامل نشد. چیزی نصب نشد.</translation>
+    </message>
+    <message>
       <source>The update response was invalid. No installer was opened.</source>
       <translation>پاسخ به‌روزرسانی نامعتبر بود. هیچ نصب‌کننده‌ای باز نشد.</translation>
+    </message>
+    <message>
+      <source>The update's release signature is missing or invalid. Nothing was installed.</source>
+      <translation>امضای انتشار به‌روزرسانی موجود نیست یا نامعتبر است. چیزی نصب نشد.</translation>
     </message>
     <message>
       <source>This imports measured RESPONSE, not already-inverted EQ gains. Confirm equipment type. Absolute SPL needs normalization before import.</source>
@@ -3316,8 +3384,20 @@ Do you want to delete it anyway?</source>
       <extracomment>Button opening the official software-release downloads. Does not refresh audio data or install automatically.</extracomment>
     </message>
     <message>
+      <source>Update %1 is downloaded and verified: %2.</source>
+      <translation>به‌روزرسانی %1 دانلود و بررسی شد: %2.</translation>
+    </message>
+    <message>
       <source>Update %1 is downloaded: %2. Quit, install over the existing app, then reopen.</source>
       <translation>به‌روزرسانی %1 دانلود شده است: %2. از برنامه خارج شوید، روی برنامه موجود نصب کنید و دوباره باز کنید.</translation>
+    </message>
+    <message>
+      <source>Update %1 is signed with the SoundCurrent release key and matches its published checksums.
+
+%2 will quit and the installer will open. Install now?</source>
+      <translation>به‌روزرسانی %1 با کلید انتشار SoundCurrent امضا شده و با چک‌سام‌های منتشرشده آن مطابقت دارد.
+
+%2 بسته می‌شود و نصب‌کننده باز می‌شود. اکنون نصب شود؟</translation>
     </message>
     <message>
       <source>Update download folder</source>
@@ -3465,6 +3545,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Waveform</source>
       <translation>شکل موج</translation>
+    </message>
+    <message>
+      <source>Where Windows sends sound for processing: SoundCurrent Audio or another virtual audio driver. It must use 48 kHz and is hidden from the output list while selected.</source>
+      <translation>جایی که Windows صدا را برای پردازش به آن می‌فرستد: SoundCurrent Audio یا یک درایور صوتی مجازی دیگر. باید از 48 kHz استفاده کند و تا زمانی که انتخاب شده از فهرست خروجی پنهان می‌ماند.</translation>
     </message>
     <message>
       <source>White noise</source>
