@@ -1,4 +1,6 @@
 #include "microphone_access.h"
+#include "audio_fill_control.h"
+#include "source_volume.h"
 #include "windows_endpoint_identity.h"
 // SPDX-License-Identifier: GPL-3.0-only
 #ifdef _WIN32
@@ -25,6 +27,7 @@
 #include <cstring>
 #include <iomanip>
 #include <memory>
+#include <optional>
 #include <sstream>
 #include <stdexcept>
 
@@ -187,6 +190,14 @@ std::vector<AudioEndpoint> windowsAudioEndpoints(bool capture) {
         check(properties->GetValue(PKEY_Device_FriendlyName, &name), "Read audio endpoint name");
         endpoint.name = name.vt == VT_LPWSTR ? name.pwszVal : L"Unnamed audio endpoint";
         PropVariantClear(&name);
+        PROPVARIANT enumeratorName;
+        PropVariantInit(&enumeratorName);
+        if (SUCCEEDED(properties->GetValue(PKEY_Device_EnumeratorName, &enumeratorName)) &&
+            enumeratorName.vt == VT_LPWSTR) {
+            const std::wstring_view bus = enumeratorName.pwszVal;
+            endpoint.softwareDevice = bus == L"ROOT" || bus == L"SWD";
+        }
+        PropVariantClear(&enumeratorName);
         PROPVARIANT interfaceName;
         PropVariantInit(&interfaceName);
         if (SUCCEEDED(properties->GetValue(PKEY_DeviceInterface_FriendlyName, &interfaceName)) &&
@@ -242,7 +253,7 @@ std::vector<std::int16_t> WindowsBridge::takeMeterPcm() {
 
 WindowsBridge::~WindowsBridge() { stop(); }
 
-bool WindowsBridge::start(std::wstring captureId, std::wstring outputId, bool microphone, bool renderLoopback, int bufferMs) {
+bool WindowsBridge::start(std::wstring captureId, std::wstring outputId, bool microphone, bool renderLoopback, int bufferMs, bool fillControl) {
     if(microphone && !soundcurrent::microphone::allowed()){stop();std::lock_guard lock(stateMutex_);error_="Microphone access is disabled.";return false;}
     if (captureId.empty() || outputId.empty() || worker_.joinable()) return false;
     // Capturing the destination's mix would feed processed audio back into itself.
@@ -255,8 +266,8 @@ bool WindowsBridge::start(std::wstring captureId, std::wstring outputId, bool mi
     stopRequested_ = false;
     running_ = false;
     worker_ = std::thread([this, captureId = std::move(captureId),
-                           outputId = std::move(outputId), microphone, renderLoopback, bufferMs]() mutable {
-        run(std::move(captureId), std::move(outputId), microphone, renderLoopback, bufferMs);
+                           outputId = std::move(outputId), microphone, renderLoopback, bufferMs, fillControl]() mutable {
+        run(std::move(captureId), std::move(outputId), microphone, renderLoopback, bufferMs, fillControl);
     });
     std::unique_lock lock(stateMutex_);
     const bool ready = initialized_.wait_for(lock, std::chrono::seconds(5), [this] {
@@ -294,7 +305,7 @@ bool WindowsBridge::setProfile(std::span<const EqBand> bands, double postGainDb,
     return true;
 }
 
-void WindowsBridge::run(std::wstring captureId, std::wstring outputId, bool microphone, bool renderLoopback, int bufferMs) {
+void WindowsBridge::run(std::wstring captureId, std::wstring outputId, bool microphone, bool renderLoopback, int bufferMs, bool fillControl) {
     try {
         Apartment apartment;
         const auto devices = enumerator();
@@ -341,6 +352,26 @@ void WindowsBridge::run(std::wstring captureId, std::wstring outputId, bool micr
             throw std::runtime_error("Unsupported speaker channel layout or sample rate");
         const auto sampleType = outputSampleType(outputFormat.get());
         OutputVolumeLease volume(outputDevice.Get());
+        // Loopback samples can continue while the source endpoint is muted, so
+        // honor its mute explicitly. Its volume depends on the driver: with
+        // software volume (SoundCurrent Audio) Windows has already applied it,
+        // but a driver that applies volume itself hands loopback full-level
+        // audio, so the user's level is applied here.
+        ComPtr<IAudioEndpointVolume> loopbackVolume;
+        if (renderLoopback)
+            check(captureDevice->Activate(__uuidof(IAudioEndpointVolume), CLSCTX_ALL, nullptr,
+                reinterpret_cast<void **>(loopbackVolume.GetAddressOf())), "Read loopback mute control");
+        DWORD sourceHardware = 0;
+        const bool applySourceVolume = loopbackVolume &&
+            SUCCEEDED(loopbackVolume->QueryHardwareSupport(&sourceHardware)) &&
+            (sourceHardware & ENDPOINT_HARDWARE_SUPPORT_VOLUME);
+        auto readSourceGain = [&](float fallback) {
+            float scalar = 1.0f, decibels = 0.0f;
+            return SUCCEEDED(loopbackVolume->GetMasterVolumeLevelScalar(&scalar)) &&
+                   SUCCEEDED(loopbackVolume->GetMasterVolumeLevel(&decibels))
+                ? loopback::sourceVolumeGain(scalar, decibels) : fallback;
+        };
+        float sourceGain = applySourceVolume ? readSourceGain(1.0f) : 1.0f;
         const REFERENCE_TIME bufferTime = buffering::windowsDuration(bufferMs);
         check(captureAudio->Initialize(AUDCLNT_SHAREMODE_SHARED,
                                         renderLoopback ? AUDCLNT_STREAMFLAGS_LOOPBACK :
@@ -363,6 +394,10 @@ void WindowsBridge::run(std::wstring captureId, std::wstring outputId, bool micr
         std::size_t readPosition = 0, writePosition = 0, queued = 0;
         double resamplePhase = 0.0;
         const double sourceFramesPerOutputFrame = 48000.0 / outputFormat->nSamplesPerSec;
+        // Third-party virtual devices only: trim their startup backlog and
+        // steer out clock drift. SoundCurrent's own route keeps the plain FIFO.
+        std::optional<buffering::FillControl> fill;
+        if (fillControl) fill.emplace(buffering::fillTargetFrames(bufferMs, 48000));
         StereoEqualizer eq(48000);
         unsigned long long appliedVersion = 0;
         DWORD mmcssTask = 0;
@@ -373,6 +408,9 @@ void WindowsBridge::run(std::wstring captureId, std::wstring outputId, bool micr
         initialized_.notify_all();
         if (status_) status_(L"Processing audio through the selected output");
         while (!stopRequested_ && (!microphone || soundcurrent::microphone::allowed())) {
+            BOOL sourceMuted = FALSE;
+            if (loopbackVolume) check(loopbackVolume->GetMute(&sourceMuted), "Read loopback mute");
+            const float targetGain = applySourceVolume ? readSourceGain(sourceGain) : 1.0f;
             Profile pending;
             bool changed = false;
             if (profileMutex_.try_lock()) {
@@ -407,6 +445,12 @@ void WindowsBridge::run(std::wstring captureId, std::wstring outputId, bool micr
                         scratch[i * 2] = scratch[i * 2 + 1] = mono[i];
                 } else std::memcpy(scratch.data(), data, samples * sizeof(float));
                 peak_ = eq.process(scratch.data(), packetFrames);
+                if (sourceMuted) { std::fill_n(scratch.data(), samples, 0.0f); peak_ = 0.0f; }
+                else if (sourceGain != 1.0f || targetGain != 1.0f) {
+                    loopback::rampGain(scratch.data(), packetFrames, 2, sourceGain, targetGain);
+                    peak_ = peak_ * targetGain;
+                }
+                sourceGain = targetGain;
                 if (!microphone && meterMutex_.try_lock()) {
                     // Only the visible UI consumes this bounded tap. Never block audio.
                     constexpr std::size_t limit = 32768;
@@ -430,6 +474,14 @@ void WindowsBridge::run(std::wstring captureId, std::wstring outputId, bool micr
                 check(reader->GetNextPacketSize(&packetFrames), "Read next cable packet size");
             }
 
+            double sourceStep = sourceFramesPerOutputFrame;
+            if (fill) {
+                const auto discard = std::min(fill->excess(queued), queued);
+                readPosition = (readPosition + discard) % ringCapacity;
+                queued -= discard;
+                sourceStep *= fill->rate(queued);
+            }
+
             UINT32 padding = 0;
             check(outputAudio->GetCurrentPadding(&padding), "Read output buffer level");
             const UINT32 writable = outputBufferFrames - padding;
@@ -445,7 +497,7 @@ void WindowsBridge::run(std::wstring captureId, std::wstring outputId, bool micr
                                                   ring[next * 2] * resamplePhase);
                         right = static_cast<float>(ring[readPosition * 2 + 1] * (1.0 - resamplePhase) +
                                                    ring[next * 2 + 1] * resamplePhase);
-                        resamplePhase += sourceFramesPerOutputFrame;
+                        resamplePhase += sourceStep;
                         while (resamplePhase >= 1.0 && queued) {
                             readPosition = (readPosition + 1) % ringCapacity;
                             --queued;
