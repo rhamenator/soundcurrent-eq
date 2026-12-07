@@ -415,10 +415,6 @@ Haluatko silti poistaa sen?</translation>
       <translation>Automaattinen</translation>
     </message>
     <message>
-      <source>Automatic (SoundCurrent Audio, then VB-CABLE)</source>
-      <translation>Automaattinen (SoundCurrent Audio, sitten VB-CABLE)</translation>
-    </message>
-    <message>
       <source>Automatic (SoundCurrent Microphone)</source>
       <translation>Automaattinen (SoundCurrent Microphone)</translation>
     </message>
@@ -691,6 +687,10 @@ Haluatko silti poistaa sen?</translation>
     <message>
       <source>Choose a name that is not a built-in preset.</source>
       <translation>Valitse nimi, joka ei kuulu sisäänrakennetulle esiasetukselle.</translation>
+    </message>
+    <message>
+      <source>Choose a playback source</source>
+      <translation>Valitse toistolähde</translation>
     </message>
     <message>
       <source>Choose one audio setup action.</source>
@@ -1695,6 +1695,10 @@ Haluatko silti poistaa sen?</translation>
     <message>
       <source>Keep current EQ</source>
       <translation>Säilytä nykyinen taajuuskorjaus</translation>
+    </message>
+    <message>
+      <source>Kept the previous playback source.</source>
+      <translation>Edellinen toistolähde säilytettiin.</translation>
     </message>
     <message>
       <source>Known component responses</source>
@@ -3479,8 +3483,8 @@ Haluatko silti poistaa sen?</translation>
       <translation>Aaltomuoto</translation>
     </message>
     <message>
-      <source>Where Windows sends sound for processing. Automatic uses SoundCurrent Audio, then VB-CABLE. Any other output device, such as another virtual audio driver, can be captured instead; it must use 48 kHz and is hidden from the output list while selected.</source>
-      <translation>Minne Windows lähettää äänen käsiteltäväksi. Automaattinen käyttää SoundCurrent Audiota ja sitten VB-CABLEa. Sen sijaan voidaan kaapata mikä tahansa muu toistolaite, kuten toinen virtuaalinen ääniohjain; sen on käytettävä 48 kHz:ä, ja se piilotetaan lähtöluettelosta valittuna ollessaan.</translation>
+      <source>Where Windows sends sound for processing: SoundCurrent Audio or another virtual audio driver. It must use 48 kHz and is hidden from the output list while selected.</source>
+      <translation>Minne Windows lähettää äänen käsiteltäväksi: SoundCurrent Audio tai jokin muu virtuaalinen ääniohjain. Sen on käytettävä 48 kHz:ä, ja se piilotetaan lähtöluettelosta valittuna ollessaan.</translation>
     </message>
     <message>
       <source>White noise</source>

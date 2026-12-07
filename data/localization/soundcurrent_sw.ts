@@ -415,10 +415,6 @@ Unataka kuifuta hata hivyo?</translation>
       <translation>Otomatiki</translation>
     </message>
     <message>
-      <source>Automatic (SoundCurrent Audio, then VB-CABLE)</source>
-      <translation>Otomatiki (SoundCurrent Audio, kisha VB-CABLE)</translation>
-    </message>
-    <message>
       <source>Automatic (SoundCurrent Microphone)</source>
       <translation>Kiotomatiki (SoundCurrent Microphone)</translation>
     </message>
@@ -691,6 +687,10 @@ Unataka kuifuta hata hivyo?</translation>
     <message>
       <source>Choose a name that is not a built-in preset.</source>
       <translation>Chagua jina ambalo si la mpangilio uliowekwa tayari ndani ya programu.</translation>
+    </message>
+    <message>
+      <source>Choose a playback source</source>
+      <translation>Chagua chanzo cha uchezaji</translation>
     </message>
     <message>
       <source>Choose one audio setup action.</source>
@@ -1695,6 +1695,10 @@ Unataka kuifuta hata hivyo?</translation>
     <message>
       <source>Keep current EQ</source>
       <translation>Weka EQ ya sasa</translation>
+    </message>
+    <message>
+      <source>Kept the previous playback source.</source>
+      <translation>Chanzo cha awali cha uchezaji kimebakizwa.</translation>
     </message>
     <message>
       <source>Known component responses</source>
@@ -3479,8 +3483,8 @@ Unataka kuifuta hata hivyo?</translation>
       <translation>Umbo la wimbi</translation>
     </message>
     <message>
-      <source>Where Windows sends sound for processing. Automatic uses SoundCurrent Audio, then VB-CABLE. Any other output device, such as another virtual audio driver, can be captured instead; it must use 48 kHz and is hidden from the output list while selected.</source>
-      <translation>Mahali ambapo Windows hutuma sauti ili ichakatwe. Otomatiki hutumia SoundCurrent Audio, kisha VB-CABLE. Badala yake, kifaa kingine chochote cha kutoa sauti, kama kiendeshi kingine cha sauti pepe, kinaweza kunaswa; lazima kitumie 48 kHz na hufichwa kwenye orodha ya vifaa vya kutoa sauti kikiwa kimechaguliwa.</translation>
+      <source>Where Windows sends sound for processing: SoundCurrent Audio or another virtual audio driver. It must use 48 kHz and is hidden from the output list while selected.</source>
+      <translation>Mahali ambapo Windows hutuma sauti ili ichakatwe: SoundCurrent Audio au kiendeshi kingine cha sauti pepe. Lazima kitumie 48 kHz na hufichwa kwenye orodha ya vifaa vya kutoa sauti kikiwa kimechaguliwa.</translation>
     </message>
     <message>
       <source>White noise</source>
