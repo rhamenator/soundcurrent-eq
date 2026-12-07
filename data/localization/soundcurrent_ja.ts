@@ -1014,8 +1014,8 @@ Do you want to delete it anyway?</source>
       <translation>更新 %1 をダウンロードしています… %2%</translation>
     </message>
     <message>
-      <source>Downloads the installer from this app's GitHub release, checks that it matches the release's published SHA-256 checksums, then asks before installing.</source>
-      <translation>このアプリの GitHub リリースからインストーラーをダウンロードし、リリースと一緒に公開された SHA-256 チェックサムと一致することを確認してから、インストール前に確認します。</translation>
+      <source>Downloads the installer from this app's GitHub release, checks the release's signature and SHA-256 checksums, then asks before installing.</source>
+      <translation>このアプリの GitHub リリースからインストーラーをダウンロードし、リリースの署名と SHA-256 チェックサムを確認してから、インストール前に確認します。</translation>
     </message>
     <message>
       <source>Drag curve points or tune the selected band below.</source>
@@ -3211,6 +3211,10 @@ Do you want to delete it anyway?</source>
       <translation>更新の応答が無効でした。インストーラーは開いていません。</translation>
     </message>
     <message>
+      <source>The update's release signature is missing or invalid. Nothing was installed.</source>
+      <translation>更新のリリース署名がないか、無効です。何もインストールされていません。</translation>
+    </message>
+    <message>
       <source>This imports measured RESPONSE, not already-inverted EQ gains. Confirm equipment type. Absolute SPL needs normalization before import.</source>
       <translation>インポートするのは測定された周波数特性であり、反転済みの EQ ゲインではありません。機器の種類を確認してください。絶対 SPL はインポート前に正規化する必要があります。</translation>
     </message>
@@ -3372,10 +3376,10 @@ Do you want to delete it anyway?</source>
       <translation>更新 %1 をダウンロード済みです: %2。終了し、既存のアプリに上書きインストールしてから開き直してください。</translation>
     </message>
     <message>
-      <source>Update %1 matches the checksums published with its GitHub release.
+      <source>Update %1 is signed with the SoundCurrent release key and matches its published checksums.
 
 %2 will quit and the installer will open. Install now?</source>
-      <translation>更新 %1 は GitHub リリースで公開されたチェックサムと一致します。
+      <translation>更新 %1 は SoundCurrent のリリース キーで署名されており、公開されたチェックサムと一致します。
 
 %2 を終了してインストーラーを開きます。今すぐインストールしますか?</translation>
     </message>

@@ -1014,8 +1014,8 @@ Do you want to delete it anyway?</source>
       <translation>در حال دانلود به‌روزرسانی %1… %2%</translation>
     </message>
     <message>
-      <source>Downloads the installer from this app's GitHub release, checks that it matches the release's published SHA-256 checksums, then asks before installing.</source>
-      <translation>نصب‌کننده را از انتشار GitHub این برنامه دانلود می‌کند، بررسی می‌کند که با چک‌سام‌های SHA-256 منتشرشده همراه انتشار مطابقت دارد و پیش از نصب سؤال می‌کند.</translation>
+      <source>Downloads the installer from this app's GitHub release, checks the release's signature and SHA-256 checksums, then asks before installing.</source>
+      <translation>نصب‌کننده را از انتشار GitHub این برنامه دانلود می‌کند، امضای انتشار و چک‌سام‌های SHA-256 را بررسی می‌کند و پیش از نصب سؤال می‌کند.</translation>
     </message>
     <message>
       <source>Drag curve points or tune the selected band below.</source>
@@ -3211,6 +3211,10 @@ Do you want to delete it anyway?</source>
       <translation>پاسخ به‌روزرسانی نامعتبر بود. هیچ نصب‌کننده‌ای باز نشد.</translation>
     </message>
     <message>
+      <source>The update's release signature is missing or invalid. Nothing was installed.</source>
+      <translation>امضای انتشار به‌روزرسانی موجود نیست یا نامعتبر است. چیزی نصب نشد.</translation>
+    </message>
+    <message>
       <source>This imports measured RESPONSE, not already-inverted EQ gains. Confirm equipment type. Absolute SPL needs normalization before import.</source>
       <translation>این گزینه پاسخ اندازه‌گیری‌شده را وارد می‌کند، نه بهره‌های اکولایزری که قبلاً برای اصلاح وارونه شده‌اند. نوع تجهیزات را تأیید کنید. SPL مطلق پیش از وارد کردن به نرمال‌سازی نیاز دارد.</translation>
     </message>
@@ -3372,10 +3376,10 @@ Do you want to delete it anyway?</source>
       <translation>به‌روزرسانی %1 دانلود شده است: %2. از برنامه خارج شوید، روی برنامه موجود نصب کنید و دوباره باز کنید.</translation>
     </message>
     <message>
-      <source>Update %1 matches the checksums published with its GitHub release.
+      <source>Update %1 is signed with the SoundCurrent release key and matches its published checksums.
 
 %2 will quit and the installer will open. Install now?</source>
-      <translation>به‌روزرسانی %1 با چک‌سام‌های منتشرشده همراه انتشار GitHub آن مطابقت دارد.
+      <translation>به‌روزرسانی %1 با کلید انتشار SoundCurrent امضا شده و با چک‌سام‌های منتشرشده آن مطابقت دارد.
 
 %2 بسته می‌شود و نصب‌کننده باز می‌شود. اکنون نصب شود؟</translation>
     </message>

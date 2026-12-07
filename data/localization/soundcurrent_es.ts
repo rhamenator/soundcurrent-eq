@@ -1014,8 +1014,8 @@ Do you want to delete it anyway?</source>
       <translation>Descargando la actualización %1… %2%</translation>
     </message>
     <message>
-      <source>Downloads the installer from this app's GitHub release, checks that it matches the release's published SHA-256 checksums, then asks before installing.</source>
-      <translation>Descarga el instalador de la versión de GitHub de esta aplicación, comprueba que coincide con las sumas SHA-256 publicadas con la versión y pregunta antes de instalar.</translation>
+      <source>Downloads the installer from this app's GitHub release, checks the release's signature and SHA-256 checksums, then asks before installing.</source>
+      <translation>Descarga el instalador de la versión de GitHub de esta aplicación, comprueba la firma de la versión y las sumas SHA-256 y pregunta antes de instalar.</translation>
     </message>
     <message>
       <source>Drag curve points or tune the selected band below.</source>
@@ -3211,6 +3211,10 @@ Do you want to delete it anyway?</source>
       <translation>La respuesta de actualización no era válida. No se ha abierto ningún instalador.</translation>
     </message>
     <message>
+      <source>The update's release signature is missing or invalid. Nothing was installed.</source>
+      <translation>La firma de la versión de la actualización falta o no es válida. No se instaló nada.</translation>
+    </message>
+    <message>
       <source>This imports measured RESPONSE, not already-inverted EQ gains. Confirm equipment type. Absolute SPL needs normalization before import.</source>
       <translation>Esto importa la RESPUESTA medida, no ganancias de ecualización ya invertidas. Confirme el tipo de equipo. El nivel de presión sonora absoluto requiere normalización antes de importar.</translation>
     </message>
@@ -3372,10 +3376,10 @@ Do you want to delete it anyway?</source>
       <translation>La actualización %1 está descargada: %2. Salga, instálela sobre la aplicación existente y vuelva a abrirla.</translation>
     </message>
     <message>
-      <source>Update %1 matches the checksums published with its GitHub release.
+      <source>Update %1 is signed with the SoundCurrent release key and matches its published checksums.
 
 %2 will quit and the installer will open. Install now?</source>
-      <translation>La actualización %1 coincide con las sumas de comprobación publicadas con su versión de GitHub.
+      <translation>La actualización %1 está firmada con la clave de versiones de SoundCurrent y coincide con sus sumas de comprobación publicadas.
 
 %2 se cerrará y se abrirá el instalador. ¿Instalar ahora?</translation>
     </message>

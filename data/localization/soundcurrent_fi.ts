@@ -1014,8 +1014,8 @@ Haluatko silti poistaa sen?</translation>
       <translation>Ladataan päivitystä %1… %2 %</translation>
     </message>
     <message>
-      <source>Downloads the installer from this app's GitHub release, checks that it matches the release's published SHA-256 checksums, then asks before installing.</source>
-      <translation>Lataa asennusohjelman tämän sovelluksen GitHub-julkaisusta, tarkistaa että se vastaa julkaisun mukana julkaistuja SHA-256-tarkistussummia, ja kysyy ennen asennusta.</translation>
+      <source>Downloads the installer from this app's GitHub release, checks the release's signature and SHA-256 checksums, then asks before installing.</source>
+      <translation>Lataa asennusohjelman tämän sovelluksen GitHub-julkaisusta, tarkistaa julkaisun allekirjoituksen ja SHA-256-tarkistussummat ja kysyy ennen asennusta.</translation>
     </message>
     <message>
       <source>Drag curve points or tune the selected band below.</source>
@@ -3211,6 +3211,10 @@ Haluatko silti poistaa sen?</translation>
       <translation>Päivitysvastaus oli virheellinen. Asennusohjelmaa ei avattu.</translation>
     </message>
     <message>
+      <source>The update's release signature is missing or invalid. Nothing was installed.</source>
+      <translation>Päivityksen julkaisuallekirjoitus puuttuu tai on virheellinen. Mitään ei asennettu.</translation>
+    </message>
+    <message>
       <source>This imports measured RESPONSE, not already-inverted EQ gains. Confirm equipment type. Absolute SPL needs normalization before import.</source>
       <translation>Tämä tuo mitatun TAAJUUSVASTEEN, ei valmiiksi käännettyjä taajuuskorjausvahvistuksia. Vahvista laitetyyppi. Absoluuttinen äänenpainetaso on normalisoitava ennen tuontia.</translation>
     </message>
@@ -3372,10 +3376,10 @@ Haluatko silti poistaa sen?</translation>
       <translation>Päivitys %1 on ladattu: %2. Lopeta, asenna nykyisen sovelluksen päälle ja avaa uudelleen.</translation>
     </message>
     <message>
-      <source>Update %1 matches the checksums published with its GitHub release.
+      <source>Update %1 is signed with the SoundCurrent release key and matches its published checksums.
 
 %2 will quit and the installer will open. Install now?</source>
-      <translation>Päivitys %1 vastaa sen GitHub-julkaisun mukana julkaistuja tarkistussummia.
+      <translation>Päivitys %1 on allekirjoitettu SoundCurrentin julkaisuavaimella ja vastaa julkaistuja tarkistussummia.
 
 %2 suljetaan ja asennusohjelma avataan. Asennetaanko nyt?</translation>
     </message>

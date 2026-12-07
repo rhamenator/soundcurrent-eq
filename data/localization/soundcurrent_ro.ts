@@ -1014,8 +1014,8 @@ Doriți să îl ștergeți totuși?</translation>
       <translation>Se descarcă actualizarea %1… %2%</translation>
     </message>
     <message>
-      <source>Downloads the installer from this app's GitHub release, checks that it matches the release's published SHA-256 checksums, then asks before installing.</source>
-      <translation>Descarcă programul de instalare din versiunea GitHub a acestei aplicații, verifică dacă se potrivește cu sumele SHA-256 publicate odată cu versiunea, apoi întreabă înainte de instalare.</translation>
+      <source>Downloads the installer from this app's GitHub release, checks the release's signature and SHA-256 checksums, then asks before installing.</source>
+      <translation>Descarcă programul de instalare din versiunea GitHub a acestei aplicații, verifică semnătura versiunii și sumele SHA-256, apoi întreabă înainte de instalare.</translation>
     </message>
     <message>
       <source>Drag curve points or tune the selected band below.</source>
@@ -3211,6 +3211,10 @@ Doriți să îl ștergeți totuși?</translation>
       <translation>Răspunsul de actualizare a fost nevalid. Niciun program de instalare nu a fost deschis.</translation>
     </message>
     <message>
+      <source>The update's release signature is missing or invalid. Nothing was installed.</source>
+      <translation>Semnătura versiunii actualizării lipsește sau nu este validă. Nu s-a instalat nimic.</translation>
+    </message>
+    <message>
       <source>This imports measured RESPONSE, not already-inverted EQ gains. Confirm equipment type. Absolute SPL needs normalization before import.</source>
       <translation>Se importă RĂSPUNSUL măsurat, nu câștiguri EQ deja inversate. Confirmați tipul echipamentului. Nivelul absolut de presiune sonoră necesită normalizare înainte de import.</translation>
     </message>
@@ -3372,10 +3376,10 @@ Doriți să îl ștergeți totuși?</translation>
       <translation>Actualizarea %1 a fost descărcată: %2. Ieșiți, instalați peste aplicația existentă, apoi redeschideți.</translation>
     </message>
     <message>
-      <source>Update %1 matches the checksums published with its GitHub release.
+      <source>Update %1 is signed with the SoundCurrent release key and matches its published checksums.
 
 %2 will quit and the installer will open. Install now?</source>
-      <translation>Actualizarea %1 se potrivește cu sumele de control publicate odată cu versiunea sa GitHub.
+      <translation>Actualizarea %1 este semnată cu cheia de versiuni SoundCurrent și se potrivește cu sumele de control publicate.
 
 %2 se va închide și se va deschide programul de instalare. Instalați acum?</translation>
     </message>

@@ -1014,8 +1014,8 @@ Přesto chcete soubor smazat?</translation>
       <translation>Stahování aktualizace %1… %2%</translation>
     </message>
     <message>
-      <source>Downloads the installer from this app's GitHub release, checks that it matches the release's published SHA-256 checksums, then asks before installing.</source>
-      <translation>Stáhne instalační program z vydání této aplikace na GitHubu, ověří, že odpovídá kontrolním součtům SHA-256 zveřejněným u vydání, a před instalací se zeptá.</translation>
+      <source>Downloads the installer from this app's GitHub release, checks the release's signature and SHA-256 checksums, then asks before installing.</source>
+      <translation>Stáhne instalační program z vydání této aplikace na GitHubu, ověří podpis vydání a kontrolní součty SHA-256 a před instalací se zeptá.</translation>
     </message>
     <message>
       <source>Drag curve points or tune the selected band below.</source>
@@ -3211,6 +3211,10 @@ Přesto chcete soubor smazat?</translation>
       <translation>Odpověď aktualizační služby byla neplatná. Žádný instalátor nebyl otevřen.</translation>
     </message>
     <message>
+      <source>The update's release signature is missing or invalid. Nothing was installed.</source>
+      <translation>Podpis vydání aktualizace chybí nebo je neplatný. Nic nebylo nainstalováno.</translation>
+    </message>
+    <message>
       <source>This imports measured RESPONSE, not already-inverted EQ gains. Confirm equipment type. Absolute SPL needs normalization before import.</source>
       <translation>Importuje se naměřená ODEZVA, nikoli již invertované zesílení EQ. Potvrďte typ zařízení. Absolutní SPL vyžaduje před importem normalizaci.</translation>
     </message>
@@ -3372,10 +3376,10 @@ Přesto chcete soubor smazat?</translation>
       <translation>Aktualizace %1 je stažena: %2. Ukončete aplikaci, nainstalujte ji přes stávající aplikaci a znovu ji otevřete.</translation>
     </message>
     <message>
-      <source>Update %1 matches the checksums published with its GitHub release.
+      <source>Update %1 is signed with the SoundCurrent release key and matches its published checksums.
 
 %2 will quit and the installer will open. Install now?</source>
-      <translation>Aktualizace %1 odpovídá kontrolním součtům zveřejněným u jejího vydání na GitHubu.
+      <translation>Aktualizace %1 je podepsána klíčem vydání SoundCurrent a odpovídá zveřejněným kontrolním součtům.
 
 %2 se ukončí a otevře se instalační program. Nainstalovat nyní?</translation>
     </message>

@@ -1014,8 +1014,8 @@ Do you want to delete it anyway?</source>
       <translation>กำลังดาวน์โหลดการอัปเดต %1… %2%</translation>
     </message>
     <message>
-      <source>Downloads the installer from this app's GitHub release, checks that it matches the release's published SHA-256 checksums, then asks before installing.</source>
-      <translation>ดาวน์โหลดตัวติดตั้งจากรีลีส GitHub ของแอปนี้ ตรวจสอบว่าตรงกับ checksum SHA-256 ที่เผยแพร่พร้อมรีลีส แล้วถามก่อนติดตั้ง</translation>
+      <source>Downloads the installer from this app's GitHub release, checks the release's signature and SHA-256 checksums, then asks before installing.</source>
+      <translation>ดาวน์โหลดตัวติดตั้งจากรีลีส GitHub ของแอปนี้ ตรวจสอบลายเซ็นของรีลีสและ checksum SHA-256 แล้วถามก่อนติดตั้ง</translation>
     </message>
     <message>
       <source>Drag curve points or tune the selected band below.</source>
@@ -3211,6 +3211,10 @@ Do you want to delete it anyway?</source>
       <translation>การตอบกลับอัปเดตไม่ถูกต้อง ไม่ได้เปิดตัวติดตั้ง</translation>
     </message>
     <message>
+      <source>The update's release signature is missing or invalid. Nothing was installed.</source>
+      <translation>ลายเซ็นรีลีสของการอัปเดตหายไปหรือไม่ถูกต้อง ไม่มีการติดตั้งใดๆ</translation>
+    </message>
+    <message>
       <source>This imports measured RESPONSE, not already-inverted EQ gains. Confirm equipment type. Absolute SPL needs normalization before import.</source>
       <translation>นี่เป็นการนำเข้าการตอบสนองที่วัดได้ ไม่ใช่เกน EQ ที่กลับค่าแล้ว ยืนยันประเภทอุปกรณ์ SPL สัมบูรณ์ต้องปรับให้อยู่ในมาตรฐานก่อนนำเข้า</translation>
     </message>
@@ -3372,10 +3376,10 @@ Do you want to delete it anyway?</source>
       <translation>ดาวน์โหลดอัปเดต %1 แล้ว: %2 ออกจากแอป ติดตั้งทับแอปเดิม แล้วเปิดใหม่</translation>
     </message>
     <message>
-      <source>Update %1 matches the checksums published with its GitHub release.
+      <source>Update %1 is signed with the SoundCurrent release key and matches its published checksums.
 
 %2 will quit and the installer will open. Install now?</source>
-      <translation>การอัปเดต %1 ตรงกับ checksum ที่เผยแพร่พร้อมรีลีส GitHub ของการอัปเดตนั้น
+      <translation>การอัปเดต %1 ลงนามด้วยคีย์รีลีสของ SoundCurrent และตรงกับ checksum ที่เผยแพร่
 
 %2 จะปิดและตัวติดตั้งจะเปิดขึ้น ติดตั้งตอนนี้หรือไม่</translation>
     </message>

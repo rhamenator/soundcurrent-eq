@@ -1014,8 +1014,8 @@ Do you want to delete it anyway?</source>
       <translation>업데이트 %1 다운로드 중… %2%</translation>
     </message>
     <message>
-      <source>Downloads the installer from this app's GitHub release, checks that it matches the release's published SHA-256 checksums, then asks before installing.</source>
-      <translation>이 앱의 GitHub 릴리스에서 설치 프로그램을 다운로드하고, 릴리스와 함께 게시된 SHA-256 체크섬과 일치하는지 확인한 다음 설치 전에 묻습니다.</translation>
+      <source>Downloads the installer from this app's GitHub release, checks the release's signature and SHA-256 checksums, then asks before installing.</source>
+      <translation>이 앱의 GitHub 릴리스에서 설치 프로그램을 다운로드하고, 릴리스 서명과 SHA-256 체크섬을 확인한 다음 설치 전에 묻습니다.</translation>
     </message>
     <message>
       <source>Drag curve points or tune the selected band below.</source>
@@ -3211,6 +3211,10 @@ Do you want to delete it anyway?</source>
       <translation>업데이트 응답이 잘못되었습니다. 설치 프로그램은 열리지 않았습니다.</translation>
     </message>
     <message>
+      <source>The update's release signature is missing or invalid. Nothing was installed.</source>
+      <translation>업데이트의 릴리스 서명이 없거나 유효하지 않습니다. 아무것도 설치되지 않았습니다.</translation>
+    </message>
+    <message>
       <source>This imports measured RESPONSE, not already-inverted EQ gains. Confirm equipment type. Absolute SPL needs normalization before import.</source>
       <translation>이 기능은 이미 반전된 EQ 게인이 아닌 측정 응답을 가져옵니다. 장비 유형을 확인하세요. 절대 SPL은 가져오기 전에 정규화해야 합니다.</translation>
     </message>
@@ -3372,10 +3376,10 @@ Do you want to delete it anyway?</source>
       <translation>업데이트 %1이 다운로드되었습니다: %2. 종료하고 기존 앱에 덮어 설치한 후 다시 여세요.</translation>
     </message>
     <message>
-      <source>Update %1 matches the checksums published with its GitHub release.
+      <source>Update %1 is signed with the SoundCurrent release key and matches its published checksums.
 
 %2 will quit and the installer will open. Install now?</source>
-      <translation>업데이트 %1은(는) GitHub 릴리스와 함께 게시된 체크섬과 일치합니다.
+      <translation>업데이트 %1은(는) SoundCurrent 릴리스 키로 서명되었으며 게시된 체크섬과 일치합니다.
 
 %2이(가) 종료되고 설치 프로그램이 열립니다. 지금 설치할까요?</translation>
     </message>

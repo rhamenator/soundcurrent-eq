@@ -1014,8 +1014,8 @@ Do you want to delete it anyway?</source>
       <translation>正在下載更新 %1… %2%</translation>
     </message>
     <message>
-      <source>Downloads the installer from this app's GitHub release, checks that it matches the release's published SHA-256 checksums, then asks before installing.</source>
-      <translation>從此應用程式的 GitHub 發行版本下載安裝程式，檢查它是否與隨發行版本公布的 SHA-256 檢查碼一致，然後在安裝前詢問。</translation>
+      <source>Downloads the installer from this app's GitHub release, checks the release's signature and SHA-256 checksums, then asks before installing.</source>
+      <translation>從此應用程式的 GitHub 發行版本下載安裝程式，檢查發行簽章與 SHA-256 檢查碼，然後在安裝前詢問。</translation>
     </message>
     <message>
       <source>Drag curve points or tune the selected band below.</source>
@@ -3211,6 +3211,10 @@ Do you want to delete it anyway?</source>
       <translation>更新響應無效。未開啟任何安裝程式。</translation>
     </message>
     <message>
+      <source>The update's release signature is missing or invalid. Nothing was installed.</source>
+      <translation>更新的發行簽章遺失或無效。未安裝任何內容。</translation>
+    </message>
+    <message>
       <source>This imports measured RESPONSE, not already-inverted EQ gains. Confirm equipment type. Absolute SPL needs normalization before import.</source>
       <translation>這裡匯入的是實測響應，而非已經反向轉換的等化器增益。請確認設備類型。絕對聲壓位準 SPL 需要在匯入前正規化。</translation>
     </message>
@@ -3372,10 +3376,10 @@ Do you want to delete it anyway?</source>
       <translation>更新 %1 已下載：%2。請結束，在現有應用程式上直接安裝，然後重新開啟。</translation>
     </message>
     <message>
-      <source>Update %1 matches the checksums published with its GitHub release.
+      <source>Update %1 is signed with the SoundCurrent release key and matches its published checksums.
 
 %2 will quit and the installer will open. Install now?</source>
-      <translation>更新 %1 與其 GitHub 發行版本公布的檢查碼一致。
+      <translation>更新 %1 已使用 SoundCurrent 發行金鑰簽署，且與其公布的檢查碼一致。
 
 %2 將結束並開啟安裝程式。要立即安裝嗎？</translation>
     </message>

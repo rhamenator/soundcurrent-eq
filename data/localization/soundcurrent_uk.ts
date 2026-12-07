@@ -1014,8 +1014,8 @@ Do you want to delete it anyway?</source>
       <translation>Завантаження оновлення %1… %2%</translation>
     </message>
     <message>
-      <source>Downloads the installer from this app's GitHub release, checks that it matches the release's published SHA-256 checksums, then asks before installing.</source>
-      <translation>Завантажує інсталятор із випуску цього застосунку на GitHub, перевіряє, що він збігається з контрольними сумами SHA-256, опублікованими з випуском, і запитує перед установленням.</translation>
+      <source>Downloads the installer from this app's GitHub release, checks the release's signature and SHA-256 checksums, then asks before installing.</source>
+      <translation>Завантажує інсталятор із випуску цього застосунку на GitHub, перевіряє підпис випуску й контрольні суми SHA-256 і запитує перед установленням.</translation>
     </message>
     <message>
       <source>Drag curve points or tune the selected band below.</source>
@@ -3211,6 +3211,10 @@ Do you want to delete it anyway?</source>
       <translation>Відповідь служби оновлень була неприпустимою. Інсталятор не відкривався.</translation>
     </message>
     <message>
+      <source>The update's release signature is missing or invalid. Nothing was installed.</source>
+      <translation>Підпис випуску оновлення відсутній або недійсний. Нічого не встановлено.</translation>
+    </message>
+    <message>
       <source>This imports measured RESPONSE, not already-inverted EQ gains. Confirm equipment type. Absolute SPL needs normalization before import.</source>
       <translation>Імпортується виміряна ХАРАКТЕРИСТИКА, а не вже інвертовані значення підсилення EQ. Підтвердьте тип обладнання. Абсолютний SPL потребує нормалізації перед імпортом.</translation>
     </message>
@@ -3372,10 +3376,10 @@ Do you want to delete it anyway?</source>
       <translation>Оновлення %1 завантажено: %2. Завершіть роботу, установіть поверх наявної програми та відкрийте знову.</translation>
     </message>
     <message>
-      <source>Update %1 matches the checksums published with its GitHub release.
+      <source>Update %1 is signed with the SoundCurrent release key and matches its published checksums.
 
 %2 will quit and the installer will open. Install now?</source>
-      <translation>Оновлення %1 збігається з контрольними сумами, опублікованими з його випуском на GitHub.
+      <translation>Оновлення %1 підписано ключем випусків SoundCurrent, і воно збігається з опублікованими контрольними сумами.
 
 %2 закриється, і відкриється інсталятор. Установити зараз?</translation>
     </message>

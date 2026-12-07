@@ -1014,8 +1014,8 @@ Yine de silmek istiyor musunuz?</translation>
       <translation>%1 güncellemesi indiriliyor… %%2</translation>
     </message>
     <message>
-      <source>Downloads the installer from this app's GitHub release, checks that it matches the release's published SHA-256 checksums, then asks before installing.</source>
-      <translation>Yükleyiciyi bu uygulamanın GitHub sürümünden indirir, sürümle yayımlanan SHA-256 sağlama toplamlarıyla eşleştiğini denetler ve yüklemeden önce sorar.</translation>
+      <source>Downloads the installer from this app's GitHub release, checks the release's signature and SHA-256 checksums, then asks before installing.</source>
+      <translation>Yükleyiciyi bu uygulamanın GitHub sürümünden indirir, sürümün imzasını ve SHA-256 sağlama toplamlarını denetler ve yüklemeden önce sorar.</translation>
     </message>
     <message>
       <source>Drag curve points or tune the selected band below.</source>
@@ -3211,6 +3211,10 @@ Yine de silmek istiyor musunuz?</translation>
       <translation>Güncelleme yanıtı geçersizdi. Hiçbir yükleyici açılmadı.</translation>
     </message>
     <message>
+      <source>The update's release signature is missing or invalid. Nothing was installed.</source>
+      <translation>Güncellemenin sürüm imzası eksik veya geçersiz. Hiçbir şey yüklenmedi.</translation>
+    </message>
+    <message>
       <source>This imports measured RESPONSE, not already-inverted EQ gains. Confirm equipment type. Absolute SPL needs normalization before import.</source>
       <translation>Bu işlem ölçülmüş YANITI içe aktarır; önceden tersine çevrilmiş EQ kazançlarını değil. Ekipman türünü doğrulayın. Mutlak SPL içe aktarmadan önce normalleştirilmelidir.</translation>
     </message>
@@ -3372,10 +3376,10 @@ Yine de silmek istiyor musunuz?</translation>
       <translation>%1 güncellemesi indirildi: %2. Çıkın, mevcut uygulamanın üzerine yükleyip yeniden açın.</translation>
     </message>
     <message>
-      <source>Update %1 matches the checksums published with its GitHub release.
+      <source>Update %1 is signed with the SoundCurrent release key and matches its published checksums.
 
 %2 will quit and the installer will open. Install now?</source>
-      <translation>%1 güncellemesi, GitHub sürümüyle yayımlanan sağlama toplamlarıyla eşleşiyor.
+      <translation>%1 güncellemesi SoundCurrent sürüm anahtarıyla imzalanmış ve yayımlanan sağlama toplamlarıyla eşleşiyor.
 
 %2 kapanacak ve yükleyici açılacak. Şimdi yüklensin mi?</translation>
     </message>

@@ -1014,8 +1014,8 @@ Voulez-vous quand même le supprimer ?</translation>
       <translation>Téléchargement de la mise à jour %1… %2 %</translation>
     </message>
     <message>
-      <source>Downloads the installer from this app's GitHub release, checks that it matches the release's published SHA-256 checksums, then asks before installing.</source>
-      <translation>Télécharge le programme d'installation depuis la version GitHub de cette application, vérifie qu'il correspond aux sommes SHA-256 publiées avec la version, puis demande avant d'installer.</translation>
+      <source>Downloads the installer from this app's GitHub release, checks the release's signature and SHA-256 checksums, then asks before installing.</source>
+      <translation>Télécharge le programme d'installation depuis la version GitHub de cette application, vérifie la signature de la version et les sommes SHA-256, puis demande avant d'installer.</translation>
     </message>
     <message>
       <source>Drag curve points or tune the selected band below.</source>
@@ -3211,6 +3211,10 @@ Voulez-vous quand même le supprimer ?</translation>
       <translation>La réponse de mise à jour était invalide. Aucun programme d’installation n’a été ouvert.</translation>
     </message>
     <message>
+      <source>The update's release signature is missing or invalid. Nothing was installed.</source>
+      <translation>La signature de version de la mise à jour est absente ou non valide. Rien n'a été installé.</translation>
+    </message>
+    <message>
       <source>This imports measured RESPONSE, not already-inverted EQ gains. Confirm equipment type. Absolute SPL needs normalization before import.</source>
       <translation>Cet import concerne la RÉPONSE mesurée, et non des gains d’égalisation déjà inversés. Confirmez le type d’équipement. Un niveau SPL absolu doit être normalisé avant l’importation.</translation>
     </message>
@@ -3372,10 +3376,10 @@ Voulez-vous quand même le supprimer ?</translation>
       <translation>La mise à jour %1 est téléchargée : %2. Quittez l’application, installez par-dessus la version existante, puis relancez-la.</translation>
     </message>
     <message>
-      <source>Update %1 matches the checksums published with its GitHub release.
+      <source>Update %1 is signed with the SoundCurrent release key and matches its published checksums.
 
 %2 will quit and the installer will open. Install now?</source>
-      <translation>La mise à jour %1 correspond aux sommes de contrôle publiées avec sa version GitHub.
+      <translation>La mise à jour %1 est signée avec la clé de version de SoundCurrent et correspond à ses sommes de contrôle publiées.
 
 %2 va se fermer et le programme d'installation va s'ouvrir. Installer maintenant ?</translation>
     </message>

@@ -1014,8 +1014,8 @@ Unataka kuifuta hata hivyo?</translation>
       <translation>Inapakua sasisho %1… %2%</translation>
     </message>
     <message>
-      <source>Downloads the installer from this app's GitHub release, checks that it matches the release's published SHA-256 checksums, then asks before installing.</source>
-      <translation>Hupakua kisakinishi kutoka toleo la GitHub la programu hii, hukagua kwamba kinalingana na checksum za SHA-256 zilizochapishwa pamoja na toleo, kisha huuliza kabla ya kusakinisha.</translation>
+      <source>Downloads the installer from this app's GitHub release, checks the release's signature and SHA-256 checksums, then asks before installing.</source>
+      <translation>Hupakua kisakinishi kutoka toleo la GitHub la programu hii, hukagua sahihi ya toleo na checksum za SHA-256, kisha huuliza kabla ya kusakinisha.</translation>
     </message>
     <message>
       <source>Drag curve points or tune the selected band below.</source>
@@ -3211,6 +3211,10 @@ Unataka kuifuta hata hivyo?</translation>
       <translation>Jibu la sasisho halikuwa sahihi. Hakuna kisakinishi kilichofunguliwa.</translation>
     </message>
     <message>
+      <source>The update's release signature is missing or invalid. Nothing was installed.</source>
+      <translation>Sahihi ya toleo la sasisho haipo au si halali. Hakuna kilichosakinishwa.</translation>
+    </message>
+    <message>
       <source>This imports measured RESPONSE, not already-inverted EQ gains. Confirm equipment type. Absolute SPL needs normalization before import.</source>
       <translation>Hii huingiza MWITIKIO uliopimwa, si gain za EQ ambazo tayari zimegeuzwa. Thibitisha aina ya kifaa. SPL kamili inahitaji kusawazishwa kabla ya kuingizwa.</translation>
     </message>
@@ -3372,10 +3376,10 @@ Unataka kuifuta hata hivyo?</translation>
       <translation>Sasisho %1 limepakuliwa: %2. Toka, sakinisha juu ya programu iliyopo, kisha ufungue tena.</translation>
     </message>
     <message>
-      <source>Update %1 matches the checksums published with its GitHub release.
+      <source>Update %1 is signed with the SoundCurrent release key and matches its published checksums.
 
 %2 will quit and the installer will open. Install now?</source>
-      <translation>Sasisho %1 linalingana na checksum zilizochapishwa pamoja na toleo lake la GitHub.
+      <translation>Sasisho %1 limetiwa sahihi kwa ufunguo wa matoleo wa SoundCurrent na linalingana na checksum zilizochapishwa.
 
 %2 itafungwa na kisakinishi kitafunguka. Sakinisha sasa?</translation>
     </message>
