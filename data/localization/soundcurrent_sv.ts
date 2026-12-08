@@ -1010,6 +1010,10 @@ Vill du ta bort den ändå?</translation>
       <extracomment>Displayed dynamic range in dB. Does not change hardware microphone gain.</extracomment>
     </message>
     <message>
+      <source>Double-click an empty spot on the graph to add a band there.</source>
+      <translation>Dubbelklicka på en tom plats i diagrammet för att lägga till ett band där.</translation>
+    </message>
+    <message>
       <source>Downloading update %1…</source>
       <translation>Hämtar uppdatering %1…</translation>
     </message>
@@ -3165,6 +3169,10 @@ Vill du ta bort den ändå?</translation>
       <translation>Testnivån ligger utanför det tillåtna området</translation>
     </message>
     <message>
+      <source>That spot is too close to an existing band. Drag that band instead.</source>
+      <translation>Platsen ligger för nära ett befintligt band. Dra det bandet i stället.</translation>
+    </message>
+    <message>
       <source>The VB-CABLE package is missing. Repair the SoundCurrent installation.</source>
       <translation>VB-CABLE-paketet saknas. Reparera SoundCurrent-installationen.</translation>
       <extracomment>The bundled official VB-CABLE ZIP is absent. Repair the SoundCurrent app installation; do not change speakers or cable hardware.</extracomment>
@@ -3200,6 +3208,10 @@ Vill du ta bort den ändå?</translation>
     <message>
       <source>The driver package is incomplete or Windows cannot verify its signature.</source>
       <translation>Drivrutinspaketet är ofullständigt eller Windows kan inte verifiera dess signatur.</translation>
+    </message>
+    <message>
+      <source>The equalizer already has the most bands (%1).</source>
+      <translation>Equalizern har redan flest möjliga band (%1).</translation>
     </message>
     <message>
       <source>The incomplete VB-CABLE installation was removed. Restart Windows, open %1 again, click Install Driver, then restart once more.</source>
