@@ -1,7 +1,7 @@
 Render: Speakers / Headphones (Realtek Audio)
 Render: CABLE In 16ch (VB-Audio Virtual Cable)
 Render: CABLE Input (VB-Audio Virtual Cable)
-Render: FxSound Speakers (FxSound Audio Enhancer)
+Render: [redacted third-party enhancer endpoint]
 Capture: CABLE Output (VB-Audio Virtual Cable)
 Test source original volume 0.220, mute 0
 Bridge: Processing audio through the selected output
