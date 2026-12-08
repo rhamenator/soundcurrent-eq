@@ -3298,9 +3298,12 @@ private:
         updateUndoButtons();
     }
 
+    // Lock EQ also holds the history, as the Studio page's lock does.
+    bool equalizerLocked() const { return lockButton_ && lockButton_->isChecked(); }
+
     void updateUndoButtons() {
-        undoButton_->setEnabled(!undoStack_.isEmpty());
-        redoButton_->setEnabled(!redoStack_.isEmpty());
+        undoButton_->setEnabled(!equalizerLocked() && !undoStack_.isEmpty());
+        redoButton_->setEnabled(!equalizerLocked() && !redoStack_.isEmpty());
     }
 
     void commitChange() {
@@ -3308,13 +3311,13 @@ private:
     }
 
     void undoChange() {
-        if (undoStack_.isEmpty()) return;
+        if (equalizerLocked() || undoStack_.isEmpty()) return;
         redoStack_.append(snapshot());
         restoreSnapshot(undoStack_.takeLast());
     }
 
     void redoChange() {
-        if (redoStack_.isEmpty()) return;
+        if (equalizerLocked() || redoStack_.isEmpty()) return;
         undoStack_.append(snapshot());
         if (undoStack_.size() > 50) undoStack_.removeFirst();
         restoreSnapshot(redoStack_.takeLast());
@@ -3382,6 +3385,7 @@ private:
         curve_->setLocked(!editable);
         if (!calibrating_) calibrationStart_->setEnabled(editable && soundcurrent::microphone::allowed());
         for (auto *slider : sliders_) slider->setEnabled(editable);
+        updateUndoButtons();
     }
 
     void fitToDisplay() {
@@ -5501,6 +5505,23 @@ int main(int argc, char **argv) {
         const int jbl=speakers->findData("JBL 305P Mark ii");if(jbl<0)qFatal("Filtered JBL speaker missing");speakers->setCurrentIndex(jbl);
         manufacturer->setCurrentText("KEF");undo->click();if(speakers->currentData().toString()!="Kali LP-6v2")qFatal("Undo lost filtered speaker");
         undo->click();manufacturer->setCurrentIndex(0);speakerType->setCurrentIndex(0);
+        {   // Lock EQ also stops Undo and Redo, by button or shortcut.
+            firstBandSlider()->setValue(6);
+            firstBandSlider()->setValue(4);
+            undo->click();
+            const int held = firstBandSlider()->value();
+            QList<QShortcut *> keys;
+            for (auto *shortcut : testWindow.findChildren<QShortcut *>())
+                if (shortcut->key() == QKeySequence(QKeySequence::Undo) || shortcut->key() == QKeySequence(QKeySequence::Redo))
+                    keys.append(shortcut);
+            lock->click();
+            if (undo->isEnabled() || redo->isEnabled()) qFatal("Lock left Undo or Redo enabled");
+            for (auto *shortcut : keys) emit shortcut->activated();
+            if (firstBandSlider()->value() != held) qFatal("Undo or Redo changed a locked equalizer");
+            lock->click();
+            if (!undo->isEnabled() || !redo->isEnabled()) qFatal("Unlock did not restore Undo and Redo");
+            undo->click();
+        }
         lock->click();
         if (!lock->isChecked() || firstBandSlider()->isEnabled() || presets->isEnabled() ||
             outputGain->isEnabled() || balance->isEnabled() || speakers->isEnabled() || bassEffect->isEnabled())
