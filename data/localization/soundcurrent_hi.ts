@@ -2564,6 +2564,10 @@ Do you want to delete it anyway?</source>
       <extracomment>Reapply the last undone text edit; does not reset the audio profile.</extracomment>
     </message>
     <message>
+      <source>Redo last undone equalizer change</source>
+      <translation>पूर्ववत किया गया अंतिम इक्वलाइज़र बदलाव फिर करें</translation>
+    </message>
+    <message>
       <source>Reference comparisons include the source, room and reference microphone. They are not an isolated or certified microphone measurement.</source>
       <translation>संदर्भ तुलना में ध्वनि स्रोत, कमरा और संदर्भ माइक्रोफ़ोन शामिल होते हैं। यह केवल माइक्रोफ़ोन का अलग या प्रमाणित मापन नहीं है।</translation>
     </message>
@@ -2672,6 +2676,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Restore Defaults</source>
       <translation>डिफ़ॉल्ट बहाल करें</translation>
+    </message>
+    <message>
+      <source>Restore the EQ setting you undid (%1)</source>
+      <translation>पूर्ववत की गई EQ सेटिंग बहाल करें (%1)</translation>
     </message>
     <message>
       <source>Restore the previous EQ setting (Ctrl+Z)</source>

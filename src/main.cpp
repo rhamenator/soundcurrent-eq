@@ -22,6 +22,7 @@
 
 #include "dsp.h"
 #include "update_panel.h"
+#include "undo_redo.h"
 #include "automatic_output.h"
 #include "startup_controls.h"
 #include "audio_buffering_panel.h"
@@ -2632,6 +2633,11 @@ public:
         undoButton_->setToolTip(SC_TR("Restore the previous EQ setting (Ctrl+Z)"));
         undoButton_->setEnabled(false);
         presetRow->addWidget(undoButton_);
+        redoButton_ = new QPushButton(SC_TR("Redo"));
+        redoButton_->setAccessibleName(SC_TR("Redo last undone equalizer change"));
+        redoButton_->setToolTip(SC_TR("Restore the EQ setting you undid (%1)").arg(soundcurrent::redoShortcutText()));
+        redoButton_->setEnabled(false);
+        presetRow->addWidget(redoButton_);
         presetLayout->addWidget(presetRow);
         root->addWidget(presetBox);
 
@@ -2831,6 +2837,9 @@ public:
         connect(undoButton_, &QPushButton::clicked, this, [this] { undoChange(); });
         auto *undoShortcut = new QShortcut(QKeySequence::Undo, this);
         connect(undoShortcut, &QShortcut::activated, this, [this] { undoChange(); });
+        connect(redoButton_, &QPushButton::clicked, this, [this] { redoChange(); });
+        auto *redoShortcut = new QShortcut(QKeySequence::Redo, this);
+        connect(redoShortcut, &QShortcut::activated, this, [this] { redoChange(); });
         connect(outputGain_, &QSlider::valueChanged, this, [this](int) {
             recordChange(outputGain_);
             const double value = outputGainDb();
@@ -3241,9 +3250,16 @@ private:
             undoStack_.append(currentSnapshot_);
             if (undoStack_.size() > 50) undoStack_.removeFirst();
         }
+        // A new edit replaces whatever was undone.
+        redoStack_.clear();
         lastChangeSource_ = source;
         changeClock_.restart();
-        undoButton_->setEnabled(true);
+        updateUndoButtons();
+    }
+
+    void updateUndoButtons() {
+        undoButton_->setEnabled(!undoStack_.isEmpty());
+        redoButton_->setEnabled(!redoStack_.isEmpty());
     }
 
     void commitChange() {
@@ -3252,7 +3268,18 @@ private:
 
     void undoChange() {
         if (undoStack_.isEmpty()) return;
-        const auto previous = undoStack_.takeLast();
+        redoStack_.append(snapshot());
+        restoreSnapshot(undoStack_.takeLast());
+    }
+
+    void redoChange() {
+        if (redoStack_.isEmpty()) return;
+        undoStack_.append(snapshot());
+        if (undoStack_.size() > 50) undoStack_.removeFirst();
+        restoreSnapshot(redoStack_.takeLast());
+    }
+
+    void restoreSnapshot(const EqSnapshot &previous) {
         restoring_ = true;
         {
             const QSignalBlocker presetBlock(presetCombo_);
@@ -3290,7 +3317,7 @@ private:
         currentSnapshot_ = snapshot();
         lastChangeSource_ = nullptr;
         changeClock_.invalidate();
-        undoButton_->setEnabled(!undoStack_.isEmpty());
+        updateUndoButtons();
     }
 
     void updateControlsLock() {
@@ -4535,6 +4562,7 @@ private:
     QPushButton *resetButton_ = nullptr;
     QPushButton *lockButton_ = nullptr;
     QPushButton *undoButton_ = nullptr;
+    QPushButton *redoButton_ = nullptr;
     QCheckBox *power_ = nullptr;
     QSlider *outputGain_ = nullptr;
     QLabel *outputGainValue_ = nullptr;
@@ -4567,6 +4595,7 @@ private:
     int selected_ = 0;
     EqSnapshot currentSnapshot_;
     QVector<EqSnapshot> undoStack_;
+    QVector<EqSnapshot> redoStack_;
     QElapsedTimer changeClock_;
     QObject *lastChangeSource_ = nullptr;
     bool snapshotReady_ = false;
@@ -5237,12 +5266,13 @@ int main(int argc, char **argv) {
             qFatal("Selected-band editing failed");
         count->setValue(15);
         if (bandSliderCount() != 15) qFatal("Band-count change failed");
-        QPushButton *lock = nullptr, *undo = nullptr;
+        QPushButton *lock = nullptr, *undo = nullptr, *redo = nullptr;
         for (auto *button : testWindow.findChildren<QPushButton *>()) {
             if (button->accessibleName() == "Lock equalizer settings") lock = button;
             if (button->accessibleName() == "Undo last equalizer change") undo = button;
+            if (button->accessibleName() == "Redo last undone equalizer change") redo = button;
         }
-        if (!lock || !undo) qFatal("Lock or Undo control is missing");
+        if (!lock || !undo || !redo) qFatal("Lock, Undo or Redo control is missing");
         auto firstBandSlider = [&testWindow] {
             for (auto *slider : testWindow.findChildren<QSlider *>())
                 if (slider->accessibleName() == "Band 1 gain") return slider;
@@ -5259,15 +5289,28 @@ int main(int argc, char **argv) {
         band = firstBandSlider();
         if (!band || band->value() != 0 || presets->currentText() != "Flat")
             qFatal("Undo did not restore the previous band and preset");
+        if (!redo->isEnabled()) qFatal("Undo did not make Redo available");
+        redo->click();
+        if (firstBandSlider()->value() != 6 || redo->isEnabled() || !undo->isEnabled())
+            qFatal("Redo did not restore the undone band change");
+        undo->click();
+        if (firstBandSlider()->value() != 0 || presets->currentText() != "Flat")
+            qFatal("Undo after Redo did not restore the band");
         presets->setCurrentText("Deep Bass");
+        if (redo->isEnabled()) qFatal("A new EQ change did not clear Redo");
         undo->click();
         if (presets->currentText() != "Flat" || firstBandSlider()->value() != 0)
             qFatal("Undo did not restore the previous preset");
+        redo->click();
+        if (presets->currentText() != "Deep Bass") qFatal("Redo did not restore the undone preset");
+        undo->click();
+        if (presets->currentText() != "Flat") qFatal("Undo after preset Redo failed");
         soundcurrent::EnhancementControls *effects=nullptr;
         for(auto *widget:testWindow.findChildren<QWidget *>())if(auto *controls=dynamic_cast<soundcurrent::EnhancementControls *>(widget))effects=controls;
         if(!effects)qFatal("Enhancement controls missing");
         auto *bassEffect=effects->findChildren<QSlider *>().at(4);const int originalBass=bassEffect->value();
-        bassEffect->setValue(50);undo->click();if(bassEffect->value()!=originalBass)qFatal("Enhancement undo failed");
+        bassEffect->setValue(50);if(redo->isEnabled())qFatal("An enhancement change did not clear Redo");undo->click();if(bassEffect->value()!=originalBass)qFatal("Enhancement undo failed");
+        redo->click();if(bassEffect->value()!=50)qFatal("Enhancement redo failed");undo->click();if(bassEffect->value()!=originalBass)qFatal("Enhancement undo after redo failed");
         const int originalOutputGain = outputGain->value();
         outputGain->setValue(-120);
         if (QSettings().value("outputGainDb").toDouble() != -60.0)
