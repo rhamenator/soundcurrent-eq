@@ -198,6 +198,8 @@ Section "SoundCurrent EQ" main
     ${If} $0 == 3010
       SetRebootFlag true
     ${ElseIf} $0 != 0
+      ; Stay on this page: the message points at the setup details.
+      SetAutoClose false
       DetailPrint "$(SCSetupRetryProgress)"
       MessageBox MB_OK|MB_ICONINFORMATION "$(SCSetupFailedAppInstalled)"
     ${EndIf}
