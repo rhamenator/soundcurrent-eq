@@ -179,7 +179,7 @@ paid licenses. The bundled archive retains the vendor's original readme and
 license. The last-app uninstaller offers shared VB-CABLE removal through the official vendor setup; keep it if another program or user needs it.
 
 For source builds, use Windows with Visual Studio 2022 C++ tools, CMake,
-7-Zip, and NSIS. In PowerShell, run:
+7-Zip, and NSIS. In PowerShell 7 (`pwsh`), not Windows PowerShell 5.1, run:
 
 ```powershell
 ./scripts/install-windows-qt.ps1
