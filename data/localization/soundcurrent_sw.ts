@@ -2564,6 +2564,10 @@ Unataka kuifuta hata hivyo?</translation>
       <extracomment>Reapply the last undone text edit; does not reset the audio profile.</extracomment>
     </message>
     <message>
+      <source>Redo last undone equalizer change</source>
+      <translation>Rudia mabadiliko ya mwisho ya kisawazishi yaliyotenduliwa</translation>
+    </message>
+    <message>
       <source>Reference comparisons include the source, room and reference microphone. They are not an isolated or certified microphone measurement.</source>
       <translation>Ulinganisho wa rejea unajumuisha chanzo cha sauti, chumba na maikrofoni ya rejea. Hauwakilishi kipimo cha maikrofoni pekee wala kipimo kilichothibitishwa.</translation>
     </message>
@@ -2672,6 +2676,10 @@ Unataka kuifuta hata hivyo?</translation>
     <message>
       <source>Restore Defaults</source>
       <translation>Rejesha mipangilio ya awali</translation>
+    </message>
+    <message>
+      <source>Restore the EQ setting you undid (%1)</source>
+      <translation>Rejesha mpangilio wa EQ uliotendua (%1)</translation>
     </message>
     <message>
       <source>Restore the previous EQ setting (Ctrl+Z)</source>

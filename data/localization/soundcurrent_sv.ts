@@ -2564,6 +2564,10 @@ Vill du ta bort den ändå?</translation>
       <extracomment>Reapply the last undone text edit; does not reset the audio profile.</extracomment>
     </message>
     <message>
+      <source>Redo last undone equalizer change</source>
+      <translation>Gör om senast ångrade equalizerändringen</translation>
+    </message>
+    <message>
       <source>Reference comparisons include the source, room and reference microphone. They are not an isolated or certified microphone measurement.</source>
       <translation>Referensjämförelser omfattar ljudkällan, rummet och referensmikrofonen. De är inte en isolerad eller certifierad mikrofonmätning.</translation>
     </message>
@@ -2672,6 +2676,10 @@ Vill du ta bort den ändå?</translation>
     <message>
       <source>Restore Defaults</source>
       <translation>Återställ standardinställningar</translation>
+    </message>
+    <message>
+      <source>Restore the EQ setting you undid (%1)</source>
+      <translation>Återställ EQ-inställningen du ångrade (%1)</translation>
     </message>
     <message>
       <source>Restore the previous EQ setting (Ctrl+Z)</source>
