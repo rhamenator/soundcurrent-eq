@@ -1,0 +1,12 @@
+# SoundCurrent EQ 1.3.11
+
+## Windows and Linux
+
+- **Redo** now sits next to every **Undo**: on the Equalizer page and in the equipment profile editor. It restores the change you last undid. Making a new change clears Redo.
+- The Redo keyboard shortcut is the platform's usual one (Ctrl+Y or Ctrl+Shift+Z on Windows, Ctrl+Shift+Z on Linux). The button tooltips show it.
+- The Undo and Redo shortcuts now act only while the Equalizer page is shown. Before this, pressing Undo on the Settings or Analysis page could change the equalizer you couldn't see.
+- Documentation and license notices now refer to third-party audio enhancers in general terms. This change was in 1.3.10, which was not signed.
+
+## Upgrade
+
+On Windows, once this release is signed, **Settings** offers **Install update** from 1.3.9. You can also use **Quit**, then install 1.3.11 over the existing application. Settings, setups, and custom profiles are retained.
