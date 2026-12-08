@@ -3302,8 +3302,8 @@ private:
     bool equalizerLocked() const { return lockButton_ && lockButton_->isChecked(); }
 
     void updateUndoButtons() {
-        undoButton_->setEnabled(!equalizerLocked() && !undoStack_.isEmpty());
-        redoButton_->setEnabled(!equalizerLocked() && !redoStack_.isEmpty());
+        soundcurrent::setHistoryButtonEnabled(undoButton_, !equalizerLocked() && !undoStack_.isEmpty());
+        soundcurrent::setHistoryButtonEnabled(redoButton_, !equalizerLocked() && !redoStack_.isEmpty());
     }
 
     void commitChange() {
@@ -4907,6 +4907,9 @@ int main(int argc, char **argv) {
                                 border-radius: 7px; padding: 7px 10px; }
         QPushButton:hover, QComboBox:hover { background: #385572; }
         QPushButton:checked { background: #1f746e; border-color: #55d7c3; }
+        QPushButton:disabled, QComboBox:disabled { background: #1b2736; color: #7b8798;
+                                                  border-color: #334357; }
+        QPushButton:checked:disabled { background: #1d3f44; color: #9db4b2; border-color: #3d7a72; }
         QComboBox QAbstractItemView { background: #26374d; selection-background-color: #2c9d91; }
         QSlider::groove:vertical { background: #344762; width: 7px; border-radius: 3px; }
         QSlider::handle:vertical { background: #eafbf7; height: 16px; margin: 0 -6px; border-radius: 8px; }
@@ -5530,6 +5533,21 @@ int main(int argc, char **argv) {
             undo->click();
             if (firstBandSlider()->value() != 2) qFatal("Locked shortcuts disturbed the Undo history");
             undo->click();
+        }
+        {   // Running out of history must not send focus to a field that would
+            // take Ctrl+Z, and a disabled button must look disabled.
+            int redone = 0, undone = 0;
+            redo->setFocus();
+            while (redo->isEnabled() && redone < 100) { redo->click(); ++redone; }
+            if (!redone || testWindow.focusWidget() != redo->parentWidget())
+                qFatal("Running out of Redo moved focus to another control");
+            const auto disabledLook = redo->grab().toImage();
+            undo->setFocus();
+            while (undo->isEnabled() && undone < 100) { undo->click(); ++undone; }
+            if (testWindow.focusWidget() != undo->parentWidget())
+                qFatal("Running out of Undo moved focus to another control");
+            if (redo->grab().toImage() == disabledLook) qFatal("Disabled buttons look enabled");
+            for (; undone > redone; --undone) redo->click();
         }
         lock->click();
         if (!lock->isChecked() || firstBandSlider()->isEnabled() || presets->isEnabled() ||
