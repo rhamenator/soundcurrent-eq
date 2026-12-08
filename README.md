@@ -461,10 +461,8 @@ render streams use VB-CABLE to connect the system output to the selected
 physical playback device.
 
 Licensed under [GNU GPL version 3 only](LICENSE). SoundCurrent EQ is an
-independent project and is not affiliated with FxSound. Its adjustable EQ
-workflow was informed by
-[FxSound's public documentation](https://github.com/fxsound2/fxsound-app/blob/main/docs/COMMAND_LINE_OPTIONS.md);
-no FxSound code or artwork is included.
+independent project and is not affiliated with any third-party audio enhancer.
+No third-party enhancer code or artwork is included.
 
 ## Equipment profile development
 
