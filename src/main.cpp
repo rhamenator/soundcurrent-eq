@@ -2127,6 +2127,7 @@ public:
         scroll_->setLayoutDirection(Qt::LeftToRight);
         scroll_->setWidgetResizable(true);
         tabs_ = new QTabWidget;
+        tabs_->setObjectName("mainPages");
         tabs_->setUsesScrollButtons(true);
         tabs_->setElideMode(Qt::ElideRight);
         tabs_->setAccessibleName(SC_TR("Equalizer and configuration pages"));
@@ -2836,10 +2837,11 @@ public:
         });
         connect(undoButton_, &QPushButton::clicked, this, [this] { undoChange(); });
         auto *undoShortcut = new QShortcut(QKeySequence::Undo, this);
-        connect(undoShortcut, &QShortcut::activated, this, [this] { undoChange(); });
+        // Only while the Equalizer page is shown, so hidden settings never change.
+        connect(undoShortcut, &QShortcut::activated, this, [this] { if (tabs_->currentIndex() == 0) undoChange(); });
         connect(redoButton_, &QPushButton::clicked, this, [this] { redoChange(); });
         auto *redoShortcut = new QShortcut(QKeySequence::Redo, this);
-        connect(redoShortcut, &QShortcut::activated, this, [this] { redoChange(); });
+        connect(redoShortcut, &QShortcut::activated, this, [this] { if (tabs_->currentIndex() == 0) redoChange(); });
         connect(outputGain_, &QSlider::valueChanged, this, [this](int) {
             recordChange(outputGain_);
             const double value = outputGainDb();
@@ -5296,6 +5298,21 @@ int main(int argc, char **argv) {
         undo->click();
         if (firstBandSlider()->value() != 0 || presets->currentText() != "Flat")
             qFatal("Undo after Redo did not restore the band");
+        {
+            auto *pages = testWindow.findChild<QTabWidget *>("mainPages");
+            QShortcut *redoKey = nullptr;
+            for (auto *shortcut : testWindow.findChildren<QShortcut *>())
+                if (shortcut->key() == QKeySequence(QKeySequence::Redo)) redoKey = shortcut;
+            if (!pages || !redoKey) qFatal("Pages or the Redo shortcut are missing");
+            pages->setCurrentIndex(1);
+            emit redoKey->activated();
+            pages->setCurrentIndex(0);
+            if (firstBandSlider()->value() != 0 || !redo->isEnabled())
+                qFatal("The Redo shortcut changed the Equalizer page while another page was shown");
+            emit redoKey->activated();
+            if (firstBandSlider()->value() != 6) qFatal("The Redo shortcut did not act on the Equalizer page");
+            undo->click();
+        }
         presets->setCurrentText("Deep Bass");
         if (redo->isEnabled()) qFatal("A new EQ change did not clear Redo");
         undo->click();
