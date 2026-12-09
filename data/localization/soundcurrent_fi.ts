@@ -288,8 +288,8 @@ Haluatko silti poistaa sen?</translation>
       <translation>Sovelluspäivitys on asennettu. Ota se käyttöön valitsemalla Lopeta ja avaamalla sovellus uudelleen; tämän ikkunan sulkeminen jättää vanhan version käyntiin.</translation>
     </message>
     <message>
-      <source>Analysis</source>
-      <translation>Analyysi</translation>
+      <source>Analysis &amp;&amp; calibration</source>
+      <translation>Analyysi &amp;&amp; kalibrointi</translation>
     </message>
     <message>
       <source>Analysis sample rate</source>
@@ -555,6 +555,10 @@ Haluatko silti poistaa sen?</translation>
     <message>
       <source>Calibration tone level</source>
       <translation>Kalibrointiäänen taso</translation>
+    </message>
+    <message>
+      <source>Calibration works with the graph views. Choose a view other than Tuner.</source>
+      <translation>Kalibrointi toimii kaavionäkymissä. Valitse jokin muu näkymä kuin Viritin.</translation>
     </message>
     <message>
       <source>Cancel</source>
@@ -2264,6 +2268,10 @@ Haluatko silti poistaa sen?</translation>
     <message>
       <source>Output has no volume channels</source>
       <translation>Lähdössä ei ole äänenvoimakkuuskanavia</translation>
+    </message>
+    <message>
+      <source>Output, buffering, appearance, language, startup and updates</source>
+      <translation>Lähtö, puskurointi, ulkoasu, kieli, käynnistys ja päivitykset</translation>
     </message>
     <message>
       <source>Overall output</source>

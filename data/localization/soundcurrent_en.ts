@@ -288,8 +288,8 @@ Do you want to delete it anyway?</translation>
       <translation>An application update was installed. Use Quit and reopen to load it; closing this window keeps the old version running.</translation>
     </message>
     <message>
-      <source>Analysis</source>
-      <translation>Analysis</translation>
+      <source>Analysis &amp;&amp; calibration</source>
+      <translation>Analysis &amp;&amp; calibration</translation>
     </message>
     <message>
       <source>Analysis sample rate</source>
@@ -555,6 +555,10 @@ Do you want to delete it anyway?</translation>
     <message>
       <source>Calibration tone level</source>
       <translation>Calibration tone level</translation>
+    </message>
+    <message>
+      <source>Calibration works with the graph views. Choose a view other than Tuner.</source>
+      <translation>Calibration works with the graph views. Choose a view other than Tuner.</translation>
     </message>
     <message>
       <source>Cancel</source>
@@ -2264,6 +2268,10 @@ Do you want to delete it anyway?</translation>
     <message>
       <source>Output has no volume channels</source>
       <translation>Output has no volume channels</translation>
+    </message>
+    <message>
+      <source>Output, buffering, appearance, language, startup and updates</source>
+      <translation>Output, buffering, appearance, language, startup and updates</translation>
     </message>
     <message>
       <source>Overall output</source>
