@@ -508,6 +508,10 @@ Bạn vẫn muốn xóa không?</translation>
       <extracomment>Instrument tuner preset for standard bass-guitar strings.</extracomment>
     </message>
     <message>
+      <source>Black</source>
+      <translation>Đen</translation>
+    </message>
+    <message>
       <source>Blue</source>
       <translation>Xanh dương</translation>
     </message>
@@ -665,6 +669,10 @@ Bạn vẫn muốn xóa không?</translation>
       <source>Change to list view mode</source>
       <translation>Chuyển sang dạng danh sách</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
+    </message>
+    <message>
+      <source>Changes take effect at once. Dark is SoundCurrent's original look. Follow system switches between Dark and Light with your system setting, and uses High contrast when it is turned on. Any accent color can go with any theme, and is adjusted where needed so text stays readable.</source>
+      <translation>Thay đổi có hiệu lực ngay. Tối là giao diện gốc của SoundCurrent. Theo hệ thống chuyển giữa Tối và Sáng theo cài đặt hệ thống, và dùng Độ tương phản cao khi được bật. Màu nhấn nào cũng dùng được với chủ đề nào, và được điều chỉnh khi cần để chữ vẫn dễ đọc.</translation>
     </message>
     <message>
       <source>Channel</source>
@@ -1231,6 +1239,10 @@ Bạn vẫn muốn xóa không?</translation>
       <translation>Loại thiết bị</translation>
     </message>
     <message>
+      <source>Espresso</source>
+      <translation>Espresso</translation>
+    </message>
+    <message>
       <source>Estimate profile</source>
       <translation>Ước tính cấu hình</translation>
     </message>
@@ -1397,8 +1409,8 @@ Bạn vẫn muốn xóa không?</translation>
       <translation>Theo hệ thống</translation>
     </message>
     <message>
-      <source>Follow system switches between light and dark with your system setting, and uses high contrast when it is turned on. Accent colors are adjusted where needed so text stays readable.</source>
-      <translation>Theo hệ thống sẽ chuyển giữa sáng và tối theo cài đặt hệ thống của bạn, và dùng độ tương phản cao khi chế độ này được bật. Màu nhấn được điều chỉnh khi cần để chữ vẫn dễ đọc.</translation>
+      <source>Forest</source>
+      <translation>Rừng</translation>
     </message>
     <message>
       <source>Forward</source>
@@ -1461,6 +1473,10 @@ Bạn vẫn muốn xóa không?</translation>
     <message>
       <source>Gold</source>
       <translation>Vàng kim</translation>
+    </message>
+    <message>
+      <source>Graphite</source>
+      <translation>Than chì</translation>
     </message>
     <message>
       <source>Gray</source>
@@ -1777,6 +1793,10 @@ Bạn vẫn muốn xóa không?</translation>
       <translation>Thiết lập ngôn ngữ và vùng</translation>
     </message>
     <message>
+      <source>Lavender</source>
+      <translation>Oải hương</translation>
+    </message>
+    <message>
       <source>Left</source>
       <translation>Trái</translation>
     </message>
@@ -2034,8 +2054,16 @@ Bạn vẫn muốn xóa không?</translation>
       <translation>Đã hết thời gian chờ khởi động micrô</translation>
     </message>
     <message>
+      <source>Midnight</source>
+      <translation>Nửa đêm</translation>
+    </message>
+    <message>
       <source>Minimum frequency</source>
       <translation>Tần số tối thiểu</translation>
+    </message>
+    <message>
+      <source>Mint</source>
+      <translation>Bạc hà</translation>
     </message>
     <message>
       <source>Mix</source>
@@ -2167,6 +2195,10 @@ Bạn vẫn muốn xóa không?</translation>
       <translation>OK</translation>
     </message>
     <message>
+      <source>Ocean</source>
+      <translation>Đại dương</translation>
+    </message>
+    <message>
       <source>Octave</source>
       <translation>Quãng tám</translation>
     </message>
@@ -2285,6 +2317,10 @@ Bạn vẫn muốn xóa không?</translation>
       <source>Panel speaker</source>
       <translation>Loa dạng tấm</translation>
       <extracomment>Panel-format speaker category, including planar/electrostatic models; not an application UI panel.</extracomment>
+    </message>
+    <message>
+      <source>Paper</source>
+      <translation>Giấy</translation>
     </message>
     <message>
       <source>Parent directory</source>
@@ -2786,6 +2822,10 @@ Bạn vẫn muốn xóa không?</translation>
       <translation>Rock</translation>
     </message>
     <message>
+      <source>Rose</source>
+      <translation>Hồng</translation>
+    </message>
+    <message>
       <source>Save</source>
       <translation>Lưu</translation>
     </message>
@@ -3030,6 +3070,10 @@ Bạn vẫn muốn xóa không?</translation>
     <message>
       <source>Size test playback buffer</source>
       <translation>Xác định kích thước bộ đệm phát thử nghiệm</translation>
+    </message>
+    <message>
+      <source>Sky</source>
+      <translation>Bầu trời</translation>
     </message>
     <message>
       <source>Small Speakers</source>
@@ -3692,6 +3736,10 @@ Bạn vẫn muốn xóa không?</translation>
     <message>
       <source>Windows will request administrator approval for the signed driver manager. Setup will tell you if a restart is required.</source>
       <translation>Windows sẽ yêu cầu quản trị viên chấp thuận cho trình quản lý trình điều khiển đã ký. Trình cài đặt sẽ cho biết có cần khởi động lại hay không.</translation>
+    </message>
+    <message>
+      <source>Wine</source>
+      <translation>Rượu vang</translation>
     </message>
     <message>
       <source>Write speaker buffer</source>

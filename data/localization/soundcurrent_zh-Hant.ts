@@ -508,6 +508,10 @@ Do you want to delete it anyway?</source>
       <extracomment>Instrument tuner preset for standard bass-guitar strings.</extracomment>
     </message>
     <message>
+      <source>Black</source>
+      <translation>黑色</translation>
+    </message>
+    <message>
       <source>Blue</source>
       <translation>藍色</translation>
     </message>
@@ -665,6 +669,10 @@ Do you want to delete it anyway?</source>
       <source>Change to list view mode</source>
       <translation>切換到列表檢視模式</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
+    </message>
+    <message>
+      <source>Changes take effect at once. Dark is SoundCurrent's original look. Follow system switches between Dark and Light with your system setting, and uses High contrast when it is turned on. Any accent color can go with any theme, and is adjusted where needed so text stays readable.</source>
+      <translation>變更會立即生效。深色是 SoundCurrent 的原始外觀。「跟隨系統」會依系統設定在深色與淺色之間切換，開啟高對比時則使用高對比。任何強調色都可搭配任何主題，並會在需要時調整，讓文字保持清晰易讀。</translation>
     </message>
     <message>
       <source>Channel</source>
@@ -1231,6 +1239,10 @@ Do you want to delete it anyway?</source>
       <translation>設備類型</translation>
     </message>
     <message>
+      <source>Espresso</source>
+      <translation>濃縮咖啡</translation>
+    </message>
+    <message>
       <source>Estimate profile</source>
       <translation>估算設定檔</translation>
     </message>
@@ -1397,8 +1409,8 @@ Do you want to delete it anyway?</source>
       <translation>跟隨系統</translation>
     </message>
     <message>
-      <source>Follow system switches between light and dark with your system setting, and uses high contrast when it is turned on. Accent colors are adjusted where needed so text stays readable.</source>
-      <translation>「跟隨系統」會依照系統設定在淺色與深色之間切換，並在開啟高對比時使用高對比。必要時會調整強調色，讓文字保持清晰易讀。</translation>
+      <source>Forest</source>
+      <translation>森林</translation>
     </message>
     <message>
       <source>Forward</source>
@@ -1461,6 +1473,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Gold</source>
       <translation>金色</translation>
+    </message>
+    <message>
+      <source>Graphite</source>
+      <translation>石墨</translation>
     </message>
     <message>
       <source>Gray</source>
@@ -1777,6 +1793,10 @@ Do you want to delete it anyway?</source>
       <translation>語言與區域設定</translation>
     </message>
     <message>
+      <source>Lavender</source>
+      <translation>薰衣草</translation>
+    </message>
+    <message>
       <source>Left</source>
       <translation>左</translation>
     </message>
@@ -2034,8 +2054,16 @@ Do you want to delete it anyway?</source>
       <translation>麥克風啟動逾時</translation>
     </message>
     <message>
+      <source>Midnight</source>
+      <translation>午夜</translation>
+    </message>
+    <message>
       <source>Minimum frequency</source>
       <translation>最低頻率</translation>
+    </message>
+    <message>
+      <source>Mint</source>
+      <translation>薄荷</translation>
     </message>
     <message>
       <source>Mix</source>
@@ -2167,6 +2195,10 @@ Do you want to delete it anyway?</source>
       <translation>確定</translation>
     </message>
     <message>
+      <source>Ocean</source>
+      <translation>海洋</translation>
+    </message>
+    <message>
       <source>Octave</source>
       <translation>倍頻程</translation>
     </message>
@@ -2285,6 +2317,10 @@ Do you want to delete it anyway?</source>
       <source>Panel speaker</source>
       <translation>平板喇叭</translation>
       <extracomment>Panel-format speaker category, including planar/electrostatic models; not an application UI panel.</extracomment>
+    </message>
+    <message>
+      <source>Paper</source>
+      <translation>紙張</translation>
     </message>
     <message>
       <source>Parent directory</source>
@@ -2786,6 +2822,10 @@ Do you want to delete it anyway?</source>
       <translation>搖滾</translation>
     </message>
     <message>
+      <source>Rose</source>
+      <translation>玫瑰</translation>
+    </message>
+    <message>
       <source>Save</source>
       <translation>儲存</translation>
     </message>
@@ -3030,6 +3070,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Size test playback buffer</source>
       <translation>確定測試播放緩衝區大小</translation>
+    </message>
+    <message>
+      <source>Sky</source>
+      <translation>天空</translation>
     </message>
     <message>
       <source>Small Speakers</source>
@@ -3692,6 +3736,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Windows will request administrator approval for the signed driver manager. Setup will tell you if a restart is required.</source>
       <translation>Windows 將為已簽署的驅動程式管理工具要求系統管理員核准。安裝程式會告知您是否需要重新啟動。</translation>
+    </message>
+    <message>
+      <source>Wine</source>
+      <translation>酒紅</translation>
     </message>
     <message>
       <source>Write speaker buffer</source>

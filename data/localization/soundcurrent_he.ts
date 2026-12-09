@@ -508,6 +508,10 @@ Do you want to delete it anyway?</source>
       <extracomment>Instrument tuner preset for standard bass-guitar strings.</extracomment>
     </message>
     <message>
+      <source>Black</source>
+      <translation>שחור</translation>
+    </message>
+    <message>
       <source>Blue</source>
       <translation>כחול</translation>
     </message>
@@ -665,6 +669,10 @@ Do you want to delete it anyway?</source>
       <source>Change to list view mode</source>
       <translation>החלף למצב תצוגת רשימה</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
+    </message>
+    <message>
+      <source>Changes take effect at once. Dark is SoundCurrent's original look. Follow system switches between Dark and Light with your system setting, and uses High contrast when it is turned on. Any accent color can go with any theme, and is adjusted where needed so text stays readable.</source>
+      <translation>השינויים חלים מיד. כהה הוא המראה המקורי של SoundCurrent. ‏'לפי המערכת' עובר בין כהה לבהיר לפי הגדרת המערכת, ומשתמש בניגודיות גבוהה כשהיא מופעלת. כל צבע הדגשה מתאים לכל ערכת נושא, והוא מותאם לפי הצורך כדי שהטקסט יישאר קריא.</translation>
     </message>
     <message>
       <source>Channel</source>
@@ -1231,6 +1239,10 @@ Do you want to delete it anyway?</source>
       <translation>סוג הציוד</translation>
     </message>
     <message>
+      <source>Espresso</source>
+      <translation>אספרסו</translation>
+    </message>
+    <message>
       <source>Estimate profile</source>
       <translation>אמידת פרופיל</translation>
     </message>
@@ -1397,8 +1409,8 @@ Do you want to delete it anyway?</source>
       <translation>לפי המערכת</translation>
     </message>
     <message>
-      <source>Follow system switches between light and dark with your system setting, and uses high contrast when it is turned on. Accent colors are adjusted where needed so text stays readable.</source>
-      <translation>האפשרות "לפי המערכת" עוברת בין בהיר לכהה בהתאם להגדרת המערכת שלך, ומשתמשת בניגודיות גבוהה כשהיא מופעלת. צבעי ההדגשה מותאמים לפי הצורך כדי שהטקסט יישאר קריא.</translation>
+      <source>Forest</source>
+      <translation>יער</translation>
     </message>
     <message>
       <source>Forward</source>
@@ -1461,6 +1473,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Gold</source>
       <translation>זהב</translation>
+    </message>
+    <message>
+      <source>Graphite</source>
+      <translation>גרפיט</translation>
     </message>
     <message>
       <source>Gray</source>
@@ -1777,6 +1793,10 @@ Do you want to delete it anyway?</source>
       <translation>שפה והגדרות אזוריות</translation>
     </message>
     <message>
+      <source>Lavender</source>
+      <translation>לבנדר</translation>
+    </message>
+    <message>
       <source>Left</source>
       <translation>שמאל</translation>
     </message>
@@ -2034,8 +2054,16 @@ Do you want to delete it anyway?</source>
       <translation>תם הזמן הקצוב להפעלת המיקרופון</translation>
     </message>
     <message>
+      <source>Midnight</source>
+      <translation>חצות</translation>
+    </message>
+    <message>
       <source>Minimum frequency</source>
       <translation>תדר מינימלי</translation>
+    </message>
+    <message>
+      <source>Mint</source>
+      <translation>מנטה</translation>
     </message>
     <message>
       <source>Mix</source>
@@ -2167,6 +2195,10 @@ Do you want to delete it anyway?</source>
       <translation>אישור</translation>
     </message>
     <message>
+      <source>Ocean</source>
+      <translation>אוקיינוס</translation>
+    </message>
+    <message>
       <source>Octave</source>
       <translation>אוקטבה</translation>
     </message>
@@ -2285,6 +2317,10 @@ Do you want to delete it anyway?</source>
       <source>Panel speaker</source>
       <translation>רמקול פאנל</translation>
       <extracomment>Panel-format speaker category, including planar/electrostatic models; not an application UI panel.</extracomment>
+    </message>
+    <message>
+      <source>Paper</source>
+      <translation>נייר</translation>
     </message>
     <message>
       <source>Parent directory</source>
@@ -2786,6 +2822,10 @@ Do you want to delete it anyway?</source>
       <translation>רוק</translation>
     </message>
     <message>
+      <source>Rose</source>
+      <translation>ורוד</translation>
+    </message>
+    <message>
       <source>Save</source>
       <translation>שמירה</translation>
     </message>
@@ -3030,6 +3070,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Size test playback buffer</source>
       <translation>קביעת גודל מאגר ניגון הבדיקה</translation>
+    </message>
+    <message>
+      <source>Sky</source>
+      <translation>שמיים</translation>
     </message>
     <message>
       <source>Small Speakers</source>
@@ -3692,6 +3736,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Windows will request administrator approval for the signed driver manager. Setup will tell you if a restart is required.</source>
       <translation>Windows יבקש אישור מנהל מערכת עבור תוכנת ניהול מנהלי ההתקנים החתומה. תוכנית ההתקנה תודיע אם נדרשת הפעלה מחדש.</translation>
+    </message>
+    <message>
+      <source>Wine</source>
+      <translation>יין</translation>
     </message>
     <message>
       <source>Write speaker buffer</source>

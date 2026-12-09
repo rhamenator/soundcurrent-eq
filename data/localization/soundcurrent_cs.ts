@@ -508,6 +508,10 @@ Přesto chcete soubor smazat?</translation>
       <extracomment>Instrument tuner preset for standard bass-guitar strings.</extracomment>
     </message>
     <message>
+      <source>Black</source>
+      <translation>Černý</translation>
+    </message>
+    <message>
       <source>Blue</source>
       <translation>Modrá</translation>
     </message>
@@ -665,6 +669,10 @@ Přesto chcete soubor smazat?</translation>
       <source>Change to list view mode</source>
       <translation>Změnit na režim pohledu se seznamem</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
+    </message>
+    <message>
+      <source>Changes take effect at once. Dark is SoundCurrent's original look. Follow system switches between Dark and Light with your system setting, and uses High contrast when it is turned on. Any accent color can go with any theme, and is adjusted where needed so text stays readable.</source>
+      <translation>Změny se projeví ihned. Tmavý je původní vzhled SoundCurrent. Podle systému přepíná mezi Tmavým a Světlým podle nastavení systému a při zapnutí použije Vysoký kontrast. Ke každému motivu lze použít libovolnou barvu zvýraznění; podle potřeby se upraví, aby text zůstal čitelný.</translation>
     </message>
     <message>
       <source>Channel</source>
@@ -1231,6 +1239,10 @@ Přesto chcete soubor smazat?</translation>
       <translation>Typ zařízení</translation>
     </message>
     <message>
+      <source>Espresso</source>
+      <translation>Espresso</translation>
+    </message>
+    <message>
       <source>Estimate profile</source>
       <translation>Odhadnout profil</translation>
     </message>
@@ -1397,8 +1409,8 @@ Přesto chcete soubor smazat?</translation>
       <translation>Podle systému</translation>
     </message>
     <message>
-      <source>Follow system switches between light and dark with your system setting, and uses high contrast when it is turned on. Accent colors are adjusted where needed so text stays readable.</source>
-      <translation>Volba Podle systému přepíná mezi světlým a tmavým vzhledem podle nastavení systému a při zapnutém vysokém kontrastu použije vysoký kontrast. Barvy zvýraznění se v případě potřeby upraví, aby text zůstal čitelný.</translation>
+      <source>Forest</source>
+      <translation>Lesní</translation>
     </message>
     <message>
       <source>Forward</source>
@@ -1461,6 +1473,10 @@ Přesto chcete soubor smazat?</translation>
     <message>
       <source>Gold</source>
       <translation>Zlatá</translation>
+    </message>
+    <message>
+      <source>Graphite</source>
+      <translation>Grafitový</translation>
     </message>
     <message>
       <source>Gray</source>
@@ -1777,6 +1793,10 @@ Přesto chcete soubor smazat?</translation>
       <translation>Jazyk a místní nastavení</translation>
     </message>
     <message>
+      <source>Lavender</source>
+      <translation>Levandulový</translation>
+    </message>
+    <message>
       <source>Left</source>
       <translation>Levý</translation>
     </message>
@@ -2034,8 +2054,16 @@ Přesto chcete soubor smazat?</translation>
       <translation>Vypršel časový limit spuštění mikrofonu</translation>
     </message>
     <message>
+      <source>Midnight</source>
+      <translation>Půlnoční</translation>
+    </message>
+    <message>
       <source>Minimum frequency</source>
       <translation>Minimální frekvence</translation>
+    </message>
+    <message>
+      <source>Mint</source>
+      <translation>Mátový</translation>
     </message>
     <message>
       <source>Mix</source>
@@ -2167,6 +2195,10 @@ Přesto chcete soubor smazat?</translation>
       <translation>OK</translation>
     </message>
     <message>
+      <source>Ocean</source>
+      <translation>Oceánový</translation>
+    </message>
+    <message>
       <source>Octave</source>
       <translation>Oktávová</translation>
     </message>
@@ -2285,6 +2317,10 @@ Přesto chcete soubor smazat?</translation>
       <source>Panel speaker</source>
       <translation>Panelový reproduktor</translation>
       <extracomment>Panel-format speaker category, including planar/electrostatic models; not an application UI panel.</extracomment>
+    </message>
+    <message>
+      <source>Paper</source>
+      <translation>Papírový</translation>
     </message>
     <message>
       <source>Parent directory</source>
@@ -2786,6 +2822,10 @@ Přesto chcete soubor smazat?</translation>
       <translation>Rock</translation>
     </message>
     <message>
+      <source>Rose</source>
+      <translation>Růžový</translation>
+    </message>
+    <message>
       <source>Save</source>
       <translation>Uložit</translation>
     </message>
@@ -3030,6 +3070,10 @@ Přesto chcete soubor smazat?</translation>
     <message>
       <source>Size test playback buffer</source>
       <translation>Zjistit velikost bufferu testovacího přehrávání</translation>
+    </message>
+    <message>
+      <source>Sky</source>
+      <translation>Nebeský</translation>
     </message>
     <message>
       <source>Small Speakers</source>
@@ -3692,6 +3736,10 @@ Přesto chcete soubor smazat?</translation>
     <message>
       <source>Windows will request administrator approval for the signed driver manager. Setup will tell you if a restart is required.</source>
       <translation>Windows požádá o schválení správcem pro digitálně podepsaný program pro správu ovladačů. Instalační program oznámí, zda je nutný restart.</translation>
+    </message>
+    <message>
+      <source>Wine</source>
+      <translation>Vínový</translation>
     </message>
     <message>
       <source>Write speaker buffer</source>

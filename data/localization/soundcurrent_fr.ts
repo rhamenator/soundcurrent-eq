@@ -508,6 +508,10 @@ Voulez-vous quand même le supprimer ?</translation>
       <extracomment>Instrument tuner preset for standard bass-guitar strings.</extracomment>
     </message>
     <message>
+      <source>Black</source>
+      <translation>Noir</translation>
+    </message>
+    <message>
       <source>Blue</source>
       <translation>Bleu</translation>
     </message>
@@ -665,6 +669,10 @@ Voulez-vous quand même le supprimer ?</translation>
       <source>Change to list view mode</source>
       <translation>Affiche la vue sous forme de liste</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
+    </message>
+    <message>
+      <source>Changes take effect at once. Dark is SoundCurrent's original look. Follow system switches between Dark and Light with your system setting, and uses High contrast when it is turned on. Any accent color can go with any theme, and is adjusted where needed so text stays readable.</source>
+      <translation>Les modifications s'appliquent immédiatement. Sombre est l'apparence d'origine de SoundCurrent. Suivre le système alterne entre Sombre et Clair selon le réglage du système et utilise Contraste élevé lorsqu'il est activé. Toute couleur d'accentuation convient à tout thème et est ajustée si nécessaire pour que le texte reste lisible.</translation>
     </message>
     <message>
       <source>Channel</source>
@@ -1231,6 +1239,10 @@ Voulez-vous quand même le supprimer ?</translation>
       <translation>Type d’équipement</translation>
     </message>
     <message>
+      <source>Espresso</source>
+      <translation>Expresso</translation>
+    </message>
+    <message>
       <source>Estimate profile</source>
       <translation>Estimer un profil</translation>
     </message>
@@ -1397,8 +1409,8 @@ Voulez-vous quand même le supprimer ?</translation>
       <translation>Suivre le système</translation>
     </message>
     <message>
-      <source>Follow system switches between light and dark with your system setting, and uses high contrast when it is turned on. Accent colors are adjusted where needed so text stays readable.</source>
-      <translation>« Suivre le système » passe du clair au sombre selon le réglage de votre système et utilise le contraste élevé lorsqu’il est activé. Les couleurs d’accentuation sont ajustées si nécessaire pour que le texte reste lisible.</translation>
+      <source>Forest</source>
+      <translation>Forêt</translation>
     </message>
     <message>
       <source>Forward</source>
@@ -1461,6 +1473,10 @@ Voulez-vous quand même le supprimer ?</translation>
     <message>
       <source>Gold</source>
       <translation>Or</translation>
+    </message>
+    <message>
+      <source>Graphite</source>
+      <translation>Graphite</translation>
     </message>
     <message>
       <source>Gray</source>
@@ -1777,6 +1793,10 @@ Voulez-vous quand même le supprimer ?</translation>
       <translation>Langue et paramètres régionaux</translation>
     </message>
     <message>
+      <source>Lavender</source>
+      <translation>Lavande</translation>
+    </message>
+    <message>
       <source>Left</source>
       <translation>Gauche</translation>
     </message>
@@ -2034,8 +2054,16 @@ Voulez-vous quand même le supprimer ?</translation>
       <translation>Délai dépassé lors du démarrage du microphone</translation>
     </message>
     <message>
+      <source>Midnight</source>
+      <translation>Minuit</translation>
+    </message>
+    <message>
       <source>Minimum frequency</source>
       <translation>Fréquence minimale</translation>
+    </message>
+    <message>
+      <source>Mint</source>
+      <translation>Menthe</translation>
     </message>
     <message>
       <source>Mix</source>
@@ -2167,6 +2195,10 @@ Voulez-vous quand même le supprimer ?</translation>
       <translation>OK</translation>
     </message>
     <message>
+      <source>Ocean</source>
+      <translation>Océan</translation>
+    </message>
+    <message>
       <source>Octave</source>
       <translation>Octave</translation>
     </message>
@@ -2285,6 +2317,10 @@ Voulez-vous quand même le supprimer ?</translation>
       <source>Panel speaker</source>
       <translation>Enceinte à panneau</translation>
       <extracomment>Panel-format speaker category, including planar/electrostatic models; not an application UI panel.</extracomment>
+    </message>
+    <message>
+      <source>Paper</source>
+      <translation>Papier</translation>
     </message>
     <message>
       <source>Parent directory</source>
@@ -2786,6 +2822,10 @@ Voulez-vous quand même le supprimer ?</translation>
       <translation>Rock</translation>
     </message>
     <message>
+      <source>Rose</source>
+      <translation>Rose</translation>
+    </message>
+    <message>
       <source>Save</source>
       <translation>Enregistrer</translation>
     </message>
@@ -3030,6 +3070,10 @@ Voulez-vous quand même le supprimer ?</translation>
     <message>
       <source>Size test playback buffer</source>
       <translation>Déterminer la taille du tampon de lecture de test</translation>
+    </message>
+    <message>
+      <source>Sky</source>
+      <translation>Ciel</translation>
     </message>
     <message>
       <source>Small Speakers</source>
@@ -3692,6 +3736,10 @@ Voulez-vous quand même le supprimer ?</translation>
     <message>
       <source>Windows will request administrator approval for the signed driver manager. Setup will tell you if a restart is required.</source>
       <translation>Windows demandera une autorisation administrateur pour le gestionnaire de pilotes signé. Le programme d’installation vous indiquera si un redémarrage est nécessaire.</translation>
+    </message>
+    <message>
+      <source>Wine</source>
+      <translation>Bordeaux</translation>
     </message>
     <message>
       <source>Write speaker buffer</source>

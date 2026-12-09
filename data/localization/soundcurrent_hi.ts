@@ -508,6 +508,10 @@ Do you want to delete it anyway?</source>
       <extracomment>Instrument tuner preset for standard bass-guitar strings.</extracomment>
     </message>
     <message>
+      <source>Black</source>
+      <translation>काला</translation>
+    </message>
+    <message>
       <source>Blue</source>
       <translation>नीला</translation>
     </message>
@@ -665,6 +669,10 @@ Do you want to delete it anyway?</source>
       <source>Change to list view mode</source>
       <translation>सूची दृश्य में बदलें</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
+    </message>
+    <message>
+      <source>Changes take effect at once. Dark is SoundCurrent's original look. Follow system switches between Dark and Light with your system setting, and uses High contrast when it is turned on. Any accent color can go with any theme, and is adjusted where needed so text stays readable.</source>
+      <translation>बदलाव तुरंत लागू होते हैं। गहरा SoundCurrent का मूल रूप है। सिस्टम के अनुसार आपकी सिस्टम सेटिंग के हिसाब से गहरा और हल्का के बीच बदलता है, और हाई कॉन्ट्रास्ट चालू होने पर उसका उपयोग करता है। कोई भी एक्सेंट रंग किसी भी थीम के साथ चल सकता है, और टेक्स्ट पढ़ने योग्य रखने के लिए ज़रूरत पड़ने पर समायोजित होता है।</translation>
     </message>
     <message>
       <source>Channel</source>
@@ -1231,6 +1239,10 @@ Do you want to delete it anyway?</source>
       <translation>उपकरण का प्रकार</translation>
     </message>
     <message>
+      <source>Espresso</source>
+      <translation>एस्प्रेसो</translation>
+    </message>
+    <message>
       <source>Estimate profile</source>
       <translation>प्रोफ़ाइल का अनुमान लगाएँ</translation>
     </message>
@@ -1397,8 +1409,8 @@ Do you want to delete it anyway?</source>
       <translation>सिस्टम के अनुसार</translation>
     </message>
     <message>
-      <source>Follow system switches between light and dark with your system setting, and uses high contrast when it is turned on. Accent colors are adjusted where needed so text stays readable.</source>
-      <translation>"सिस्टम के अनुसार" आपकी सिस्टम सेटिंग के हिसाब से हल्के और गहरे के बीच बदलता है, और हाई कॉन्ट्रास्ट चालू होने पर उसका उपयोग करता है। टेक्स्ट पढ़ने योग्य बना रहे, इसके लिए ज़रूरत पड़ने पर एक्सेंट रंग समायोजित किए जाते हैं।</translation>
+      <source>Forest</source>
+      <translation>जंगल</translation>
     </message>
     <message>
       <source>Forward</source>
@@ -1461,6 +1473,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Gold</source>
       <translation>सुनहरा</translation>
+    </message>
+    <message>
+      <source>Graphite</source>
+      <translation>ग्रेफ़ाइट</translation>
     </message>
     <message>
       <source>Gray</source>
@@ -1777,6 +1793,10 @@ Do you want to delete it anyway?</source>
       <translation>भाषा और क्षेत्रीय सेटिंग</translation>
     </message>
     <message>
+      <source>Lavender</source>
+      <translation>लैवेंडर</translation>
+    </message>
+    <message>
       <source>Left</source>
       <translation>बायाँ</translation>
     </message>
@@ -2034,8 +2054,16 @@ Do you want to delete it anyway?</source>
       <translation>माइक्रोफ़ोन शुरू करने का समय समाप्त हो गया</translation>
     </message>
     <message>
+      <source>Midnight</source>
+      <translation>आधी रात</translation>
+    </message>
+    <message>
       <source>Minimum frequency</source>
       <translation>न्यूनतम आवृत्ति</translation>
+    </message>
+    <message>
+      <source>Mint</source>
+      <translation>पुदीना</translation>
     </message>
     <message>
       <source>Mix</source>
@@ -2167,6 +2195,10 @@ Do you want to delete it anyway?</source>
       <translation>ठीक है</translation>
     </message>
     <message>
+      <source>Ocean</source>
+      <translation>समुद्र</translation>
+    </message>
+    <message>
       <source>Octave</source>
       <translation>सप्तक</translation>
     </message>
@@ -2285,6 +2317,10 @@ Do you want to delete it anyway?</source>
       <source>Panel speaker</source>
       <translation>पैनल स्पीकर</translation>
       <extracomment>Panel-format speaker category, including planar/electrostatic models; not an application UI panel.</extracomment>
+    </message>
+    <message>
+      <source>Paper</source>
+      <translation>काग़ज़</translation>
     </message>
     <message>
       <source>Parent directory</source>
@@ -2786,6 +2822,10 @@ Do you want to delete it anyway?</source>
       <translation>रॉक</translation>
     </message>
     <message>
+      <source>Rose</source>
+      <translation>गुलाबी</translation>
+    </message>
+    <message>
       <source>Save</source>
       <translation>सहेजें</translation>
     </message>
@@ -3030,6 +3070,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Size test playback buffer</source>
       <translation>परीक्षण प्लेबैक बफ़र का आकार निर्धारित करना</translation>
+    </message>
+    <message>
+      <source>Sky</source>
+      <translation>आसमान</translation>
     </message>
     <message>
       <source>Small Speakers</source>
@@ -3692,6 +3736,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Windows will request administrator approval for the signed driver manager. Setup will tell you if a restart is required.</source>
       <translation>Windows हस्ताक्षरित ड्राइवर प्रबंधक के लिए व्यवस्थापक की अनुमति माँगेगा। इंस्टॉलर बताएगा कि पुनः शुरू करना आवश्यक है या नहीं।</translation>
+    </message>
+    <message>
+      <source>Wine</source>
+      <translation>वाइन</translation>
     </message>
     <message>
       <source>Write speaker buffer</source>

@@ -508,6 +508,10 @@ Do you want to delete it anyway?</source>
       <extracomment>Instrument tuner preset for standard bass-guitar strings.</extracomment>
     </message>
     <message>
+      <source>Black</source>
+      <translation>Чёрная</translation>
+    </message>
+    <message>
       <source>Blue</source>
       <translation>Синий</translation>
     </message>
@@ -665,6 +669,10 @@ Do you want to delete it anyway?</source>
       <source>Change to list view mode</source>
       <translation>Переключить в режим списка</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
+    </message>
+    <message>
+      <source>Changes take effect at once. Dark is SoundCurrent's original look. Follow system switches between Dark and Light with your system setting, and uses High contrast when it is turned on. Any accent color can go with any theme, and is adjusted where needed so text stays readable.</source>
+      <translation>Изменения применяются сразу. Тёмная — исходный вид SoundCurrent. «Как в системе» переключает Тёмную и Светлую по настройке системы и использует Высокую контрастность, когда она включена. Любой цвет акцента подходит к любой теме и при необходимости корректируется, чтобы текст оставался читаемым.</translation>
     </message>
     <message>
       <source>Channel</source>
@@ -1231,6 +1239,10 @@ Do you want to delete it anyway?</source>
       <translation>Тип оборудования</translation>
     </message>
     <message>
+      <source>Espresso</source>
+      <translation>Эспрессо</translation>
+    </message>
+    <message>
       <source>Estimate profile</source>
       <translation>Оценить профиль</translation>
     </message>
@@ -1397,8 +1409,8 @@ Do you want to delete it anyway?</source>
       <translation>Как в системе</translation>
     </message>
     <message>
-      <source>Follow system switches between light and dark with your system setting, and uses high contrast when it is turned on. Accent colors are adjusted where needed so text stays readable.</source>
-      <translation>Вариант «Как в системе» переключает светлую и тёмную тему вместе с настройкой системы и использует высокую контрастность, когда она включена. При необходимости цвета акцента подстраиваются, чтобы текст оставался читаемым.</translation>
+      <source>Forest</source>
+      <translation>Лес</translation>
     </message>
     <message>
       <source>Forward</source>
@@ -1461,6 +1473,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Gold</source>
       <translation>Золотой</translation>
+    </message>
+    <message>
+      <source>Graphite</source>
+      <translation>Графитовая</translation>
     </message>
     <message>
       <source>Gray</source>
@@ -1777,6 +1793,10 @@ Do you want to delete it anyway?</source>
       <translation>Язык и региональные настройки</translation>
     </message>
     <message>
+      <source>Lavender</source>
+      <translation>Лаванда</translation>
+    </message>
+    <message>
       <source>Left</source>
       <translation>Левый</translation>
     </message>
@@ -2034,8 +2054,16 @@ Do you want to delete it anyway?</source>
       <translation>Превышено время ожидания запуска микрофона</translation>
     </message>
     <message>
+      <source>Midnight</source>
+      <translation>Полночь</translation>
+    </message>
+    <message>
       <source>Minimum frequency</source>
       <translation>Минимальная частота</translation>
+    </message>
+    <message>
+      <source>Mint</source>
+      <translation>Мята</translation>
     </message>
     <message>
       <source>Mix</source>
@@ -2167,6 +2195,10 @@ Do you want to delete it anyway?</source>
       <translation>OK</translation>
     </message>
     <message>
+      <source>Ocean</source>
+      <translation>Океан</translation>
+    </message>
+    <message>
       <source>Octave</source>
       <translation>Октавная</translation>
     </message>
@@ -2285,6 +2317,10 @@ Do you want to delete it anyway?</source>
       <source>Panel speaker</source>
       <translation>Панельная акустическая система</translation>
       <extracomment>Panel-format speaker category, including planar/electrostatic models; not an application UI panel.</extracomment>
+    </message>
+    <message>
+      <source>Paper</source>
+      <translation>Бумага</translation>
     </message>
     <message>
       <source>Parent directory</source>
@@ -2786,6 +2822,10 @@ Do you want to delete it anyway?</source>
       <translation>Рок</translation>
     </message>
     <message>
+      <source>Rose</source>
+      <translation>Роза</translation>
+    </message>
+    <message>
       <source>Save</source>
       <translation>Сохранить</translation>
     </message>
@@ -3030,6 +3070,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Size test playback buffer</source>
       <translation>Определение размера буфера тестового воспроизведения</translation>
+    </message>
+    <message>
+      <source>Sky</source>
+      <translation>Небо</translation>
     </message>
     <message>
       <source>Small Speakers</source>
@@ -3692,6 +3736,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Windows will request administrator approval for the signed driver manager. Setup will tell you if a restart is required.</source>
       <translation>Windows запросит разрешение администратора для подписанного менеджера драйверов. Установщик сообщит, требуется ли перезапуск.</translation>
+    </message>
+    <message>
+      <source>Wine</source>
+      <translation>Вино</translation>
     </message>
     <message>
       <source>Write speaker buffer</source>

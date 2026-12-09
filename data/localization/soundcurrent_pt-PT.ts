@@ -508,6 +508,10 @@ Pretende eliminá-lo mesmo assim?</translation>
       <extracomment>Instrument tuner preset for standard bass-guitar strings.</extracomment>
     </message>
     <message>
+      <source>Black</source>
+      <translation>Preto</translation>
+    </message>
+    <message>
       <source>Blue</source>
       <translation>Azul</translation>
     </message>
@@ -665,6 +669,10 @@ Pretende eliminá-lo mesmo assim?</translation>
       <source>Change to list view mode</source>
       <translation>Mudar para a vista de lista</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
+    </message>
+    <message>
+      <source>Changes take effect at once. Dark is SoundCurrent's original look. Follow system switches between Dark and Light with your system setting, and uses High contrast when it is turned on. Any accent color can go with any theme, and is adjusted where needed so text stays readable.</source>
+      <translation>As alterações têm efeito imediato. Escuro é o aspeto original do SoundCurrent. Seguir o sistema alterna entre Escuro e Claro de acordo com a definição do sistema e usa Contraste elevado quando está ativado. Qualquer cor de destaque pode ser usada com qualquer tema e é ajustada quando necessário para que o texto continue legível.</translation>
     </message>
     <message>
       <source>Channel</source>
@@ -1231,6 +1239,10 @@ Pretende eliminá-lo mesmo assim?</translation>
       <translation>Tipo de equipamento</translation>
     </message>
     <message>
+      <source>Espresso</source>
+      <translation>Expresso</translation>
+    </message>
+    <message>
       <source>Estimate profile</source>
       <translation>Estimar perfil</translation>
     </message>
@@ -1397,8 +1409,8 @@ Pretende eliminá-lo mesmo assim?</translation>
       <translation>Seguir o sistema</translation>
     </message>
     <message>
-      <source>Follow system switches between light and dark with your system setting, and uses high contrast when it is turned on. Accent colors are adjusted where needed so text stays readable.</source>
-      <translation>Seguir o sistema alterna entre claro e escuro de acordo com a definição do sistema e utiliza o contraste elevado quando este está ativado. As cores de destaque são ajustadas quando necessário para que o texto continue legível.</translation>
+      <source>Forest</source>
+      <translation>Floresta</translation>
     </message>
     <message>
       <source>Forward</source>
@@ -1461,6 +1473,10 @@ Pretende eliminá-lo mesmo assim?</translation>
     <message>
       <source>Gold</source>
       <translation>Dourado</translation>
+    </message>
+    <message>
+      <source>Graphite</source>
+      <translation>Grafite</translation>
     </message>
     <message>
       <source>Gray</source>
@@ -1777,6 +1793,10 @@ Pretende eliminá-lo mesmo assim?</translation>
       <translation>Idioma e definições regionais</translation>
     </message>
     <message>
+      <source>Lavender</source>
+      <translation>Lavanda</translation>
+    </message>
+    <message>
       <source>Left</source>
       <translation>Esquerdo</translation>
     </message>
@@ -2034,8 +2054,16 @@ Pretende eliminá-lo mesmo assim?</translation>
       <translation>O tempo de espera para iniciar o microfone expirou</translation>
     </message>
     <message>
+      <source>Midnight</source>
+      <translation>Meia-noite</translation>
+    </message>
+    <message>
       <source>Minimum frequency</source>
       <translation>Frequência mínima</translation>
+    </message>
+    <message>
+      <source>Mint</source>
+      <translation>Menta</translation>
     </message>
     <message>
       <source>Mix</source>
@@ -2167,6 +2195,10 @@ Pretende eliminá-lo mesmo assim?</translation>
       <translation>OK</translation>
     </message>
     <message>
+      <source>Ocean</source>
+      <translation>Oceano</translation>
+    </message>
+    <message>
       <source>Octave</source>
       <translation>Oitava</translation>
     </message>
@@ -2285,6 +2317,10 @@ Pretende eliminá-lo mesmo assim?</translation>
       <source>Panel speaker</source>
       <translation>Coluna de painel</translation>
       <extracomment>Panel-format speaker category, including planar/electrostatic models; not an application UI panel.</extracomment>
+    </message>
+    <message>
+      <source>Paper</source>
+      <translation>Papel</translation>
     </message>
     <message>
       <source>Parent directory</source>
@@ -2786,6 +2822,10 @@ Pretende eliminá-lo mesmo assim?</translation>
       <translation>Rock</translation>
     </message>
     <message>
+      <source>Rose</source>
+      <translation>Rosa</translation>
+    </message>
+    <message>
       <source>Save</source>
       <translation>Guardar</translation>
     </message>
@@ -3030,6 +3070,10 @@ Pretende eliminá-lo mesmo assim?</translation>
     <message>
       <source>Size test playback buffer</source>
       <translation>Determinar o tamanho do buffer de reprodução de teste</translation>
+    </message>
+    <message>
+      <source>Sky</source>
+      <translation>Céu</translation>
     </message>
     <message>
       <source>Small Speakers</source>
@@ -3692,6 +3736,10 @@ Pretende eliminá-lo mesmo assim?</translation>
     <message>
       <source>Windows will request administrator approval for the signed driver manager. Setup will tell you if a restart is required.</source>
       <translation>O Windows pedirá autorização de administrador para o gestor de controladores assinado. O instalador indicará se é necessário reiniciar.</translation>
+    </message>
+    <message>
+      <source>Wine</source>
+      <translation>Vinho</translation>
     </message>
     <message>
       <source>Write speaker buffer</source>

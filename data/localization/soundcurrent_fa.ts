@@ -508,6 +508,10 @@ Do you want to delete it anyway?</source>
       <extracomment>Instrument tuner preset for standard bass-guitar strings.</extracomment>
     </message>
     <message>
+      <source>Black</source>
+      <translation>سیاه</translation>
+    </message>
+    <message>
       <source>Blue</source>
       <translation>آبی</translation>
     </message>
@@ -665,6 +669,10 @@ Do you want to delete it anyway?</source>
       <source>Change to list view mode</source>
       <translation>تغییر به حالت نمایش لیستی</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
+    </message>
+    <message>
+      <source>Changes take effect at once. Dark is SoundCurrent's original look. Follow system switches between Dark and Light with your system setting, and uses High contrast when it is turned on. Any accent color can go with any theme, and is adjusted where needed so text stays readable.</source>
+      <translation>تغییرات بی‌درنگ اعمال می‌شوند. تیره ظاهر اصلی SoundCurrent است. «پیروی از سیستم» بنا به تنظیم سیستم شما بین تیره و روشن جابه‌جا می‌شود و وقتی کنتراست بالا روشن باشد از آن استفاده می‌کند. هر رنگ تأکیدی با هر پوسته‌ای قابل استفاده است و در صورت نیاز تنظیم می‌شود تا متن خوانا بماند.</translation>
     </message>
     <message>
       <source>Channel</source>
@@ -1231,6 +1239,10 @@ Do you want to delete it anyway?</source>
       <translation>نوع تجهیزات</translation>
     </message>
     <message>
+      <source>Espresso</source>
+      <translation>اسپرسو</translation>
+    </message>
+    <message>
       <source>Estimate profile</source>
       <translation>برآورد نمایه</translation>
     </message>
@@ -1397,8 +1409,8 @@ Do you want to delete it anyway?</source>
       <translation>پیروی از سیستم</translation>
     </message>
     <message>
-      <source>Follow system switches between light and dark with your system setting, and uses high contrast when it is turned on. Accent colors are adjusted where needed so text stays readable.</source>
-      <translation>«پیروی از سیستم» بر اساس تنظیم سیستم شما میان روشن و تیره جابه‌جا می‌شود و هنگامی که کنتراست بالا روشن باشد از آن استفاده می‌کند. رنگ‌های تأکیدی در صورت نیاز تنظیم می‌شوند تا متن خوانا بماند.</translation>
+      <source>Forest</source>
+      <translation>جنگل</translation>
     </message>
     <message>
       <source>Forward</source>
@@ -1461,6 +1473,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Gold</source>
       <translation>طلایی</translation>
+    </message>
+    <message>
+      <source>Graphite</source>
+      <translation>گرافیتی</translation>
     </message>
     <message>
       <source>Gray</source>
@@ -1777,6 +1793,10 @@ Do you want to delete it anyway?</source>
       <translation>زبان و تنظیمات منطقه‌ای</translation>
     </message>
     <message>
+      <source>Lavender</source>
+      <translation>اسطوخودوس</translation>
+    </message>
+    <message>
       <source>Left</source>
       <translation>چپ</translation>
     </message>
@@ -2034,8 +2054,16 @@ Do you want to delete it anyway?</source>
       <translation>مهلت شروع میکروفون به پایان رسید</translation>
     </message>
     <message>
+      <source>Midnight</source>
+      <translation>نیمه‌شب</translation>
+    </message>
+    <message>
       <source>Minimum frequency</source>
       <translation>کمینهٔ بسامد</translation>
+    </message>
+    <message>
+      <source>Mint</source>
+      <translation>نعنا</translation>
     </message>
     <message>
       <source>Mix</source>
@@ -2167,6 +2195,10 @@ Do you want to delete it anyway?</source>
       <translation>تأیید</translation>
     </message>
     <message>
+      <source>Ocean</source>
+      <translation>اقیانوس</translation>
+    </message>
+    <message>
       <source>Octave</source>
       <translation>اکتاو</translation>
     </message>
@@ -2285,6 +2317,10 @@ Do you want to delete it anyway?</source>
       <source>Panel speaker</source>
       <translation>بلندگوی پنلی</translation>
       <extracomment>Panel-format speaker category, including planar/electrostatic models; not an application UI panel.</extracomment>
+    </message>
+    <message>
+      <source>Paper</source>
+      <translation>کاغذی</translation>
     </message>
     <message>
       <source>Parent directory</source>
@@ -2786,6 +2822,10 @@ Do you want to delete it anyway?</source>
       <translation>راک</translation>
     </message>
     <message>
+      <source>Rose</source>
+      <translation>صورتی</translation>
+    </message>
+    <message>
       <source>Save</source>
       <translation>ذخیره</translation>
     </message>
@@ -3030,6 +3070,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Size test playback buffer</source>
       <translation>تعیین اندازهٔ بافر پخش آزمایشی</translation>
+    </message>
+    <message>
+      <source>Sky</source>
+      <translation>آسمان</translation>
     </message>
     <message>
       <source>Small Speakers</source>
@@ -3692,6 +3736,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Windows will request administrator approval for the signed driver manager. Setup will tell you if a restart is required.</source>
       <translation>Windows برای مدیر درایور دارای امضای دیجیتال تأیید مدیر سیستم را درخواست می‌کند. نصب‌کننده اعلام می‌کند که آیا راه‌اندازی مجدد لازم است.</translation>
+    </message>
+    <message>
+      <source>Wine</source>
+      <translation>شرابی</translation>
     </message>
     <message>
       <source>Write speaker buffer</source>

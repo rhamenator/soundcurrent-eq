@@ -508,6 +508,10 @@ Haluatko silti poistaa sen?</translation>
       <extracomment>Instrument tuner preset for standard bass-guitar strings.</extracomment>
     </message>
     <message>
+      <source>Black</source>
+      <translation>Musta</translation>
+    </message>
+    <message>
       <source>Blue</source>
       <translation>Sininen</translation>
     </message>
@@ -665,6 +669,10 @@ Haluatko silti poistaa sen?</translation>
       <source>Change to list view mode</source>
       <translation>Vaihda listanäkymään</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
+    </message>
+    <message>
+      <source>Changes take effect at once. Dark is SoundCurrent's original look. Follow system switches between Dark and Light with your system setting, and uses High contrast when it is turned on. Any accent color can go with any theme, and is adjusted where needed so text stays readable.</source>
+      <translation>Muutokset tulevat voimaan heti. Tumma on SoundCurrentin alkuperäinen ulkoasu. Järjestelmän mukaan vaihtaa Tumman ja Vaalean välillä järjestelmäasetuksen mukaan ja käyttää Suurta kontrastia, kun se on käytössä. Mitä tahansa korostusväriä voi käyttää minkä tahansa teeman kanssa, ja sitä säädetään tarvittaessa, jotta teksti pysyy luettavana.</translation>
     </message>
     <message>
       <source>Channel</source>
@@ -1231,6 +1239,10 @@ Haluatko silti poistaa sen?</translation>
       <translation>Laitetyyppi</translation>
     </message>
     <message>
+      <source>Espresso</source>
+      <translation>Espresso</translation>
+    </message>
+    <message>
       <source>Estimate profile</source>
       <translation>Arvioi profiili</translation>
     </message>
@@ -1397,8 +1409,8 @@ Haluatko silti poistaa sen?</translation>
       <translation>Järjestelmän mukaan</translation>
     </message>
     <message>
-      <source>Follow system switches between light and dark with your system setting, and uses high contrast when it is turned on. Accent colors are adjusted where needed so text stays readable.</source>
-      <translation>Järjestelmän mukaan -valinta vaihtaa vaalean ja tumman välillä järjestelmäasetuksesi mukaan ja käyttää suurta kontrastia, kun se on käytössä. Korostusvärejä säädetään tarvittaessa, jotta teksti pysyy luettavana.</translation>
+      <source>Forest</source>
+      <translation>Metsä</translation>
     </message>
     <message>
       <source>Forward</source>
@@ -1461,6 +1473,10 @@ Haluatko silti poistaa sen?</translation>
     <message>
       <source>Gold</source>
       <translation>Kulta</translation>
+    </message>
+    <message>
+      <source>Graphite</source>
+      <translation>Grafiitti</translation>
     </message>
     <message>
       <source>Gray</source>
@@ -1777,6 +1793,10 @@ Haluatko silti poistaa sen?</translation>
       <translation>Kieli ja alueasetukset</translation>
     </message>
     <message>
+      <source>Lavender</source>
+      <translation>Laventeli</translation>
+    </message>
+    <message>
       <source>Left</source>
       <translation>Vasen</translation>
     </message>
@@ -2034,8 +2054,16 @@ Haluatko silti poistaa sen?</translation>
       <translation>Mikrofonin käynnistys aikakatkaistiin</translation>
     </message>
     <message>
+      <source>Midnight</source>
+      <translation>Keskiyö</translation>
+    </message>
+    <message>
       <source>Minimum frequency</source>
       <translation>Vähimmäistaajuus</translation>
+    </message>
+    <message>
+      <source>Mint</source>
+      <translation>Minttu</translation>
     </message>
     <message>
       <source>Mix</source>
@@ -2167,6 +2195,10 @@ Haluatko silti poistaa sen?</translation>
       <translation>OK</translation>
     </message>
     <message>
+      <source>Ocean</source>
+      <translation>Valtameri</translation>
+    </message>
+    <message>
       <source>Octave</source>
       <translation>Oktaavi</translation>
     </message>
@@ -2285,6 +2317,10 @@ Haluatko silti poistaa sen?</translation>
       <source>Panel speaker</source>
       <translation>Paneelikaiutin</translation>
       <extracomment>Panel-format speaker category, including planar/electrostatic models; not an application UI panel.</extracomment>
+    </message>
+    <message>
+      <source>Paper</source>
+      <translation>Paperi</translation>
     </message>
     <message>
       <source>Parent directory</source>
@@ -2786,6 +2822,10 @@ Haluatko silti poistaa sen?</translation>
       <translation>Rock</translation>
     </message>
     <message>
+      <source>Rose</source>
+      <translation>Ruusu</translation>
+    </message>
+    <message>
       <source>Save</source>
       <translation>Tallenna</translation>
     </message>
@@ -3030,6 +3070,10 @@ Haluatko silti poistaa sen?</translation>
     <message>
       <source>Size test playback buffer</source>
       <translation>Testitoistopuskurin koon määrittäminen</translation>
+    </message>
+    <message>
+      <source>Sky</source>
+      <translation>Taivas</translation>
     </message>
     <message>
       <source>Small Speakers</source>
@@ -3692,6 +3736,10 @@ Haluatko silti poistaa sen?</translation>
     <message>
       <source>Windows will request administrator approval for the signed driver manager. Setup will tell you if a restart is required.</source>
       <translation>Windows pyytää järjestelmänvalvojan hyväksyntää allekirjoitetulle ajurien hallintaohjelmalle. Asennusohjelma ilmoittaa, tarvitaanko uudelleenkäynnistys.</translation>
+    </message>
+    <message>
+      <source>Wine</source>
+      <translation>Viini</translation>
     </message>
     <message>
       <source>Write speaker buffer</source>

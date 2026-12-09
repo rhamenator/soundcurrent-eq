@@ -508,6 +508,10 @@ Doriți să îl ștergeți totuși?</translation>
       <extracomment>Instrument tuner preset for standard bass-guitar strings.</extracomment>
     </message>
     <message>
+      <source>Black</source>
+      <translation>Negru</translation>
+    </message>
+    <message>
       <source>Blue</source>
       <translation>Albastru</translation>
     </message>
@@ -665,6 +669,10 @@ Doriți să îl ștergeți totuși?</translation>
       <source>Change to list view mode</source>
       <translation>Comută la vizualizarea listă</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
+    </message>
+    <message>
+      <source>Changes take effect at once. Dark is SoundCurrent's original look. Follow system switches between Dark and Light with your system setting, and uses High contrast when it is turned on. Any accent color can go with any theme, and is adjusted where needed so text stays readable.</source>
+      <translation>Modificările se aplică imediat. Întunecat este aspectul original al SoundCurrent. Ca sistemul comută între Întunecat și Luminos după setarea sistemului și folosește Contrast ridicat când este activat. Orice culoare de accent merge cu orice temă și este ajustată când e nevoie, ca textul să rămână lizibil.</translation>
     </message>
     <message>
       <source>Channel</source>
@@ -1231,6 +1239,10 @@ Doriți să îl ștergeți totuși?</translation>
       <translation>Tip echipament</translation>
     </message>
     <message>
+      <source>Espresso</source>
+      <translation>Espresso</translation>
+    </message>
+    <message>
       <source>Estimate profile</source>
       <translation>Estimează profilul</translation>
     </message>
@@ -1397,8 +1409,8 @@ Doriți să îl ștergeți totuși?</translation>
       <translation>Ca sistemul</translation>
     </message>
     <message>
-      <source>Follow system switches between light and dark with your system setting, and uses high contrast when it is turned on. Accent colors are adjusted where needed so text stays readable.</source>
-      <translation>Opțiunea Ca sistemul comută între luminos și întunecat după setarea sistemului și folosește contrastul ridicat când este activat. Culorile de accent sunt ajustate când este nevoie, ca textul să rămână lizibil.</translation>
+      <source>Forest</source>
+      <translation>Pădure</translation>
     </message>
     <message>
       <source>Forward</source>
@@ -1461,6 +1473,10 @@ Doriți să îl ștergeți totuși?</translation>
     <message>
       <source>Gold</source>
       <translation>Auriu</translation>
+    </message>
+    <message>
+      <source>Graphite</source>
+      <translation>Grafit</translation>
     </message>
     <message>
       <source>Gray</source>
@@ -1777,6 +1793,10 @@ Doriți să îl ștergeți totuși?</translation>
       <translation>Limbă și setări regionale</translation>
     </message>
     <message>
+      <source>Lavender</source>
+      <translation>Lavandă</translation>
+    </message>
+    <message>
       <source>Left</source>
       <translation>Stânga</translation>
     </message>
@@ -2034,8 +2054,16 @@ Doriți să îl ștergeți totuși?</translation>
       <translation>A expirat timpul de așteptare pentru pornirea microfonului</translation>
     </message>
     <message>
+      <source>Midnight</source>
+      <translation>Miez de noapte</translation>
+    </message>
+    <message>
       <source>Minimum frequency</source>
       <translation>Frecvență minimă</translation>
+    </message>
+    <message>
+      <source>Mint</source>
+      <translation>Mentă</translation>
     </message>
     <message>
       <source>Mix</source>
@@ -2167,6 +2195,10 @@ Doriți să îl ștergeți totuși?</translation>
       <translation>OK</translation>
     </message>
     <message>
+      <source>Ocean</source>
+      <translation>Ocean</translation>
+    </message>
+    <message>
       <source>Octave</source>
       <translation>Octavă</translation>
     </message>
@@ -2285,6 +2317,10 @@ Doriți să îl ștergeți totuși?</translation>
       <source>Panel speaker</source>
       <translation>Boxă tip panou</translation>
       <extracomment>Panel-format speaker category, including planar/electrostatic models; not an application UI panel.</extracomment>
+    </message>
+    <message>
+      <source>Paper</source>
+      <translation>Hârtie</translation>
     </message>
     <message>
       <source>Parent directory</source>
@@ -2786,6 +2822,10 @@ Doriți să îl ștergeți totuși?</translation>
       <translation>Rock</translation>
     </message>
     <message>
+      <source>Rose</source>
+      <translation>Roz</translation>
+    </message>
+    <message>
       <source>Save</source>
       <translation>Salvați</translation>
     </message>
@@ -3030,6 +3070,10 @@ Doriți să îl ștergeți totuși?</translation>
     <message>
       <source>Size test playback buffer</source>
       <translation>Determinarea dimensiunii memoriei tampon pentru redarea de test</translation>
+    </message>
+    <message>
+      <source>Sky</source>
+      <translation>Cer</translation>
     </message>
     <message>
       <source>Small Speakers</source>
@@ -3692,6 +3736,10 @@ Doriți să îl ștergeți totuși?</translation>
     <message>
       <source>Windows will request administrator approval for the signed driver manager. Setup will tell you if a restart is required.</source>
       <translation>Windows va solicita aprobare de administrator pentru managerul de drivere semnat. Programul de instalare vă va informa dacă este necesară o repornire.</translation>
+    </message>
+    <message>
+      <source>Wine</source>
+      <translation>Vin</translation>
     </message>
     <message>
       <source>Write speaker buffer</source>
