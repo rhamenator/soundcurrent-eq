@@ -461,6 +461,10 @@ Mindenképp törölni szeretné?</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Background color</source>
+      <translation>Háttérszín</translation>
+    </message>
+    <message>
       <source>Balance</source>
       <extracomment>Left/right audio channel balance. Not bank balance or physical equilibrium.</extracomment>
       <translation>Balansz</translation>
@@ -537,12 +541,20 @@ Mindenképp törölni szeretné?</translation>
       <translation>Fényes</translation>
     </message>
     <message>
+      <source>Brown</source>
+      <translation>Barna</translation>
+    </message>
+    <message>
       <source>Brown noise</source>
       <translation>Barna zaj</translation>
     </message>
     <message>
       <source>Browse all equipment profiles / editor</source>
       <translation>Összes eszközprofil böngészése / szerkesztő</translation>
+    </message>
+    <message>
+      <source>Burgundy</source>
+      <translation>Bordó</translation>
     </message>
     <message>
       <source>Cable packet exceeds its capture buffer</source>
@@ -965,6 +977,14 @@ Mindenképp törölni szeretné?</translation>
       <translation>Egyéni kiemelőszín #RRGGBB formában</translation>
     </message>
     <message>
+      <source>Custom background</source>
+      <translation>Egyéni háttér</translation>
+    </message>
+    <message>
+      <source>Custom background color, as #RRGGBB</source>
+      <translation>Egyéni háttérszín, #RRGGBB formában</translation>
+    </message>
+    <message>
       <source>Custom color</source>
       <translation>Egyéni szín</translation>
     </message>
@@ -1003,6 +1023,10 @@ Mindenképp törölni szeretné?</translation>
     <message>
       <source>Delete this saved custom profile.</source>
       <translation>A mentett egyéni profil törlése.</translation>
+    </message>
+    <message>
+      <source>Denim</source>
+      <translation>Farmer</translation>
     </message>
     <message>
       <source>Derivation metadata exceeds 32 KiB.</source>
@@ -1090,6 +1114,10 @@ Mindenképp törölni szeretné?</translation>
       <source>Duplicate Studio route</source>
       <translation>Ismétlődő Studio-audiokapcsolat</translation>
       <extracomment>Same input/output routing edge appears more than once; not duplicated media or road route.</extracomment>
+    </message>
+    <message>
+      <source>Dusk</source>
+      <translation>Alkonyat</translation>
     </message>
     <message>
       <source>Dynamic Boost</source>
@@ -1497,6 +1525,10 @@ Mindenképp törölni szeretné?</translation>
     <message>
       <source>Headphones</source>
       <translation>Fejhallgató</translation>
+    </message>
+    <message>
+      <source>Heather</source>
+      <translation>Hanga</translation>
     </message>
     <message>
       <source>Help</source>
@@ -2078,6 +2110,10 @@ Mindenképp törölni szeretné?</translation>
       <translation>Monó</translation>
     </message>
     <message>
+      <source>Moss</source>
+      <translation>Moha</translation>
+    </message>
+    <message>
       <source>Move right for a broader adjustment.</source>
       <translation>Szélesebb beállításhoz mozgassa jobbra.</translation>
     </message>
@@ -2115,6 +2151,10 @@ Mindenképp törölni szeretné?</translation>
     <message>
       <source>Natural microphone equalizer on or off</source>
       <translation>Természetes mikrofon-hangszínszabályzó be- vagy kikapcsolva</translation>
+    </message>
+    <message>
+      <source>Navy</source>
+      <translation>Sötétkék</translation>
     </message>
     <message>
       <source>New folder</source>
@@ -2310,6 +2350,14 @@ Mindenképp törölni szeretné?</translation>
       <translation>Teljes kimenet</translation>
     </message>
     <message>
+      <source>Pale blue</source>
+      <translation>Halványkék</translation>
+    </message>
+    <message>
+      <source>Pale green</source>
+      <translation>Halványzöld</translation>
+    </message>
+    <message>
       <source>Palette</source>
       <translation>Paletta</translation>
     </message>
@@ -2348,6 +2396,10 @@ Mindenképp törölni szeretné?</translation>
       <source>Peaking filter</source>
       <translation>Haranggörbe-szűrő</translation>
       <extracomment>Bell-shaped parametric EQ filter centered at its frequency; this is not a peak/clipping indicator.</extracomment>
+    </message>
+    <message>
+      <source>Phosphor</source>
+      <translation>Foszfor</translation>
     </message>
     <message>
       <source>Piano</source>
@@ -2405,6 +2457,10 @@ Mindenképp törölni szeretné?</translation>
     <message>
       <source>Plug in your microphone to select a microphone profile</source>
       <translation>Csatlakoztassa a mikrofont mikrofonprofil kiválasztásához</translation>
+    </message>
+    <message>
+      <source>Plum</source>
+      <translation>Szilva</translation>
     </message>
     <message>
       <source>Podcast</source>
@@ -2826,6 +2882,14 @@ Mindenképp törölni szeretné?</translation>
       <translation>Rózsa</translation>
     </message>
     <message>
+      <source>Sage</source>
+      <translation>Zsálya</translation>
+    </message>
+    <message>
+      <source>Sand</source>
+      <translation>Homok</translation>
+    </message>
+    <message>
       <source>Save</source>
       <translation>Mentés</translation>
     </message>
@@ -3076,6 +3140,10 @@ Mindenképp törölni szeretné?</translation>
       <translation>Égbolt</translation>
     </message>
     <message>
+      <source>Slate</source>
+      <translation>Pala</translation>
+    </message>
+    <message>
       <source>Small Speakers</source>
       <translation>Kis hangsugárzók</translation>
     </message>
@@ -3216,6 +3284,10 @@ Mindenképp törölni szeretné?</translation>
       <translation>Indítás</translation>
     </message>
     <message>
+      <source>Steel</source>
+      <translation>Acél</translation>
+    </message>
+    <message>
       <source>Step down</source>
       <translation>Érték csökkentése</translation>
       <extracomment>Decrease the numeric spin-box value by one step; not physical movement.</extracomment>
@@ -3228,6 +3300,10 @@ Mindenképp törölni szeretné?</translation>
     <message>
       <source>Stereo</source>
       <translation>Sztereó</translation>
+    </message>
+    <message>
+      <source>Stone</source>
+      <translation>Kő</translation>
     </message>
     <message>
       <source>Stop the microphone calibration before changing the audio driver.</source>

@@ -461,6 +461,10 @@ Do you want to delete it anyway?</source>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Background color</source>
+      <translation>رنگ پس‌زمینه</translation>
+    </message>
+    <message>
       <source>Balance</source>
       <extracomment>Left/right audio channel balance. Not bank balance or physical equilibrium.</extracomment>
       <translation>توازن</translation>
@@ -537,12 +541,20 @@ Do you want to delete it anyway?</source>
       <translation>روشن</translation>
     </message>
     <message>
+      <source>Brown</source>
+      <translation>قهوه‌ای</translation>
+    </message>
+    <message>
       <source>Brown noise</source>
       <translation>نویز قهوه‌ای</translation>
     </message>
     <message>
       <source>Browse all equipment profiles / editor</source>
       <translation>مرور همه پروفایل‌های تجهیزات / ویرایشگر</translation>
+    </message>
+    <message>
+      <source>Burgundy</source>
+      <translation>زرشکی</translation>
     </message>
     <message>
       <source>Cable packet exceeds its capture buffer</source>
@@ -965,6 +977,14 @@ Do you want to delete it anyway?</source>
       <translation>رنگ تأکیدی سفارشی، به شکل #RRGGBB</translation>
     </message>
     <message>
+      <source>Custom background</source>
+      <translation>پس‌زمینهٔ سفارشی</translation>
+    </message>
+    <message>
+      <source>Custom background color, as #RRGGBB</source>
+      <translation>رنگ پس‌زمینهٔ سفارشی، به شکل #RRGGBB</translation>
+    </message>
+    <message>
       <source>Custom color</source>
       <translation>رنگ سفارشی</translation>
     </message>
@@ -1003,6 +1023,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Delete this saved custom profile.</source>
       <translation>این نمایهٔ سفارشی ذخیره‌شده را حذف کنید.</translation>
+    </message>
+    <message>
+      <source>Denim</source>
+      <translation>جین</translation>
     </message>
     <message>
       <source>Derivation metadata exceeds 32 KiB.</source>
@@ -1090,6 +1114,10 @@ Do you want to delete it anyway?</source>
       <source>Duplicate Studio route</source>
       <translation>اتصال صوتی Studio تکراری است</translation>
       <extracomment>Same input/output routing edge appears more than once; not duplicated media or road route.</extracomment>
+    </message>
+    <message>
+      <source>Dusk</source>
+      <translation>شامگاه</translation>
     </message>
     <message>
       <source>Dynamic Boost</source>
@@ -1497,6 +1525,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Headphones</source>
       <translation>هدفون</translation>
+    </message>
+    <message>
+      <source>Heather</source>
+      <translation>خلنگ</translation>
     </message>
     <message>
       <source>Help</source>
@@ -2078,6 +2110,10 @@ Do you want to delete it anyway?</source>
       <translation>مونو</translation>
     </message>
     <message>
+      <source>Moss</source>
+      <translation>خزه</translation>
+    </message>
+    <message>
       <source>Move right for a broader adjustment.</source>
       <translation>برای تنظیم گسترده‌تر به راست ببرید.</translation>
     </message>
@@ -2115,6 +2151,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Natural microphone equalizer on or off</source>
       <translation>روشن یا خاموش کردن اکولایزر طبیعی میکروفون</translation>
+    </message>
+    <message>
+      <source>Navy</source>
+      <translation>سرمه‌ای</translation>
     </message>
     <message>
       <source>New folder</source>
@@ -2310,6 +2350,14 @@ Do you want to delete it anyway?</source>
       <translation>خروجی کلی</translation>
     </message>
     <message>
+      <source>Pale blue</source>
+      <translation>آبی کم‌رنگ</translation>
+    </message>
+    <message>
+      <source>Pale green</source>
+      <translation>سبز کم‌رنگ</translation>
+    </message>
+    <message>
       <source>Palette</source>
       <translation>پالت رنگ</translation>
     </message>
@@ -2348,6 +2396,10 @@ Do you want to delete it anyway?</source>
       <source>Peaking filter</source>
       <translation>فیلتر زنگوله‌ای</translation>
       <extracomment>Bell-shaped parametric EQ filter centered at its frequency; this is not a peak/clipping indicator.</extracomment>
+    </message>
+    <message>
+      <source>Phosphor</source>
+      <translation>فسفری</translation>
     </message>
     <message>
       <source>Piano</source>
@@ -2405,6 +2457,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Plug in your microphone to select a microphone profile</source>
       <translation>برای انتخاب پروفایل میکروفون، میکروفون خود را وصل کنید</translation>
+    </message>
+    <message>
+      <source>Plum</source>
+      <translation>آلویی</translation>
     </message>
     <message>
       <source>Podcast</source>
@@ -2826,6 +2882,14 @@ Do you want to delete it anyway?</source>
       <translation>صورتی</translation>
     </message>
     <message>
+      <source>Sage</source>
+      <translation>مریم‌گلی</translation>
+    </message>
+    <message>
+      <source>Sand</source>
+      <translation>شنی</translation>
+    </message>
+    <message>
       <source>Save</source>
       <translation>ذخیره</translation>
     </message>
@@ -3076,6 +3140,10 @@ Do you want to delete it anyway?</source>
       <translation>آسمان</translation>
     </message>
     <message>
+      <source>Slate</source>
+      <translation>تخته‌سنگی</translation>
+    </message>
+    <message>
       <source>Small Speakers</source>
       <translation>بلندگوهای کوچک</translation>
     </message>
@@ -3216,6 +3284,10 @@ Do you want to delete it anyway?</source>
       <translation>شروع خودکار</translation>
     </message>
     <message>
+      <source>Steel</source>
+      <translation>فولادی</translation>
+    </message>
+    <message>
       <source>Step down</source>
       <translation>کاهش مقدار</translation>
       <extracomment>Decrease the numeric spin-box value by one step; not physical movement.</extracomment>
@@ -3228,6 +3300,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Stereo</source>
       <translation>استریو</translation>
+    </message>
+    <message>
+      <source>Stone</source>
+      <translation>سنگی</translation>
     </message>
     <message>
       <source>Stop the microphone calibration before changing the audio driver.</source>

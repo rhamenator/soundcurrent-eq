@@ -241,7 +241,7 @@ Do you want to delete it anyway?</source>
     </message>
     <message>
       <source>Amber</source>
-      <translation>Янтарный</translation>
+      <translation>Янтарь</translation>
     </message>
     <message>
       <source>Ambience</source>
@@ -461,6 +461,10 @@ Do you want to delete it anyway?</source>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Background color</source>
+      <translation>Цвет фона</translation>
+    </message>
+    <message>
       <source>Balance</source>
       <extracomment>Left/right audio channel balance. Not bank balance or physical equilibrium.</extracomment>
       <translation>Баланс</translation>
@@ -537,12 +541,20 @@ Do you want to delete it anyway?</source>
       <translation>Яркий</translation>
     </message>
     <message>
+      <source>Brown</source>
+      <translation>Коричневый</translation>
+    </message>
+    <message>
       <source>Brown noise</source>
       <translation>Коричневый шум</translation>
     </message>
     <message>
       <source>Browse all equipment profiles / editor</source>
       <translation>Просмотр всех профилей оборудования / редактор</translation>
+    </message>
+    <message>
+      <source>Burgundy</source>
+      <translation>Бордовый</translation>
     </message>
     <message>
       <source>Cable packet exceeds its capture buffer</source>
@@ -965,6 +977,14 @@ Do you want to delete it anyway?</source>
       <translation>Свой цвет акцента в формате #RRGGBB</translation>
     </message>
     <message>
+      <source>Custom background</source>
+      <translation>Свой фон</translation>
+    </message>
+    <message>
+      <source>Custom background color, as #RRGGBB</source>
+      <translation>Свой цвет фона в виде #RRGGBB</translation>
+    </message>
+    <message>
       <source>Custom color</source>
       <translation>Свой цвет</translation>
     </message>
@@ -1003,6 +1023,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Delete this saved custom profile.</source>
       <translation>Удалить этот сохранённый пользовательский профиль.</translation>
+    </message>
+    <message>
+      <source>Denim</source>
+      <translation>Деним</translation>
     </message>
     <message>
       <source>Derivation metadata exceeds 32 KiB.</source>
@@ -1090,6 +1114,10 @@ Do you want to delete it anyway?</source>
       <source>Duplicate Studio route</source>
       <translation>Повторяющееся аудиосоединение Studio</translation>
       <extracomment>Same input/output routing edge appears more than once; not duplicated media or road route.</extracomment>
+    </message>
+    <message>
+      <source>Dusk</source>
+      <translation>Сумерки</translation>
     </message>
     <message>
       <source>Dynamic Boost</source>
@@ -1497,6 +1525,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Headphones</source>
       <translation>Наушники</translation>
+    </message>
+    <message>
+      <source>Heather</source>
+      <translation>Вереск</translation>
     </message>
     <message>
       <source>Help</source>
@@ -2078,6 +2110,10 @@ Do you want to delete it anyway?</source>
       <translation>Моно</translation>
     </message>
     <message>
+      <source>Moss</source>
+      <translation>Мох</translation>
+    </message>
+    <message>
       <source>Move right for a broader adjustment.</source>
       <translation>Переместите вправо, чтобы расширить регулировку.</translation>
     </message>
@@ -2115,6 +2151,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Natural microphone equalizer on or off</source>
       <translation>Включение или выключение микрофонного эквалайзера естественного голоса</translation>
+    </message>
+    <message>
+      <source>Navy</source>
+      <translation>Тёмно-синий</translation>
     </message>
     <message>
       <source>New folder</source>
@@ -2310,6 +2350,14 @@ Do you want to delete it anyway?</source>
       <translation>Общий выход</translation>
     </message>
     <message>
+      <source>Pale blue</source>
+      <translation>Бледно-голубой</translation>
+    </message>
+    <message>
+      <source>Pale green</source>
+      <translation>Бледно-зелёный</translation>
+    </message>
+    <message>
       <source>Palette</source>
       <translation>Палитра</translation>
     </message>
@@ -2348,6 +2396,10 @@ Do you want to delete it anyway?</source>
       <source>Peaking filter</source>
       <translation>Колокольный фильтр</translation>
       <extracomment>Bell-shaped parametric EQ filter centered at its frequency; this is not a peak/clipping indicator.</extracomment>
+    </message>
+    <message>
+      <source>Phosphor</source>
+      <translation>Фосфор</translation>
     </message>
     <message>
       <source>Piano</source>
@@ -2405,6 +2457,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Plug in your microphone to select a microphone profile</source>
       <translation>Подключите микрофон, чтобы выбрать его профиль</translation>
+    </message>
+    <message>
+      <source>Plum</source>
+      <translation>Сливовый</translation>
     </message>
     <message>
       <source>Podcast</source>
@@ -2826,6 +2882,14 @@ Do you want to delete it anyway?</source>
       <translation>Роза</translation>
     </message>
     <message>
+      <source>Sage</source>
+      <translation>Шалфей</translation>
+    </message>
+    <message>
+      <source>Sand</source>
+      <translation>Песочный</translation>
+    </message>
+    <message>
       <source>Save</source>
       <translation>Сохранить</translation>
     </message>
@@ -3076,6 +3140,10 @@ Do you want to delete it anyway?</source>
       <translation>Небо</translation>
     </message>
     <message>
+      <source>Slate</source>
+      <translation>Сланцевый</translation>
+    </message>
+    <message>
       <source>Small Speakers</source>
       <translation>Малые акустические системы</translation>
     </message>
@@ -3216,6 +3284,10 @@ Do you want to delete it anyway?</source>
       <translation>Автозапуск</translation>
     </message>
     <message>
+      <source>Steel</source>
+      <translation>Сталь</translation>
+    </message>
+    <message>
       <source>Step down</source>
       <translation>Уменьшить значение</translation>
       <extracomment>Decrease the numeric spin-box value by one step; not physical movement.</extracomment>
@@ -3228,6 +3300,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Stereo</source>
       <translation>Стерео</translation>
+    </message>
+    <message>
+      <source>Stone</source>
+      <translation>Камень</translation>
     </message>
     <message>
       <source>Stop the microphone calibration before changing the audio driver.</source>

@@ -241,7 +241,7 @@ Přesto chcete soubor smazat?</translation>
     </message>
     <message>
       <source>Amber</source>
-      <translation>Jantarová</translation>
+      <translation>Jantarový</translation>
     </message>
     <message>
       <source>Ambience</source>
@@ -461,6 +461,10 @@ Přesto chcete soubor smazat?</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Background color</source>
+      <translation>Barva pozadí</translation>
+    </message>
+    <message>
       <source>Balance</source>
       <extracomment>Left/right audio channel balance. Not bank balance or physical equilibrium.</extracomment>
       <translation>Vyvážení</translation>
@@ -537,12 +541,20 @@ Přesto chcete soubor smazat?</translation>
       <translation>Jasný</translation>
     </message>
     <message>
+      <source>Brown</source>
+      <translation>Hnědá</translation>
+    </message>
+    <message>
       <source>Brown noise</source>
       <translation>Hnědý šum</translation>
     </message>
     <message>
       <source>Browse all equipment profiles / editor</source>
       <translation>Procházet všechny profily zařízení / editor</translation>
+    </message>
+    <message>
+      <source>Burgundy</source>
+      <translation>Bordó</translation>
     </message>
     <message>
       <source>Cable packet exceeds its capture buffer</source>
@@ -965,6 +977,14 @@ Přesto chcete soubor smazat?</translation>
       <translation>Vlastní barva zvýraznění ve tvaru #RRGGBB</translation>
     </message>
     <message>
+      <source>Custom background</source>
+      <translation>Vlastní pozadí</translation>
+    </message>
+    <message>
+      <source>Custom background color, as #RRGGBB</source>
+      <translation>Vlastní barva pozadí ve tvaru #RRGGBB</translation>
+    </message>
+    <message>
       <source>Custom color</source>
       <translation>Vlastní barva</translation>
     </message>
@@ -1003,6 +1023,10 @@ Přesto chcete soubor smazat?</translation>
     <message>
       <source>Delete this saved custom profile.</source>
       <translation>Smazat tento uložený vlastní profil.</translation>
+    </message>
+    <message>
+      <source>Denim</source>
+      <translation>Džínový</translation>
     </message>
     <message>
       <source>Derivation metadata exceeds 32 KiB.</source>
@@ -1090,6 +1114,10 @@ Přesto chcete soubor smazat?</translation>
       <source>Duplicate Studio route</source>
       <translation>Duplicitní zvukové propojení Studio</translation>
       <extracomment>Same input/output routing edge appears more than once; not duplicated media or road route.</extracomment>
+    </message>
+    <message>
+      <source>Dusk</source>
+      <translation>Soumrak</translation>
     </message>
     <message>
       <source>Dynamic Boost</source>
@@ -1497,6 +1525,10 @@ Přesto chcete soubor smazat?</translation>
     <message>
       <source>Headphones</source>
       <translation>Sluchátka</translation>
+    </message>
+    <message>
+      <source>Heather</source>
+      <translation>Vřesový</translation>
     </message>
     <message>
       <source>Help</source>
@@ -2078,6 +2110,10 @@ Přesto chcete soubor smazat?</translation>
       <translation>Mono</translation>
     </message>
     <message>
+      <source>Moss</source>
+      <translation>Mechový</translation>
+    </message>
+    <message>
       <source>Move right for a broader adjustment.</source>
       <translation>Posunutím doprava rozšíříte úpravu.</translation>
     </message>
@@ -2115,6 +2151,10 @@ Přesto chcete soubor smazat?</translation>
     <message>
       <source>Natural microphone equalizer on or off</source>
       <translation>Zapnutí nebo vypnutí mikrofonního ekvalizéru pro přirozený hlas</translation>
+    </message>
+    <message>
+      <source>Navy</source>
+      <translation>Námořnická modř</translation>
     </message>
     <message>
       <source>New folder</source>
@@ -2310,6 +2350,14 @@ Přesto chcete soubor smazat?</translation>
       <translation>Celkový výstup</translation>
     </message>
     <message>
+      <source>Pale blue</source>
+      <translation>Světle modrá</translation>
+    </message>
+    <message>
+      <source>Pale green</source>
+      <translation>Světle zelená</translation>
+    </message>
+    <message>
       <source>Palette</source>
       <translation>Paleta</translation>
     </message>
@@ -2348,6 +2396,10 @@ Přesto chcete soubor smazat?</translation>
       <source>Peaking filter</source>
       <translation>Zvonový filtr</translation>
       <extracomment>Bell-shaped parametric EQ filter centered at its frequency; this is not a peak/clipping indicator.</extracomment>
+    </message>
+    <message>
+      <source>Phosphor</source>
+      <translation>Fosforový</translation>
     </message>
     <message>
       <source>Piano</source>
@@ -2405,6 +2457,10 @@ Přesto chcete soubor smazat?</translation>
     <message>
       <source>Plug in your microphone to select a microphone profile</source>
       <translation>Připojte mikrofon, abyste mohli vybrat jeho profil</translation>
+    </message>
+    <message>
+      <source>Plum</source>
+      <translation>Švestková</translation>
     </message>
     <message>
       <source>Podcast</source>
@@ -2826,6 +2882,14 @@ Přesto chcete soubor smazat?</translation>
       <translation>Růžový</translation>
     </message>
     <message>
+      <source>Sage</source>
+      <translation>Šalvějový</translation>
+    </message>
+    <message>
+      <source>Sand</source>
+      <translation>Písková</translation>
+    </message>
+    <message>
       <source>Save</source>
       <translation>Uložit</translation>
     </message>
@@ -3076,6 +3140,10 @@ Přesto chcete soubor smazat?</translation>
       <translation>Nebeský</translation>
     </message>
     <message>
+      <source>Slate</source>
+      <translation>Břidlicová</translation>
+    </message>
+    <message>
       <source>Small Speakers</source>
       <translation>Malé reproduktory</translation>
     </message>
@@ -3216,6 +3284,10 @@ Přesto chcete soubor smazat?</translation>
       <translation>Spouštění</translation>
     </message>
     <message>
+      <source>Steel</source>
+      <translation>Ocelový</translation>
+    </message>
+    <message>
       <source>Step down</source>
       <translation>Snížit hodnotu</translation>
       <extracomment>Decrease the numeric spin-box value by one step; not physical movement.</extracomment>
@@ -3228,6 +3300,10 @@ Přesto chcete soubor smazat?</translation>
     <message>
       <source>Stereo</source>
       <translation>Stereo</translation>
+    </message>
+    <message>
+      <source>Stone</source>
+      <translation>Kamenný</translation>
     </message>
     <message>
       <source>Stop the microphone calibration before changing the audio driver.</source>

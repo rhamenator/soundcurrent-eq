@@ -461,6 +461,10 @@ Bạn vẫn muốn xóa không?</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Background color</source>
+      <translation>Màu nền</translation>
+    </message>
+    <message>
       <source>Balance</source>
       <extracomment>Left/right audio channel balance. Not bank balance or physical equilibrium.</extracomment>
       <translation>Cân bằng</translation>
@@ -537,12 +541,20 @@ Bạn vẫn muốn xóa không?</translation>
       <translation>Âm sáng</translation>
     </message>
     <message>
+      <source>Brown</source>
+      <translation>Nâu</translation>
+    </message>
+    <message>
       <source>Brown noise</source>
       <translation>Nhiễu nâu</translation>
     </message>
     <message>
       <source>Browse all equipment profiles / editor</source>
       <translation>Duyệt tất cả cấu hình thiết bị / trình chỉnh sửa</translation>
+    </message>
+    <message>
+      <source>Burgundy</source>
+      <translation>Đỏ đô</translation>
     </message>
     <message>
       <source>Cable packet exceeds its capture buffer</source>
@@ -965,6 +977,14 @@ Bạn vẫn muốn xóa không?</translation>
       <translation>Màu nhấn tùy chỉnh, dạng #RRGGBB</translation>
     </message>
     <message>
+      <source>Custom background</source>
+      <translation>Nền tùy chỉnh</translation>
+    </message>
+    <message>
+      <source>Custom background color, as #RRGGBB</source>
+      <translation>Màu nền tùy chỉnh, dạng #RRGGBB</translation>
+    </message>
+    <message>
       <source>Custom color</source>
       <translation>Màu tùy chỉnh</translation>
     </message>
@@ -1003,6 +1023,10 @@ Bạn vẫn muốn xóa không?</translation>
     <message>
       <source>Delete this saved custom profile.</source>
       <translation>Xóa hồ sơ tùy chỉnh đã lưu này.</translation>
+    </message>
+    <message>
+      <source>Denim</source>
+      <translation>Vải bò</translation>
     </message>
     <message>
       <source>Derivation metadata exceeds 32 KiB.</source>
@@ -1090,6 +1114,10 @@ Bạn vẫn muốn xóa không?</translation>
       <source>Duplicate Studio route</source>
       <translation>Kết nối âm thanh Studio bị trùng</translation>
       <extracomment>Same input/output routing edge appears more than once; not duplicated media or road route.</extracomment>
+    </message>
+    <message>
+      <source>Dusk</source>
+      <translation>Hoàng hôn</translation>
     </message>
     <message>
       <source>Dynamic Boost</source>
@@ -1497,6 +1525,10 @@ Bạn vẫn muốn xóa không?</translation>
     <message>
       <source>Headphones</source>
       <translation>Tai nghe</translation>
+    </message>
+    <message>
+      <source>Heather</source>
+      <translation>Thạch nam</translation>
     </message>
     <message>
       <source>Help</source>
@@ -2078,6 +2110,10 @@ Bạn vẫn muốn xóa không?</translation>
       <translation>Đơn âm</translation>
     </message>
     <message>
+      <source>Moss</source>
+      <translation>Rêu</translation>
+    </message>
+    <message>
       <source>Move right for a broader adjustment.</source>
       <translation>Di chuyển sang phải để mở rộng vùng điều chỉnh.</translation>
     </message>
@@ -2115,6 +2151,10 @@ Bạn vẫn muốn xóa không?</translation>
     <message>
       <source>Natural microphone equalizer on or off</source>
       <translation>Bật hoặc tắt cân bằng âm micrô tự nhiên</translation>
+    </message>
+    <message>
+      <source>Navy</source>
+      <translation>Xanh hải quân</translation>
     </message>
     <message>
       <source>New folder</source>
@@ -2310,6 +2350,14 @@ Bạn vẫn muốn xóa không?</translation>
       <translation>Đầu ra tổng thể</translation>
     </message>
     <message>
+      <source>Pale blue</source>
+      <translation>Xanh lam nhạt</translation>
+    </message>
+    <message>
+      <source>Pale green</source>
+      <translation>Xanh lục nhạt</translation>
+    </message>
+    <message>
       <source>Palette</source>
       <translation>Bảng màu</translation>
     </message>
@@ -2348,6 +2396,10 @@ Bạn vẫn muốn xóa không?</translation>
       <source>Peaking filter</source>
       <translation>Bộ lọc hình chuông</translation>
       <extracomment>Bell-shaped parametric EQ filter centered at its frequency; this is not a peak/clipping indicator.</extracomment>
+    </message>
+    <message>
+      <source>Phosphor</source>
+      <translation>Lân quang</translation>
     </message>
     <message>
       <source>Piano</source>
@@ -2405,6 +2457,10 @@ Bạn vẫn muốn xóa không?</translation>
     <message>
       <source>Plug in your microphone to select a microphone profile</source>
       <translation>Kết nối micrô để chọn cấu hình micrô</translation>
+    </message>
+    <message>
+      <source>Plum</source>
+      <translation>Mận</translation>
     </message>
     <message>
       <source>Podcast</source>
@@ -2826,6 +2882,14 @@ Bạn vẫn muốn xóa không?</translation>
       <translation>Hồng</translation>
     </message>
     <message>
+      <source>Sage</source>
+      <translation>Xô thơm</translation>
+    </message>
+    <message>
+      <source>Sand</source>
+      <translation>Cát</translation>
+    </message>
+    <message>
       <source>Save</source>
       <translation>Lưu</translation>
     </message>
@@ -3076,6 +3140,10 @@ Bạn vẫn muốn xóa không?</translation>
       <translation>Bầu trời</translation>
     </message>
     <message>
+      <source>Slate</source>
+      <translation>Xám đá</translation>
+    </message>
+    <message>
       <source>Small Speakers</source>
       <translation>Loa nhỏ</translation>
     </message>
@@ -3216,6 +3284,10 @@ Bạn vẫn muốn xóa không?</translation>
       <translation>Khởi động</translation>
     </message>
     <message>
+      <source>Steel</source>
+      <translation>Thép</translation>
+    </message>
+    <message>
       <source>Step down</source>
       <translation>Giảm giá trị</translation>
       <extracomment>Decrease the numeric spin-box value by one step; not physical movement.</extracomment>
@@ -3228,6 +3300,10 @@ Bạn vẫn muốn xóa không?</translation>
     <message>
       <source>Stereo</source>
       <translation>Âm thanh nổi</translation>
+    </message>
+    <message>
+      <source>Stone</source>
+      <translation>Đá</translation>
     </message>
     <message>
       <source>Stop the microphone calibration before changing the audio driver.</source>

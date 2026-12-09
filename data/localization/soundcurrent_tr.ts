@@ -461,6 +461,10 @@ Yine de silmek istiyor musunuz?</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Background color</source>
+      <translation>Arka plan rengi</translation>
+    </message>
+    <message>
       <source>Balance</source>
       <extracomment>Left/right audio channel balance. Not bank balance or physical equilibrium.</extracomment>
       <translation>Denge</translation>
@@ -537,12 +541,20 @@ Yine de silmek istiyor musunuz?</translation>
       <translation>Parlak</translation>
     </message>
     <message>
+      <source>Brown</source>
+      <translation>Kahverengi</translation>
+    </message>
+    <message>
       <source>Brown noise</source>
       <translation>Kahverengi gürültü</translation>
     </message>
     <message>
       <source>Browse all equipment profiles / editor</source>
       <translation>Tüm ekipman profillerine göz at / düzenleyici</translation>
+    </message>
+    <message>
+      <source>Burgundy</source>
+      <translation>Bordo</translation>
     </message>
     <message>
       <source>Cable packet exceeds its capture buffer</source>
@@ -965,6 +977,14 @@ Yine de silmek istiyor musunuz?</translation>
       <translation>#RRGGBB biçiminde özel vurgu rengi</translation>
     </message>
     <message>
+      <source>Custom background</source>
+      <translation>Özel arka plan</translation>
+    </message>
+    <message>
+      <source>Custom background color, as #RRGGBB</source>
+      <translation>#RRGGBB biçiminde özel arka plan rengi</translation>
+    </message>
+    <message>
       <source>Custom color</source>
       <translation>Özel renk</translation>
     </message>
@@ -1003,6 +1023,10 @@ Yine de silmek istiyor musunuz?</translation>
     <message>
       <source>Delete this saved custom profile.</source>
       <translation>Bu kayıtlı özel profili silin.</translation>
+    </message>
+    <message>
+      <source>Denim</source>
+      <translation>Kot</translation>
     </message>
     <message>
       <source>Derivation metadata exceeds 32 KiB.</source>
@@ -1090,6 +1114,10 @@ Yine de silmek istiyor musunuz?</translation>
       <source>Duplicate Studio route</source>
       <translation>Yinelenen Studio ses bağlantısı</translation>
       <extracomment>Same input/output routing edge appears more than once; not duplicated media or road route.</extracomment>
+    </message>
+    <message>
+      <source>Dusk</source>
+      <translation>Alacakaranlık</translation>
     </message>
     <message>
       <source>Dynamic Boost</source>
@@ -1497,6 +1525,10 @@ Yine de silmek istiyor musunuz?</translation>
     <message>
       <source>Headphones</source>
       <translation>Kulaklık</translation>
+    </message>
+    <message>
+      <source>Heather</source>
+      <translation>Funda</translation>
     </message>
     <message>
       <source>Help</source>
@@ -2078,6 +2110,10 @@ Yine de silmek istiyor musunuz?</translation>
       <translation>Mono</translation>
     </message>
     <message>
+      <source>Moss</source>
+      <translation>Yosun</translation>
+    </message>
+    <message>
       <source>Move right for a broader adjustment.</source>
       <translation>Daha geniş ayarlama için sağa kaydırın.</translation>
     </message>
@@ -2115,6 +2151,10 @@ Yine de silmek istiyor musunuz?</translation>
     <message>
       <source>Natural microphone equalizer on or off</source>
       <translation>Doğal ses mikrofon ekolayzırını aç veya kapat</translation>
+    </message>
+    <message>
+      <source>Navy</source>
+      <translation>Lacivert</translation>
     </message>
     <message>
       <source>New folder</source>
@@ -2310,6 +2350,14 @@ Yine de silmek istiyor musunuz?</translation>
       <translation>Genel çıkış</translation>
     </message>
     <message>
+      <source>Pale blue</source>
+      <translation>Açık mavi</translation>
+    </message>
+    <message>
+      <source>Pale green</source>
+      <translation>Açık yeşil</translation>
+    </message>
+    <message>
       <source>Palette</source>
       <translation>Palet</translation>
     </message>
@@ -2348,6 +2396,10 @@ Yine de silmek istiyor musunuz?</translation>
       <source>Peaking filter</source>
       <translation>Çan filtresi</translation>
       <extracomment>Bell-shaped parametric EQ filter centered at its frequency; this is not a peak/clipping indicator.</extracomment>
+    </message>
+    <message>
+      <source>Phosphor</source>
+      <translation>Fosfor</translation>
     </message>
     <message>
       <source>Piano</source>
@@ -2405,6 +2457,10 @@ Yine de silmek istiyor musunuz?</translation>
     <message>
       <source>Plug in your microphone to select a microphone profile</source>
       <translation>Mikrofon profili seçmek için mikrofonunuzu bağlayın</translation>
+    </message>
+    <message>
+      <source>Plum</source>
+      <translation>Erik</translation>
     </message>
     <message>
       <source>Podcast</source>
@@ -2826,6 +2882,14 @@ Yine de silmek istiyor musunuz?</translation>
       <translation>Gül</translation>
     </message>
     <message>
+      <source>Sage</source>
+      <translation>Adaçayı</translation>
+    </message>
+    <message>
+      <source>Sand</source>
+      <translation>Kum</translation>
+    </message>
+    <message>
       <source>Save</source>
       <translation>Kaydet</translation>
     </message>
@@ -3076,6 +3140,10 @@ Yine de silmek istiyor musunuz?</translation>
       <translation>Gökyüzü</translation>
     </message>
     <message>
+      <source>Slate</source>
+      <translation>Arduvaz</translation>
+    </message>
+    <message>
       <source>Small Speakers</source>
       <translation>Küçük hoparlörler</translation>
     </message>
@@ -3216,6 +3284,10 @@ Yine de silmek istiyor musunuz?</translation>
       <translation>Başlangıç</translation>
     </message>
     <message>
+      <source>Steel</source>
+      <translation>Çelik</translation>
+    </message>
+    <message>
       <source>Step down</source>
       <translation>Değeri azalt</translation>
       <extracomment>Decrease the numeric spin-box value by one step; not physical movement.</extracomment>
@@ -3228,6 +3300,10 @@ Yine de silmek istiyor musunuz?</translation>
     <message>
       <source>Stereo</source>
       <translation>Stereo</translation>
+    </message>
+    <message>
+      <source>Stone</source>
+      <translation>Taş</translation>
     </message>
     <message>
       <source>Stop the microphone calibration before changing the audio driver.</source>

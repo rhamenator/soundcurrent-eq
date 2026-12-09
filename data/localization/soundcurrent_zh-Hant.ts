@@ -241,7 +241,7 @@ Do you want to delete it anyway?</source>
     </message>
     <message>
       <source>Amber</source>
-      <translation>琥珀色</translation>
+      <translation>琥珀</translation>
     </message>
     <message>
       <source>Ambience</source>
@@ -461,6 +461,10 @@ Do you want to delete it anyway?</source>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Background color</source>
+      <translation>背景色</translation>
+    </message>
+    <message>
       <source>Balance</source>
       <extracomment>Left/right audio channel balance. Not bank balance or physical equilibrium.</extracomment>
       <translation>平衡</translation>
@@ -537,12 +541,20 @@ Do you want to delete it anyway?</source>
       <translation>明亮</translation>
     </message>
     <message>
+      <source>Brown</source>
+      <translation>棕色</translation>
+    </message>
+    <message>
       <source>Brown noise</source>
       <translation>布朗雜訊</translation>
     </message>
     <message>
       <source>Browse all equipment profiles / editor</source>
       <translation>瀏覽所有設備設定檔 / 編輯器</translation>
+    </message>
+    <message>
+      <source>Burgundy</source>
+      <translation>酒紅</translation>
     </message>
     <message>
       <source>Cable packet exceeds its capture buffer</source>
@@ -965,6 +977,14 @@ Do you want to delete it anyway?</source>
       <translation>自訂強調色，格式為 #RRGGBB</translation>
     </message>
     <message>
+      <source>Custom background</source>
+      <translation>自訂背景</translation>
+    </message>
+    <message>
+      <source>Custom background color, as #RRGGBB</source>
+      <translation>自訂背景色，格式為 #RRGGBB</translation>
+    </message>
+    <message>
       <source>Custom color</source>
       <translation>自訂色彩</translation>
     </message>
@@ -1003,6 +1023,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Delete this saved custom profile.</source>
       <translation>刪除此已儲存的自訂設定檔。</translation>
+    </message>
+    <message>
+      <source>Denim</source>
+      <translation>牛仔藍</translation>
     </message>
     <message>
       <source>Derivation metadata exceeds 32 KiB.</source>
@@ -1090,6 +1114,10 @@ Do you want to delete it anyway?</source>
       <source>Duplicate Studio route</source>
       <translation>Studio 音訊連接重複</translation>
       <extracomment>Same input/output routing edge appears more than once; not duplicated media or road route.</extracomment>
+    </message>
+    <message>
+      <source>Dusk</source>
+      <translation>黃昏</translation>
     </message>
     <message>
       <source>Dynamic Boost</source>
@@ -1497,6 +1525,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Headphones</source>
       <translation>耳機</translation>
+    </message>
+    <message>
+      <source>Heather</source>
+      <translation>石楠</translation>
     </message>
     <message>
       <source>Help</source>
@@ -2078,6 +2110,10 @@ Do you want to delete it anyway?</source>
       <translation>單聲道</translation>
     </message>
     <message>
+      <source>Moss</source>
+      <translation>苔蘚</translation>
+    </message>
+    <message>
       <source>Move right for a broader adjustment.</source>
       <translation>向右移動可擴大調整範圍。</translation>
     </message>
@@ -2115,6 +2151,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Natural microphone equalizer on or off</source>
       <translation>開啟或關閉自然麥克風等化器</translation>
+    </message>
+    <message>
+      <source>Navy</source>
+      <translation>海軍藍</translation>
     </message>
     <message>
       <source>New folder</source>
@@ -2310,6 +2350,14 @@ Do you want to delete it anyway?</source>
       <translation>整體輸出</translation>
     </message>
     <message>
+      <source>Pale blue</source>
+      <translation>淡藍</translation>
+    </message>
+    <message>
+      <source>Pale green</source>
+      <translation>淡綠</translation>
+    </message>
+    <message>
       <source>Palette</source>
       <translation>調色盤</translation>
     </message>
@@ -2348,6 +2396,10 @@ Do you want to delete it anyway?</source>
       <source>Peaking filter</source>
       <translation>鐘形濾波器</translation>
       <extracomment>Bell-shaped parametric EQ filter centered at its frequency; this is not a peak/clipping indicator.</extracomment>
+    </message>
+    <message>
+      <source>Phosphor</source>
+      <translation>螢光綠</translation>
     </message>
     <message>
       <source>Piano</source>
@@ -2405,6 +2457,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Plug in your microphone to select a microphone profile</source>
       <translation>請連接麥克風以選擇麥克風設定檔</translation>
+    </message>
+    <message>
+      <source>Plum</source>
+      <translation>梅紫</translation>
     </message>
     <message>
       <source>Podcast</source>
@@ -2826,6 +2882,14 @@ Do you want to delete it anyway?</source>
       <translation>玫瑰</translation>
     </message>
     <message>
+      <source>Sage</source>
+      <translation>鼠尾草</translation>
+    </message>
+    <message>
+      <source>Sand</source>
+      <translation>沙色</translation>
+    </message>
+    <message>
       <source>Save</source>
       <translation>儲存</translation>
     </message>
@@ -3076,6 +3140,10 @@ Do you want to delete it anyway?</source>
       <translation>天空</translation>
     </message>
     <message>
+      <source>Slate</source>
+      <translation>石板灰</translation>
+    </message>
+    <message>
       <source>Small Speakers</source>
       <translation>小型喇叭</translation>
     </message>
@@ -3216,6 +3284,10 @@ Do you want to delete it anyway?</source>
       <translation>啟動</translation>
     </message>
     <message>
+      <source>Steel</source>
+      <translation>鋼灰</translation>
+    </message>
+    <message>
       <source>Step down</source>
       <translation>減少數值</translation>
       <extracomment>Decrease the numeric spin-box value by one step; not physical movement.</extracomment>
@@ -3228,6 +3300,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Stereo</source>
       <translation>立體聲</translation>
+    </message>
+    <message>
+      <source>Stone</source>
+      <translation>石色</translation>
     </message>
     <message>
       <source>Stop the microphone calibration before changing the audio driver.</source>

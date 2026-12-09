@@ -461,6 +461,10 @@ Do you want to delete it anyway?</source>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Background color</source>
+      <translation>배경색</translation>
+    </message>
+    <message>
       <source>Balance</source>
       <extracomment>Left/right audio channel balance. Not bank balance or physical equilibrium.</extracomment>
       <translation>밸런스</translation>
@@ -537,12 +541,20 @@ Do you want to delete it anyway?</source>
       <translation>밝은 음색</translation>
     </message>
     <message>
+      <source>Brown</source>
+      <translation>갈색</translation>
+    </message>
+    <message>
       <source>Brown noise</source>
       <translation>브라운 노이즈</translation>
     </message>
     <message>
       <source>Browse all equipment profiles / editor</source>
       <translation>모든 장비 프로파일 탐색 / 편집</translation>
+    </message>
+    <message>
+      <source>Burgundy</source>
+      <translation>버건디</translation>
     </message>
     <message>
       <source>Cable packet exceeds its capture buffer</source>
@@ -965,6 +977,14 @@ Do you want to delete it anyway?</source>
       <translation>사용자 지정 강조 색(#RRGGBB 형식)</translation>
     </message>
     <message>
+      <source>Custom background</source>
+      <translation>사용자 지정 배경</translation>
+    </message>
+    <message>
+      <source>Custom background color, as #RRGGBB</source>
+      <translation>사용자 지정 배경색(#RRGGBB 형식)</translation>
+    </message>
+    <message>
       <source>Custom color</source>
       <translation>사용자 지정 색</translation>
     </message>
@@ -1003,6 +1023,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Delete this saved custom profile.</source>
       <translation>이 저장된 사용자 지정 프로필을 삭제합니다.</translation>
+    </message>
+    <message>
+      <source>Denim</source>
+      <translation>데님</translation>
     </message>
     <message>
       <source>Derivation metadata exceeds 32 KiB.</source>
@@ -1090,6 +1114,10 @@ Do you want to delete it anyway?</source>
       <source>Duplicate Studio route</source>
       <translation>Studio 오디오 연결이 중복되었습니다</translation>
       <extracomment>Same input/output routing edge appears more than once; not duplicated media or road route.</extracomment>
+    </message>
+    <message>
+      <source>Dusk</source>
+      <translation>황혼</translation>
     </message>
     <message>
       <source>Dynamic Boost</source>
@@ -1497,6 +1525,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Headphones</source>
       <translation>헤드폰</translation>
+    </message>
+    <message>
+      <source>Heather</source>
+      <translation>헤더</translation>
     </message>
     <message>
       <source>Help</source>
@@ -2078,6 +2110,10 @@ Do you want to delete it anyway?</source>
       <translation>모노</translation>
     </message>
     <message>
+      <source>Moss</source>
+      <translation>이끼</translation>
+    </message>
+    <message>
       <source>Move right for a broader adjustment.</source>
       <translation>오른쪽으로 이동하면 조정 범위가 넓어집니다.</translation>
     </message>
@@ -2115,6 +2151,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Natural microphone equalizer on or off</source>
       <translation>자연스러운 마이크 이퀄라이저 켜기 또는 끄기</translation>
+    </message>
+    <message>
+      <source>Navy</source>
+      <translation>네이비</translation>
     </message>
     <message>
       <source>New folder</source>
@@ -2310,6 +2350,14 @@ Do you want to delete it anyway?</source>
       <translation>전체 출력</translation>
     </message>
     <message>
+      <source>Pale blue</source>
+      <translation>연한 파랑</translation>
+    </message>
+    <message>
+      <source>Pale green</source>
+      <translation>연한 초록</translation>
+    </message>
+    <message>
       <source>Palette</source>
       <translation>팔레트</translation>
     </message>
@@ -2348,6 +2396,10 @@ Do you want to delete it anyway?</source>
       <source>Peaking filter</source>
       <translation>벨 필터</translation>
       <extracomment>Bell-shaped parametric EQ filter centered at its frequency; this is not a peak/clipping indicator.</extracomment>
+    </message>
+    <message>
+      <source>Phosphor</source>
+      <translation>형광</translation>
     </message>
     <message>
       <source>Piano</source>
@@ -2405,6 +2457,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Plug in your microphone to select a microphone profile</source>
       <translation>마이크 프로파일을 선택하려면 마이크를 연결하세요</translation>
+    </message>
+    <message>
+      <source>Plum</source>
+      <translation>자두색</translation>
     </message>
     <message>
       <source>Podcast</source>
@@ -2826,6 +2882,14 @@ Do you want to delete it anyway?</source>
       <translation>장미</translation>
     </message>
     <message>
+      <source>Sage</source>
+      <translation>세이지</translation>
+    </message>
+    <message>
+      <source>Sand</source>
+      <translation>모래색</translation>
+    </message>
+    <message>
       <source>Save</source>
       <translation>저장</translation>
     </message>
@@ -3076,6 +3140,10 @@ Do you want to delete it anyway?</source>
       <translation>하늘</translation>
     </message>
     <message>
+      <source>Slate</source>
+      <translation>슬레이트</translation>
+    </message>
+    <message>
       <source>Small Speakers</source>
       <translation>소형 스피커</translation>
     </message>
@@ -3216,6 +3284,10 @@ Do you want to delete it anyway?</source>
       <translation>자동 시작</translation>
     </message>
     <message>
+      <source>Steel</source>
+      <translation>강철</translation>
+    </message>
+    <message>
       <source>Step down</source>
       <translation>값 감소</translation>
       <extracomment>Decrease the numeric spin-box value by one step; not physical movement.</extracomment>
@@ -3228,6 +3300,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Stereo</source>
       <translation>스테레오</translation>
+    </message>
+    <message>
+      <source>Stone</source>
+      <translation>돌</translation>
     </message>
     <message>
       <source>Stop the microphone calibration before changing the audio driver.</source>

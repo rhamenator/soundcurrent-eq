@@ -241,7 +241,7 @@ Apakah Anda tetap ingin menghapusnya?</translation>
     </message>
     <message>
       <source>Amber</source>
-      <translation>Ambar</translation>
+      <translation>Amber</translation>
     </message>
     <message>
       <source>Ambience</source>
@@ -461,6 +461,10 @@ Apakah Anda tetap ingin menghapusnya?</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Background color</source>
+      <translation>Warna latar</translation>
+    </message>
+    <message>
       <source>Balance</source>
       <extracomment>Left/right audio channel balance. Not bank balance or physical equilibrium.</extracomment>
       <translation>Keseimbangan</translation>
@@ -537,12 +541,20 @@ Apakah Anda tetap ingin menghapusnya?</translation>
       <translation>Cerah</translation>
     </message>
     <message>
+      <source>Brown</source>
+      <translation>Cokelat</translation>
+    </message>
+    <message>
       <source>Brown noise</source>
       <translation>Derau cokelat</translation>
     </message>
     <message>
       <source>Browse all equipment profiles / editor</source>
       <translation>Jelajahi semua profil peralatan / editor</translation>
+    </message>
+    <message>
+      <source>Burgundy</source>
+      <translation>Merah marun</translation>
     </message>
     <message>
       <source>Cable packet exceeds its capture buffer</source>
@@ -965,6 +977,14 @@ Apakah Anda tetap ingin menghapusnya?</translation>
       <translation>Warna aksen kustom, sebagai #RRGGBB</translation>
     </message>
     <message>
+      <source>Custom background</source>
+      <translation>Latar kustom</translation>
+    </message>
+    <message>
+      <source>Custom background color, as #RRGGBB</source>
+      <translation>Warna latar kustom, sebagai #RRGGBB</translation>
+    </message>
+    <message>
       <source>Custom color</source>
       <translation>Warna kustom</translation>
     </message>
@@ -1003,6 +1023,10 @@ Apakah Anda tetap ingin menghapusnya?</translation>
     <message>
       <source>Delete this saved custom profile.</source>
       <translation>Hapus profil kustom tersimpan ini.</translation>
+    </message>
+    <message>
+      <source>Denim</source>
+      <translation>Denim</translation>
     </message>
     <message>
       <source>Derivation metadata exceeds 32 KiB.</source>
@@ -1090,6 +1114,10 @@ Apakah Anda tetap ingin menghapusnya?</translation>
       <source>Duplicate Studio route</source>
       <translation>Koneksi audio Studio duplikat</translation>
       <extracomment>Same input/output routing edge appears more than once; not duplicated media or road route.</extracomment>
+    </message>
+    <message>
+      <source>Dusk</source>
+      <translation>Senja</translation>
     </message>
     <message>
       <source>Dynamic Boost</source>
@@ -1497,6 +1525,10 @@ Apakah Anda tetap ingin menghapusnya?</translation>
     <message>
       <source>Headphones</source>
       <translation>Headphone</translation>
+    </message>
+    <message>
+      <source>Heather</source>
+      <translation>Heather</translation>
     </message>
     <message>
       <source>Help</source>
@@ -2078,6 +2110,10 @@ Apakah Anda tetap ingin menghapusnya?</translation>
       <translation>Mono</translation>
     </message>
     <message>
+      <source>Moss</source>
+      <translation>Lumut</translation>
+    </message>
+    <message>
       <source>Move right for a broader adjustment.</source>
       <translation>Geser ke kanan untuk penyesuaian yang lebih lebar.</translation>
     </message>
@@ -2115,6 +2151,10 @@ Apakah Anda tetap ingin menghapusnya?</translation>
     <message>
       <source>Natural microphone equalizer on or off</source>
       <translation>Aktifkan atau nonaktifkan equalizer mikrofon alami</translation>
+    </message>
+    <message>
+      <source>Navy</source>
+      <translation>Biru dongker</translation>
     </message>
     <message>
       <source>New folder</source>
@@ -2310,6 +2350,14 @@ Apakah Anda tetap ingin menghapusnya?</translation>
       <translation>Keluaran keseluruhan</translation>
     </message>
     <message>
+      <source>Pale blue</source>
+      <translation>Biru muda</translation>
+    </message>
+    <message>
+      <source>Pale green</source>
+      <translation>Hijau muda</translation>
+    </message>
+    <message>
       <source>Palette</source>
       <translation>Palet</translation>
     </message>
@@ -2348,6 +2396,10 @@ Apakah Anda tetap ingin menghapusnya?</translation>
       <source>Peaking filter</source>
       <translation>Filter berbentuk lonceng</translation>
       <extracomment>Bell-shaped parametric EQ filter centered at its frequency; this is not a peak/clipping indicator.</extracomment>
+    </message>
+    <message>
+      <source>Phosphor</source>
+      <translation>Fosfor</translation>
     </message>
     <message>
       <source>Piano</source>
@@ -2405,6 +2457,10 @@ Apakah Anda tetap ingin menghapusnya?</translation>
     <message>
       <source>Plug in your microphone to select a microphone profile</source>
       <translation>Hubungkan mikrofon Anda untuk memilih profil mikrofon</translation>
+    </message>
+    <message>
+      <source>Plum</source>
+      <translation>Plum</translation>
     </message>
     <message>
       <source>Podcast</source>
@@ -2826,6 +2882,14 @@ Apakah Anda tetap ingin menghapusnya?</translation>
       <translation>Mawar</translation>
     </message>
     <message>
+      <source>Sage</source>
+      <translation>Sage</translation>
+    </message>
+    <message>
+      <source>Sand</source>
+      <translation>Pasir</translation>
+    </message>
+    <message>
       <source>Save</source>
       <translation>Simpan</translation>
     </message>
@@ -3076,6 +3140,10 @@ Apakah Anda tetap ingin menghapusnya?</translation>
       <translation>Langit</translation>
     </message>
     <message>
+      <source>Slate</source>
+      <translation>Batu tulis</translation>
+    </message>
+    <message>
       <source>Small Speakers</source>
       <translation>Speaker kecil</translation>
     </message>
@@ -3216,6 +3284,10 @@ Apakah Anda tetap ingin menghapusnya?</translation>
       <translation>Mulai otomatis</translation>
     </message>
     <message>
+      <source>Steel</source>
+      <translation>Baja</translation>
+    </message>
+    <message>
       <source>Step down</source>
       <translation>Turunkan nilai</translation>
       <extracomment>Decrease the numeric spin-box value by one step; not physical movement.</extracomment>
@@ -3228,6 +3300,10 @@ Apakah Anda tetap ingin menghapusnya?</translation>
     <message>
       <source>Stereo</source>
       <translation>Stereo</translation>
+    </message>
+    <message>
+      <source>Stone</source>
+      <translation>Batu</translation>
     </message>
     <message>
       <source>Stop the microphone calibration before changing the audio driver.</source>

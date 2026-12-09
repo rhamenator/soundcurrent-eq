@@ -461,6 +461,10 @@ Vil du slette den alligevel?</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Background color</source>
+      <translation>Baggrundsfarve</translation>
+    </message>
+    <message>
       <source>Balance</source>
       <extracomment>Left/right audio channel balance. Not bank balance or physical equilibrium.</extracomment>
       <translation>Balance</translation>
@@ -537,12 +541,20 @@ Vil du slette den alligevel?</translation>
       <translation>Lys</translation>
     </message>
     <message>
+      <source>Brown</source>
+      <translation>Brun</translation>
+    </message>
+    <message>
       <source>Brown noise</source>
       <translation>Brun støj</translation>
     </message>
     <message>
       <source>Browse all equipment profiles / editor</source>
       <translation>Gennemse alle udstyrsprofiler / redigér</translation>
+    </message>
+    <message>
+      <source>Burgundy</source>
+      <translation>Bordeaux</translation>
     </message>
     <message>
       <source>Cable packet exceeds its capture buffer</source>
@@ -965,6 +977,14 @@ Vil du slette den alligevel?</translation>
       <translation>Brugerdefineret accentfarve som #RRGGBB</translation>
     </message>
     <message>
+      <source>Custom background</source>
+      <translation>Tilpasset baggrund</translation>
+    </message>
+    <message>
+      <source>Custom background color, as #RRGGBB</source>
+      <translation>Tilpasset baggrundsfarve, som #RRGGBB</translation>
+    </message>
+    <message>
       <source>Custom color</source>
       <translation>Brugerdefineret farve</translation>
     </message>
@@ -1003,6 +1023,10 @@ Vil du slette den alligevel?</translation>
     <message>
       <source>Delete this saved custom profile.</source>
       <translation>Slet denne gemte brugerdefinerede profil.</translation>
+    </message>
+    <message>
+      <source>Denim</source>
+      <translation>Denim</translation>
     </message>
     <message>
       <source>Derivation metadata exceeds 32 KiB.</source>
@@ -1090,6 +1114,10 @@ Vil du slette den alligevel?</translation>
       <source>Duplicate Studio route</source>
       <translation>Duplikeret Studio-lydforbindelse</translation>
       <extracomment>Same input/output routing edge appears more than once; not duplicated media or road route.</extracomment>
+    </message>
+    <message>
+      <source>Dusk</source>
+      <translation>Skumring</translation>
     </message>
     <message>
       <source>Dynamic Boost</source>
@@ -1497,6 +1525,10 @@ Vil du slette den alligevel?</translation>
     <message>
       <source>Headphones</source>
       <translation>Hovedtelefoner</translation>
+    </message>
+    <message>
+      <source>Heather</source>
+      <translation>Lyng</translation>
     </message>
     <message>
       <source>Help</source>
@@ -2078,6 +2110,10 @@ Vil du slette den alligevel?</translation>
       <translation>Mono</translation>
     </message>
     <message>
+      <source>Moss</source>
+      <translation>Mos</translation>
+    </message>
+    <message>
       <source>Move right for a broader adjustment.</source>
       <translation>Flyt mod højre for en bredere justering.</translation>
     </message>
@@ -2115,6 +2151,10 @@ Vil du slette den alligevel?</translation>
     <message>
       <source>Natural microphone equalizer on or off</source>
       <translation>Equalizer til naturlig mikrofonstemme til eller fra</translation>
+    </message>
+    <message>
+      <source>Navy</source>
+      <translation>Marineblå</translation>
     </message>
     <message>
       <source>New folder</source>
@@ -2310,6 +2350,14 @@ Vil du slette den alligevel?</translation>
       <translation>Samlet udgang</translation>
     </message>
     <message>
+      <source>Pale blue</source>
+      <translation>Lyseblå</translation>
+    </message>
+    <message>
+      <source>Pale green</source>
+      <translation>Lysegrøn</translation>
+    </message>
+    <message>
       <source>Palette</source>
       <translation>Palette</translation>
     </message>
@@ -2348,6 +2396,10 @@ Vil du slette den alligevel?</translation>
       <source>Peaking filter</source>
       <translation>Klokkefilter</translation>
       <extracomment>Bell-shaped parametric EQ filter centered at its frequency; this is not a peak/clipping indicator.</extracomment>
+    </message>
+    <message>
+      <source>Phosphor</source>
+      <translation>Fosfor</translation>
     </message>
     <message>
       <source>Piano</source>
@@ -2405,6 +2457,10 @@ Vil du slette den alligevel?</translation>
     <message>
       <source>Plug in your microphone to select a microphone profile</source>
       <translation>Tilslut din mikrofon for at vælge en mikrofonprofil</translation>
+    </message>
+    <message>
+      <source>Plum</source>
+      <translation>Blomme</translation>
     </message>
     <message>
       <source>Podcast</source>
@@ -2826,6 +2882,14 @@ Vil du slette den alligevel?</translation>
       <translation>Rosa</translation>
     </message>
     <message>
+      <source>Sage</source>
+      <translation>Salvie</translation>
+    </message>
+    <message>
+      <source>Sand</source>
+      <translation>Sand</translation>
+    </message>
+    <message>
       <source>Save</source>
       <translation>Gem</translation>
     </message>
@@ -3076,6 +3140,10 @@ Vil du slette den alligevel?</translation>
       <translation>Himmel</translation>
     </message>
     <message>
+      <source>Slate</source>
+      <translation>Skifer</translation>
+    </message>
+    <message>
       <source>Small Speakers</source>
       <translation>Små højttalere</translation>
     </message>
@@ -3216,6 +3284,10 @@ Vil du slette den alligevel?</translation>
       <translation>Autostart</translation>
     </message>
     <message>
+      <source>Steel</source>
+      <translation>Stål</translation>
+    </message>
+    <message>
       <source>Step down</source>
       <translation>Formindsk værdien</translation>
       <extracomment>Decrease the numeric spin-box value by one step; not physical movement.</extracomment>
@@ -3228,6 +3300,10 @@ Vil du slette den alligevel?</translation>
     <message>
       <source>Stereo</source>
       <translation>Stereo</translation>
+    </message>
+    <message>
+      <source>Stone</source>
+      <translation>Sten</translation>
     </message>
     <message>
       <source>Stop the microphone calibration before changing the audio driver.</source>

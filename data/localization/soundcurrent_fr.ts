@@ -461,6 +461,10 @@ Voulez-vous quand même le supprimer ?</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Background color</source>
+      <translation>Couleur d'arrière-plan</translation>
+    </message>
+    <message>
       <source>Balance</source>
       <extracomment>Left/right audio channel balance. Not bank balance or physical equilibrium.</extracomment>
       <translation>Balance</translation>
@@ -537,12 +541,20 @@ Voulez-vous quand même le supprimer ?</translation>
       <translation>Brillant</translation>
     </message>
     <message>
+      <source>Brown</source>
+      <translation>Marron</translation>
+    </message>
+    <message>
       <source>Brown noise</source>
       <translation>Bruit brun</translation>
     </message>
     <message>
       <source>Browse all equipment profiles / editor</source>
       <translation>Parcourir tous les profils d’équipement / éditeur</translation>
+    </message>
+    <message>
+      <source>Burgundy</source>
+      <translation>Bordeaux</translation>
     </message>
     <message>
       <source>Cable packet exceeds its capture buffer</source>
@@ -965,6 +977,14 @@ Voulez-vous quand même le supprimer ?</translation>
       <translation>Couleur d’accentuation personnalisée, au format #RRGGBB</translation>
     </message>
     <message>
+      <source>Custom background</source>
+      <translation>Arrière-plan personnalisé</translation>
+    </message>
+    <message>
+      <source>Custom background color, as #RRGGBB</source>
+      <translation>Couleur d'arrière-plan personnalisée, au format #RRGGBB</translation>
+    </message>
+    <message>
       <source>Custom color</source>
       <translation>Couleur personnalisée</translation>
     </message>
@@ -1003,6 +1023,10 @@ Voulez-vous quand même le supprimer ?</translation>
     <message>
       <source>Delete this saved custom profile.</source>
       <translation>Supprimer ce profil personnalisé enregistré.</translation>
+    </message>
+    <message>
+      <source>Denim</source>
+      <translation>Denim</translation>
     </message>
     <message>
       <source>Derivation metadata exceeds 32 KiB.</source>
@@ -1090,6 +1114,10 @@ Voulez-vous quand même le supprimer ?</translation>
       <source>Duplicate Studio route</source>
       <translation>Connexion audio Studio en double</translation>
       <extracomment>Same input/output routing edge appears more than once; not duplicated media or road route.</extracomment>
+    </message>
+    <message>
+      <source>Dusk</source>
+      <translation>Crépuscule</translation>
     </message>
     <message>
       <source>Dynamic Boost</source>
@@ -1497,6 +1525,10 @@ Voulez-vous quand même le supprimer ?</translation>
     <message>
       <source>Headphones</source>
       <translation>Casque</translation>
+    </message>
+    <message>
+      <source>Heather</source>
+      <translation>Bruyère</translation>
     </message>
     <message>
       <source>Help</source>
@@ -2078,6 +2110,10 @@ Voulez-vous quand même le supprimer ?</translation>
       <translation>Mono</translation>
     </message>
     <message>
+      <source>Moss</source>
+      <translation>Mousse</translation>
+    </message>
+    <message>
       <source>Move right for a broader adjustment.</source>
       <translation>Déplacez vers la droite pour élargir le réglage.</translation>
     </message>
@@ -2115,6 +2151,10 @@ Voulez-vous quand même le supprimer ?</translation>
     <message>
       <source>Natural microphone equalizer on or off</source>
       <translation>Activer ou désactiver l’égalisation naturelle du microphone</translation>
+    </message>
+    <message>
+      <source>Navy</source>
+      <translation>Bleu marine</translation>
     </message>
     <message>
       <source>New folder</source>
@@ -2310,6 +2350,14 @@ Voulez-vous quand même le supprimer ?</translation>
       <translation>Sortie globale</translation>
     </message>
     <message>
+      <source>Pale blue</source>
+      <translation>Bleu pâle</translation>
+    </message>
+    <message>
+      <source>Pale green</source>
+      <translation>Vert pâle</translation>
+    </message>
+    <message>
       <source>Palette</source>
       <translation>Palette</translation>
     </message>
@@ -2348,6 +2396,10 @@ Voulez-vous quand même le supprimer ?</translation>
       <source>Peaking filter</source>
       <translation>Filtre en cloche</translation>
       <extracomment>Bell-shaped parametric EQ filter centered at its frequency; this is not a peak/clipping indicator.</extracomment>
+    </message>
+    <message>
+      <source>Phosphor</source>
+      <translation>Phosphore</translation>
     </message>
     <message>
       <source>Piano</source>
@@ -2405,6 +2457,10 @@ Voulez-vous quand même le supprimer ?</translation>
     <message>
       <source>Plug in your microphone to select a microphone profile</source>
       <translation>Branchez votre microphone pour sélectionner un profil de microphone</translation>
+    </message>
+    <message>
+      <source>Plum</source>
+      <translation>Prune</translation>
     </message>
     <message>
       <source>Podcast</source>
@@ -2826,6 +2882,14 @@ Voulez-vous quand même le supprimer ?</translation>
       <translation>Rose</translation>
     </message>
     <message>
+      <source>Sage</source>
+      <translation>Sauge</translation>
+    </message>
+    <message>
+      <source>Sand</source>
+      <translation>Sable</translation>
+    </message>
+    <message>
       <source>Save</source>
       <translation>Enregistrer</translation>
     </message>
@@ -3076,6 +3140,10 @@ Voulez-vous quand même le supprimer ?</translation>
       <translation>Ciel</translation>
     </message>
     <message>
+      <source>Slate</source>
+      <translation>Ardoise</translation>
+    </message>
+    <message>
       <source>Small Speakers</source>
       <translation>Petites enceintes</translation>
     </message>
@@ -3216,6 +3284,10 @@ Voulez-vous quand même le supprimer ?</translation>
       <translation>Démarrage</translation>
     </message>
     <message>
+      <source>Steel</source>
+      <translation>Acier</translation>
+    </message>
+    <message>
       <source>Step down</source>
       <translation>Diminuer la valeur</translation>
       <extracomment>Decrease the numeric spin-box value by one step; not physical movement.</extracomment>
@@ -3228,6 +3300,10 @@ Voulez-vous quand même le supprimer ?</translation>
     <message>
       <source>Stereo</source>
       <translation>Stéréo</translation>
+    </message>
+    <message>
+      <source>Stone</source>
+      <translation>Pierre</translation>
     </message>
     <message>
       <source>Stop the microphone calibration before changing the audio driver.</source>

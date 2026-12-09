@@ -461,6 +461,10 @@ Do you want to delete it anyway?</source>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Background color</source>
+      <translation>צבע רקע</translation>
+    </message>
+    <message>
       <source>Balance</source>
       <extracomment>Left/right audio channel balance. Not bank balance or physical equilibrium.</extracomment>
       <translation>איזון</translation>
@@ -537,12 +541,20 @@ Do you want to delete it anyway?</source>
       <translation>בהיר</translation>
     </message>
     <message>
+      <source>Brown</source>
+      <translation>חום</translation>
+    </message>
+    <message>
       <source>Brown noise</source>
       <translation>רעש חום</translation>
     </message>
     <message>
       <source>Browse all equipment profiles / editor</source>
       <translation>עיון בכל פרופילי הציוד / עורך</translation>
+    </message>
+    <message>
+      <source>Burgundy</source>
+      <translation>בורדו</translation>
     </message>
     <message>
       <source>Cable packet exceeds its capture buffer</source>
@@ -965,6 +977,14 @@ Do you want to delete it anyway?</source>
       <translation>צבע הדגשה מותאם אישית, בתבנית #RRGGBB</translation>
     </message>
     <message>
+      <source>Custom background</source>
+      <translation>רקע מותאם אישית</translation>
+    </message>
+    <message>
+      <source>Custom background color, as #RRGGBB</source>
+      <translation>צבע רקע מותאם אישית, בתבנית #RRGGBB</translation>
+    </message>
+    <message>
       <source>Custom color</source>
       <translation>צבע מותאם אישית</translation>
     </message>
@@ -1003,6 +1023,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Delete this saved custom profile.</source>
       <translation>מחק פרופיל מותאם אישית שמור זה.</translation>
+    </message>
+    <message>
+      <source>Denim</source>
+      <translation>ג'ינס</translation>
     </message>
     <message>
       <source>Derivation metadata exceeds 32 KiB.</source>
@@ -1090,6 +1114,10 @@ Do you want to delete it anyway?</source>
       <source>Duplicate Studio route</source>
       <translation>חיבור שמע Studio כפול</translation>
       <extracomment>Same input/output routing edge appears more than once; not duplicated media or road route.</extracomment>
+    </message>
+    <message>
+      <source>Dusk</source>
+      <translation>דמדומים</translation>
     </message>
     <message>
       <source>Dynamic Boost</source>
@@ -1497,6 +1525,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Headphones</source>
       <translation>אוזניות</translation>
+    </message>
+    <message>
+      <source>Heather</source>
+      <translation>אברש</translation>
     </message>
     <message>
       <source>Help</source>
@@ -2078,6 +2110,10 @@ Do you want to delete it anyway?</source>
       <translation>מונו</translation>
     </message>
     <message>
+      <source>Moss</source>
+      <translation>טחב</translation>
+    </message>
+    <message>
       <source>Move right for a broader adjustment.</source>
       <translation>הזז ימינה להתאמה רחבה יותר.</translation>
     </message>
@@ -2115,6 +2151,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Natural microphone equalizer on or off</source>
       <translation>הפעלה או כיבוי של אקולייזר המיקרופון הטבעי</translation>
+    </message>
+    <message>
+      <source>Navy</source>
+      <translation>כחול כהה</translation>
     </message>
     <message>
       <source>New folder</source>
@@ -2310,6 +2350,14 @@ Do you want to delete it anyway?</source>
       <translation>יציאה כוללת</translation>
     </message>
     <message>
+      <source>Pale blue</source>
+      <translation>כחול בהיר</translation>
+    </message>
+    <message>
+      <source>Pale green</source>
+      <translation>ירוק בהיר</translation>
+    </message>
+    <message>
       <source>Palette</source>
       <translation>לוח צבעים</translation>
     </message>
@@ -2348,6 +2396,10 @@ Do you want to delete it anyway?</source>
       <source>Peaking filter</source>
       <translation>מסנן פעמון</translation>
       <extracomment>Bell-shaped parametric EQ filter centered at its frequency; this is not a peak/clipping indicator.</extracomment>
+    </message>
+    <message>
+      <source>Phosphor</source>
+      <translation>זרחן</translation>
     </message>
     <message>
       <source>Piano</source>
@@ -2405,6 +2457,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Plug in your microphone to select a microphone profile</source>
       <translation>יש לחבר מיקרופון כדי לבחור פרופיל מיקרופון</translation>
+    </message>
+    <message>
+      <source>Plum</source>
+      <translation>שזיף</translation>
     </message>
     <message>
       <source>Podcast</source>
@@ -2826,6 +2882,14 @@ Do you want to delete it anyway?</source>
       <translation>ורוד</translation>
     </message>
     <message>
+      <source>Sage</source>
+      <translation>מרווה</translation>
+    </message>
+    <message>
+      <source>Sand</source>
+      <translation>חול</translation>
+    </message>
+    <message>
       <source>Save</source>
       <translation>שמירה</translation>
     </message>
@@ -3076,6 +3140,10 @@ Do you want to delete it anyway?</source>
       <translation>שמיים</translation>
     </message>
     <message>
+      <source>Slate</source>
+      <translation>צפחה</translation>
+    </message>
+    <message>
       <source>Small Speakers</source>
       <translation>רמקולים קטנים</translation>
     </message>
@@ -3216,6 +3284,10 @@ Do you want to delete it anyway?</source>
       <translation>הפעלה אוטומטית</translation>
     </message>
     <message>
+      <source>Steel</source>
+      <translation>פלדה</translation>
+    </message>
+    <message>
       <source>Step down</source>
       <translation>הקטנת הערך</translation>
       <extracomment>Decrease the numeric spin-box value by one step; not physical movement.</extracomment>
@@ -3228,6 +3300,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Stereo</source>
       <translation>סטריאו</translation>
+    </message>
+    <message>
+      <source>Stone</source>
+      <translation>אבן</translation>
     </message>
     <message>
       <source>Stop the microphone calibration before changing the audio driver.</source>

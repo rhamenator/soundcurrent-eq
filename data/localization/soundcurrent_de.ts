@@ -461,6 +461,10 @@ Möchten Sie die Datei trotzdem löschen?</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Background color</source>
+      <translation>Hintergrundfarbe</translation>
+    </message>
+    <message>
       <source>Balance</source>
       <extracomment>Left/right audio channel balance. Not bank balance or physical equilibrium.</extracomment>
       <translation>Balance</translation>
@@ -537,12 +541,20 @@ Möchten Sie die Datei trotzdem löschen?</translation>
       <translation>Brillant</translation>
     </message>
     <message>
+      <source>Brown</source>
+      <translation>Braun</translation>
+    </message>
+    <message>
       <source>Brown noise</source>
       <translation>Braunes Rauschen</translation>
     </message>
     <message>
       <source>Browse all equipment profiles / editor</source>
       <translation>Alle Geräteprofile durchsuchen / bearbeiten</translation>
+    </message>
+    <message>
+      <source>Burgundy</source>
+      <translation>Burgund</translation>
     </message>
     <message>
       <source>Cable packet exceeds its capture buffer</source>
@@ -965,6 +977,14 @@ Möchten Sie die Datei trotzdem löschen?</translation>
       <translation>Eigene Akzentfarbe als #RRGGBB</translation>
     </message>
     <message>
+      <source>Custom background</source>
+      <translation>Eigener Hintergrund</translation>
+    </message>
+    <message>
+      <source>Custom background color, as #RRGGBB</source>
+      <translation>Eigene Hintergrundfarbe, als #RRGGBB</translation>
+    </message>
+    <message>
       <source>Custom color</source>
       <translation>Eigene Farbe</translation>
     </message>
@@ -1003,6 +1023,10 @@ Möchten Sie die Datei trotzdem löschen?</translation>
     <message>
       <source>Delete this saved custom profile.</source>
       <translation>Dieses gespeicherte benutzerdefinierte Profil löschen.</translation>
+    </message>
+    <message>
+      <source>Denim</source>
+      <translation>Denim</translation>
     </message>
     <message>
       <source>Derivation metadata exceeds 32 KiB.</source>
@@ -1090,6 +1114,10 @@ Möchten Sie die Datei trotzdem löschen?</translation>
       <source>Duplicate Studio route</source>
       <translation>Doppelte Studio-Audioverbindung</translation>
       <extracomment>Same input/output routing edge appears more than once; not duplicated media or road route.</extracomment>
+    </message>
+    <message>
+      <source>Dusk</source>
+      <translation>Dämmerung</translation>
     </message>
     <message>
       <source>Dynamic Boost</source>
@@ -1497,6 +1525,10 @@ Möchten Sie die Datei trotzdem löschen?</translation>
     <message>
       <source>Headphones</source>
       <translation>Kopfhörer</translation>
+    </message>
+    <message>
+      <source>Heather</source>
+      <translation>Heide</translation>
     </message>
     <message>
       <source>Help</source>
@@ -2078,6 +2110,10 @@ Möchten Sie die Datei trotzdem löschen?</translation>
       <translation>Mono</translation>
     </message>
     <message>
+      <source>Moss</source>
+      <translation>Moos</translation>
+    </message>
+    <message>
       <source>Move right for a broader adjustment.</source>
       <translation>Nach rechts wird die Anpassung breiter.</translation>
     </message>
@@ -2115,6 +2151,10 @@ Möchten Sie die Datei trotzdem löschen?</translation>
     <message>
       <source>Natural microphone equalizer on or off</source>
       <translation>Natürlichen Mikrofon-Equalizer ein- oder ausschalten</translation>
+    </message>
+    <message>
+      <source>Navy</source>
+      <translation>Marineblau</translation>
     </message>
     <message>
       <source>New folder</source>
@@ -2310,6 +2350,14 @@ Möchten Sie die Datei trotzdem löschen?</translation>
       <translation>Gesamtausgang</translation>
     </message>
     <message>
+      <source>Pale blue</source>
+      <translation>Hellblau</translation>
+    </message>
+    <message>
+      <source>Pale green</source>
+      <translation>Hellgrün</translation>
+    </message>
+    <message>
       <source>Palette</source>
       <translation>Farbpalette</translation>
     </message>
@@ -2348,6 +2396,10 @@ Möchten Sie die Datei trotzdem löschen?</translation>
       <source>Peaking filter</source>
       <translation>Glockenfilter</translation>
       <extracomment>Bell-shaped parametric EQ filter centered at its frequency; this is not a peak/clipping indicator.</extracomment>
+    </message>
+    <message>
+      <source>Phosphor</source>
+      <translation>Phosphor</translation>
     </message>
     <message>
       <source>Piano</source>
@@ -2405,6 +2457,10 @@ Möchten Sie die Datei trotzdem löschen?</translation>
     <message>
       <source>Plug in your microphone to select a microphone profile</source>
       <translation>Schließen Sie Ihr Mikrofon an, um ein Mikrofonprofil auszuwählen</translation>
+    </message>
+    <message>
+      <source>Plum</source>
+      <translation>Pflaume</translation>
     </message>
     <message>
       <source>Podcast</source>
@@ -2826,6 +2882,14 @@ Möchten Sie die Datei trotzdem löschen?</translation>
       <translation>Rosé</translation>
     </message>
     <message>
+      <source>Sage</source>
+      <translation>Salbei</translation>
+    </message>
+    <message>
+      <source>Sand</source>
+      <translation>Sand</translation>
+    </message>
+    <message>
       <source>Save</source>
       <translation>Speichern</translation>
     </message>
@@ -3076,6 +3140,10 @@ Möchten Sie die Datei trotzdem löschen?</translation>
       <translation>Himmel</translation>
     </message>
     <message>
+      <source>Slate</source>
+      <translation>Schiefer</translation>
+    </message>
+    <message>
       <source>Small Speakers</source>
       <translation>Kleine Lautsprecher</translation>
     </message>
@@ -3216,6 +3284,10 @@ Möchten Sie die Datei trotzdem löschen?</translation>
       <translation>Autostart</translation>
     </message>
     <message>
+      <source>Steel</source>
+      <translation>Stahl</translation>
+    </message>
+    <message>
       <source>Step down</source>
       <translation>Wert verringern</translation>
       <extracomment>Decrease the numeric spin-box value by one step; not physical movement.</extracomment>
@@ -3228,6 +3300,10 @@ Möchten Sie die Datei trotzdem löschen?</translation>
     <message>
       <source>Stereo</source>
       <translation>Stereo</translation>
+    </message>
+    <message>
+      <source>Stone</source>
+      <translation>Stein</translation>
     </message>
     <message>
       <source>Stop the microphone calibration before changing the audio driver.</source>
