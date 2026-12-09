@@ -162,6 +162,10 @@ Do you want to delete it anyway?</source>
       <translation>중단</translation>
     </message>
     <message>
+      <source>Accent color</source>
+      <translation>강조 색</translation>
+    </message>
+    <message>
       <source>Acoustic</source>
       <translation>어쿠스틱</translation>
     </message>
@@ -310,6 +314,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Another equalizer route is present: %1. Quit it before using SoundCurrent.</source>
       <translation>다른 이퀄라이저 경로가 있습니다: %1. SoundCurrent를 사용하기 전에 종료하세요.</translation>
+    </message>
+    <message>
+      <source>Appearance</source>
+      <translation>모양</translation>
     </message>
     <message>
       <source>Application update</source>
@@ -779,6 +787,10 @@ Do you want to delete it anyway?</source>
       <extracomment>Qt text-editing context-menu action; operates on text selection and clipboard, not files or audio processing.</extracomment>
     </message>
     <message>
+      <source>Correction EQ</source>
+      <translation>보정 EQ</translation>
+    </message>
+    <message>
       <source>Correction filters:</source>
       <translation>보정 필터:</translation>
       <extracomment>Heading for the actual bounded EQ correction filters in the imported profile; JSON identifiers below remain unchanged.</extracomment>
@@ -937,6 +949,14 @@ Do you want to delete it anyway?</source>
       <translation>사용자 지정</translation>
     </message>
     <message>
+      <source>Custom accent color, as #RRGGBB</source>
+      <translation>사용자 지정 강조 색(#RRGGBB 형식)</translation>
+    </message>
+    <message>
+      <source>Custom color</source>
+      <translation>사용자 지정 색</translation>
+    </message>
+    <message>
       <source>Custom copy of %1</source>
       <translation>%1의 사용자 정의 사본</translation>
       <extracomment>App-authored editable defaults or provenance for a newly created/imported profile or explicitly saved copy. Existing saved/imported metadata remains verbatim. Never translate filenames, hashes or source IDs substituted for placeholders.</extracomment>
@@ -949,6 +969,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Dance</source>
       <translation>댄스</translation>
+    </message>
+    <message>
+      <source>Dark</source>
+      <translation>어둡게</translation>
     </message>
     <message>
       <source>Date modified</source>
@@ -1365,6 +1389,14 @@ Do you want to delete it anyway?</source>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Follow system</source>
+      <translation>시스템 설정 따르기</translation>
+    </message>
+    <message>
+      <source>Follow system switches between light and dark with your system setting, and uses high contrast when it is turned on. Accent colors are adjusted where needed so text stays readable.</source>
+      <translation>'시스템 설정 따르기'는 시스템 설정에 따라 밝게와 어둡게를 전환하고, 고대비가 켜져 있으면 고대비를 사용합니다. 텍스트를 읽기 쉽도록 필요하면 강조 색이 조정됩니다.</translation>
+    </message>
+    <message>
       <source>Forward</source>
       <translation>앞으로</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
@@ -1423,6 +1455,10 @@ Do you want to delete it anyway?</source>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Gold</source>
+      <translation>금색</translation>
+    </message>
+    <message>
       <source>Gray</source>
       <translation>회색</translation>
     </message>
@@ -1449,6 +1485,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Hide advanced controls</source>
       <translation>고급 컨트롤 숨기기</translation>
+    </message>
+    <message>
+      <source>High contrast</source>
+      <translation>고대비</translation>
     </message>
     <message>
       <source>High-shelf filter</source>
@@ -1753,6 +1793,10 @@ Do you want to delete it anyway?</source>
       <translation>라이브러리가 16 MiB를 초과합니다.</translation>
     </message>
     <message>
+      <source>Light</source>
+      <translation>밝게</translation>
+    </message>
+    <message>
       <source>Linear</source>
       <translation>선형</translation>
     </message>
@@ -1868,6 +1912,10 @@ Do you want to delete it anyway?</source>
       <source>Measured response</source>
       <translation>측정된 응답</translation>
       <extracomment>Editable family default for imported relative frequency-response measurements; not the already-inverted correction EQ.</extracomment>
+    </message>
+    <message>
+      <source>Measured response, when supplied. Vertical scale is relative dB.</source>
+      <translation>측정된 응답(제공된 경우). 세로 눈금은 상대 dB입니다.</translation>
     </message>
     <message>
       <source>Measured responses must overlap by at least two octaves.</source>
@@ -2197,6 +2245,10 @@ Do you want to delete it anyway?</source>
       <extracomment>Cable setup launch progress. %1 is stable VB-CABLE name. Opening installer, not claim of successful installation.</extracomment>
     </message>
     <message>
+      <source>Orange</source>
+      <translation>주황</translation>
+    </message>
+    <message>
       <source>Outdoor speaker</source>
       <translation>실외용 스피커</translation>
       <extracomment>Speaker designed for outdoor use; not an output device selector.</extracomment>
@@ -2256,6 +2308,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Piano</source>
       <translation>피아노</translation>
+    </message>
+    <message>
+      <source>Pink</source>
+      <translation>분홍</translation>
     </message>
     <message>
       <source>Pink noise</source>
@@ -2408,6 +2464,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Punchy Bass</source>
       <translation>타격감 있는 저음</translation>
+    </message>
+    <message>
+      <source>Purple</source>
+      <translation>보라</translation>
     </message>
     <message>
       <source>Quiet logarithmic sweep</source>
@@ -2563,6 +2623,10 @@ Do you want to delete it anyway?</source>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Red</source>
+      <translation>빨강</translation>
+    </message>
+    <message>
       <source>Redo</source>
       <translation>다시 실행</translation>
       <extracomment>Reapply the last undone text edit; does not reset the audio profile.</extracomment>
@@ -2631,6 +2695,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Reset</source>
       <translation>초기화</translation>
+    </message>
+    <message>
+      <source>Reset accent</source>
+      <translation>강조 색 재설정</translation>
     </message>
     <message>
       <source>Reset enhancements</source>
@@ -3149,6 +3217,10 @@ Do you want to delete it anyway?</source>
       <extracomment>Speaker used for surround audio channels; not an app surround-mode toggle.</extracomment>
     </message>
     <message>
+      <source>System accent color</source>
+      <translation>시스템 강조 색</translation>
+    </message>
+    <message>
       <source>System response profile editor opened. Saved profiles are available in the equipment library.</source>
       <translation>시스템 응답 프로파일 편집기를 열었습니다. 저장한 프로파일은 장비 라이브러리에서 사용할 수 있습니다.</translation>
     </message>
@@ -3157,8 +3229,8 @@ Do you want to delete it anyway?</source>
       <translation>TV 대사</translation>
     </message>
     <message>
-      <source>Teal: correction EQ. Orange: measured response, when supplied. Vertical scale is relative dB.</source>
-      <translation>청록색: 보정 EQ. 주황색: 제공된 측정 응답. 세로축은 상대 dB입니다.</translation>
+      <source>Teal</source>
+      <translation>청록</translation>
     </message>
     <message>
       <source>Test level</source>
@@ -3249,6 +3321,14 @@ Do you want to delete it anyway?</source>
     <message>
       <source>The update's release signature is missing or invalid. Nothing was installed.</source>
       <translation>업데이트의 릴리스 서명이 없거나 유효하지 않습니다. 아무것도 설치되지 않았습니다.</translation>
+    </message>
+    <message>
+      <source>Theme</source>
+      <translation>테마</translation>
+    </message>
+    <message>
+      <source>Theme default</source>
+      <translation>테마 기본값</translation>
     </message>
     <message>
       <source>This imports measured RESPONSE, not already-inverted EQ gains. Confirm equipment type. Absolute SPL needs normalization before import.</source>

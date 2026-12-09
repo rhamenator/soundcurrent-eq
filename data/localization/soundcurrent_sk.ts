@@ -162,6 +162,10 @@ Chcete ho aj tak zmazať?</translation>
       <translation>Prerušiť</translation>
     </message>
     <message>
+      <source>Accent color</source>
+      <translation>Farba zvýraznenia</translation>
+    </message>
+    <message>
       <source>Acoustic</source>
       <translation>Akustický</translation>
     </message>
@@ -310,6 +314,10 @@ Chcete ho aj tak zmazať?</translation>
     <message>
       <source>Another equalizer route is present: %1. Quit it before using SoundCurrent.</source>
       <translation>Je prítomná signálová cesta iného ekvalizéra: %1. Pred použitím SoundCurrent ho ukončite.</translation>
+    </message>
+    <message>
+      <source>Appearance</source>
+      <translation>Vzhľad</translation>
     </message>
     <message>
       <source>Application update</source>
@@ -779,6 +787,10 @@ Chcete ho aj tak zmazať?</translation>
       <extracomment>Qt text-editing context-menu action; operates on text selection and clipboard, not files or audio processing.</extracomment>
     </message>
     <message>
+      <source>Correction EQ</source>
+      <translation>Korekčný ekvalizér</translation>
+    </message>
+    <message>
       <source>Correction filters:</source>
       <translation>Korekčné filtre:</translation>
       <extracomment>Heading for the actual bounded EQ correction filters in the imported profile; JSON identifiers below remain unchanged.</extracomment>
@@ -937,6 +949,14 @@ Chcete ho aj tak zmazať?</translation>
       <translation>Vlastné</translation>
     </message>
     <message>
+      <source>Custom accent color, as #RRGGBB</source>
+      <translation>Vlastná farba zvýraznenia v tvare #RRGGBB</translation>
+    </message>
+    <message>
+      <source>Custom color</source>
+      <translation>Vlastná farba</translation>
+    </message>
+    <message>
       <source>Custom copy of %1</source>
       <translation>Vlastná kópia %1</translation>
       <extracomment>App-authored editable defaults or provenance for a newly created/imported profile or explicitly saved copy. Existing saved/imported metadata remains verbatim. Never translate filenames, hashes or source IDs substituted for placeholders.</extracomment>
@@ -949,6 +969,10 @@ Chcete ho aj tak zmazať?</translation>
     <message>
       <source>Dance</source>
       <translation>Tanečná hudba</translation>
+    </message>
+    <message>
+      <source>Dark</source>
+      <translation>Tmavý</translation>
     </message>
     <message>
       <source>Date modified</source>
@@ -1365,6 +1389,14 @@ Chcete ho aj tak zmazať?</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Follow system</source>
+      <translation>Podľa systému</translation>
+    </message>
+    <message>
+      <source>Follow system switches between light and dark with your system setting, and uses high contrast when it is turned on. Accent colors are adjusted where needed so text stays readable.</source>
+      <translation>Voľba Podľa systému prepína medzi svetlým a tmavým vzhľadom podľa nastavenia systému a pri zapnutom vysokom kontraste použije vysoký kontrast. Farby zvýraznenia sa v prípade potreby upravia, aby text zostal čitateľný.</translation>
+    </message>
+    <message>
       <source>Forward</source>
       <translation>Vpred</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
@@ -1423,6 +1455,10 @@ Chcete ho aj tak zmazať?</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Gold</source>
+      <translation>Zlatá</translation>
+    </message>
+    <message>
       <source>Gray</source>
       <translation>Sivá</translation>
     </message>
@@ -1449,6 +1485,10 @@ Chcete ho aj tak zmazať?</translation>
     <message>
       <source>Hide advanced controls</source>
       <translation>Skryť pokročilé ovládanie</translation>
+    </message>
+    <message>
+      <source>High contrast</source>
+      <translation>Vysoký kontrast</translation>
     </message>
     <message>
       <source>High-shelf filter</source>
@@ -1753,6 +1793,10 @@ Chcete ho aj tak zmazať?</translation>
       <translation>Knižnica presahuje 16 MiB.</translation>
     </message>
     <message>
+      <source>Light</source>
+      <translation>Svetlý</translation>
+    </message>
+    <message>
       <source>Linear</source>
       <translation>Lineárna</translation>
     </message>
@@ -1868,6 +1912,10 @@ Chcete ho aj tak zmazať?</translation>
       <source>Measured response</source>
       <translation>Nameraná odozva</translation>
       <extracomment>Editable family default for imported relative frequency-response measurements; not the already-inverted correction EQ.</extracomment>
+    </message>
+    <message>
+      <source>Measured response, when supplied. Vertical scale is relative dB.</source>
+      <translation>Nameraná odozva, ak je k dispozícii. Zvislá stupnica je v relatívnych dB.</translation>
     </message>
     <message>
       <source>Measured responses must overlap by at least two octaves.</source>
@@ -2197,6 +2245,10 @@ Chcete ho aj tak zmazať?</translation>
       <extracomment>Cable setup launch progress. %1 is stable VB-CABLE name. Opening installer, not claim of successful installation.</extracomment>
     </message>
     <message>
+      <source>Orange</source>
+      <translation>Oranžová</translation>
+    </message>
+    <message>
       <source>Outdoor speaker</source>
       <translation>Vonkajší reproduktor</translation>
       <extracomment>Speaker designed for outdoor use; not an output device selector.</extracomment>
@@ -2256,6 +2308,10 @@ Chcete ho aj tak zmazať?</translation>
     <message>
       <source>Piano</source>
       <translation>Klavír</translation>
+    </message>
+    <message>
+      <source>Pink</source>
+      <translation>Ružová</translation>
     </message>
     <message>
       <source>Pink noise</source>
@@ -2408,6 +2464,10 @@ Chcete ho aj tak zmazať?</translation>
     <message>
       <source>Punchy Bass</source>
       <translation>Úderné basy</translation>
+    </message>
+    <message>
+      <source>Purple</source>
+      <translation>Fialová</translation>
     </message>
     <message>
       <source>Quiet logarithmic sweep</source>
@@ -2563,6 +2623,10 @@ Chcete ho aj tak zmazať?</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Red</source>
+      <translation>Červená</translation>
+    </message>
+    <message>
       <source>Redo</source>
       <translation>Znova</translation>
       <extracomment>Reapply the last undone text edit; does not reset the audio profile.</extracomment>
@@ -2631,6 +2695,10 @@ Chcete ho aj tak zmazať?</translation>
     <message>
       <source>Reset</source>
       <translation>Obnoviť predvolené</translation>
+    </message>
+    <message>
+      <source>Reset accent</source>
+      <translation>Obnoviť farbu zvýraznenia</translation>
     </message>
     <message>
       <source>Reset enhancements</source>
@@ -3149,6 +3217,10 @@ Chcete ho aj tak zmazať?</translation>
       <extracomment>Speaker used for surround audio channels; not an app surround-mode toggle.</extracomment>
     </message>
     <message>
+      <source>System accent color</source>
+      <translation>Systémová farba zvýraznenia</translation>
+    </message>
+    <message>
       <source>System response profile editor opened. Saved profiles are available in the equipment library.</source>
       <translation>Editor profilu odozvy systému otvorený. Uložené profily sú dostupné v knižnici zariadení.</translation>
     </message>
@@ -3157,8 +3229,8 @@ Chcete ho aj tak zmazať?</translation>
       <translation>Televízne dialógy</translation>
     </message>
     <message>
-      <source>Teal: correction EQ. Orange: measured response, when supplied. Vertical scale is relative dB.</source>
-      <translation>Tyrkysová: korekčný EQ. Oranžová: nameraná odozva, ak je dodaná. Zvislá stupnica zobrazuje relatívne hodnoty v dB.</translation>
+      <source>Teal</source>
+      <translation>Modrozelená</translation>
     </message>
     <message>
       <source>Test level</source>
@@ -3249,6 +3321,14 @@ Chcete ho aj tak zmazať?</translation>
     <message>
       <source>The update's release signature is missing or invalid. Nothing was installed.</source>
       <translation>Podpis vydania aktualizácie chýba alebo je neplatný. Nič nebolo nainštalované.</translation>
+    </message>
+    <message>
+      <source>Theme</source>
+      <translation>Motív</translation>
+    </message>
+    <message>
+      <source>Theme default</source>
+      <translation>Predvolené pre motív</translation>
     </message>
     <message>
       <source>This imports measured RESPONSE, not already-inverted EQ gains. Confirm equipment type. Absolute SPL needs normalization before import.</source>

@@ -162,6 +162,10 @@ Do you want to delete it anyway?</source>
       <translation>Прервать</translation>
     </message>
     <message>
+      <source>Accent color</source>
+      <translation>Цвет акцента</translation>
+    </message>
+    <message>
       <source>Acoustic</source>
       <translation>Акустика</translation>
     </message>
@@ -310,6 +314,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Another equalizer route is present: %1. Quit it before using SoundCurrent.</source>
       <translation>Обнаружен аудиотракт другого эквалайзера: %1. Завершите его работу перед использованием SoundCurrent.</translation>
+    </message>
+    <message>
+      <source>Appearance</source>
+      <translation>Оформление</translation>
     </message>
     <message>
       <source>Application update</source>
@@ -779,6 +787,10 @@ Do you want to delete it anyway?</source>
       <extracomment>Qt text-editing context-menu action; operates on text selection and clipboard, not files or audio processing.</extracomment>
     </message>
     <message>
+      <source>Correction EQ</source>
+      <translation>Корректирующий эквалайзер</translation>
+    </message>
+    <message>
       <source>Correction filters:</source>
       <translation>Фильтры коррекции:</translation>
       <extracomment>Heading for the actual bounded EQ correction filters in the imported profile; JSON identifiers below remain unchanged.</extracomment>
@@ -937,6 +949,14 @@ Do you want to delete it anyway?</source>
       <translation>Собственный</translation>
     </message>
     <message>
+      <source>Custom accent color, as #RRGGBB</source>
+      <translation>Свой цвет акцента в формате #RRGGBB</translation>
+    </message>
+    <message>
+      <source>Custom color</source>
+      <translation>Свой цвет</translation>
+    </message>
+    <message>
       <source>Custom copy of %1</source>
       <translation>Пользовательская копия %1</translation>
       <extracomment>App-authored editable defaults or provenance for a newly created/imported profile or explicitly saved copy. Existing saved/imported metadata remains verbatim. Never translate filenames, hashes or source IDs substituted for placeholders.</extracomment>
@@ -949,6 +969,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Dance</source>
       <translation>Танцевальная музыка</translation>
+    </message>
+    <message>
+      <source>Dark</source>
+      <translation>Тёмная</translation>
     </message>
     <message>
       <source>Date modified</source>
@@ -1365,6 +1389,14 @@ Do you want to delete it anyway?</source>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Follow system</source>
+      <translation>Как в системе</translation>
+    </message>
+    <message>
+      <source>Follow system switches between light and dark with your system setting, and uses high contrast when it is turned on. Accent colors are adjusted where needed so text stays readable.</source>
+      <translation>Вариант «Как в системе» переключает светлую и тёмную тему вместе с настройкой системы и использует высокую контрастность, когда она включена. При необходимости цвета акцента подстраиваются, чтобы текст оставался читаемым.</translation>
+    </message>
+    <message>
       <source>Forward</source>
       <translation>Вперёд</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
@@ -1423,6 +1455,10 @@ Do you want to delete it anyway?</source>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Gold</source>
+      <translation>Золотой</translation>
+    </message>
+    <message>
       <source>Gray</source>
       <translation>Серый</translation>
     </message>
@@ -1449,6 +1485,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Hide advanced controls</source>
       <translation>Скрыть расширенное управление</translation>
+    </message>
+    <message>
+      <source>High contrast</source>
+      <translation>Высокая контрастность</translation>
     </message>
     <message>
       <source>High-shelf filter</source>
@@ -1753,6 +1793,10 @@ Do you want to delete it anyway?</source>
       <translation>Библиотека превышает 16 MiB.</translation>
     </message>
     <message>
+      <source>Light</source>
+      <translation>Светлая</translation>
+    </message>
+    <message>
       <source>Linear</source>
       <translation>Линейная</translation>
     </message>
@@ -1868,6 +1912,10 @@ Do you want to delete it anyway?</source>
       <source>Measured response</source>
       <translation>Измеренная характеристика</translation>
       <extracomment>Editable family default for imported relative frequency-response measurements; not the already-inverted correction EQ.</extracomment>
+    </message>
+    <message>
+      <source>Measured response, when supplied. Vertical scale is relative dB.</source>
+      <translation>Измеренная характеристика, если она есть. Вертикальная шкала — в относительных дБ.</translation>
     </message>
     <message>
       <source>Measured responses must overlap by at least two octaves.</source>
@@ -2197,6 +2245,10 @@ Do you want to delete it anyway?</source>
       <extracomment>Cable setup launch progress. %1 is stable VB-CABLE name. Opening installer, not claim of successful installation.</extracomment>
     </message>
     <message>
+      <source>Orange</source>
+      <translation>Оранжевый</translation>
+    </message>
+    <message>
       <source>Outdoor speaker</source>
       <translation>Акустическая система для улицы</translation>
       <extracomment>Speaker designed for outdoor use; not an output device selector.</extracomment>
@@ -2256,6 +2308,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Piano</source>
       <translation>Фортепиано</translation>
+    </message>
+    <message>
+      <source>Pink</source>
+      <translation>Розовый</translation>
     </message>
     <message>
       <source>Pink noise</source>
@@ -2408,6 +2464,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Punchy Bass</source>
       <translation>Ударные басы</translation>
+    </message>
+    <message>
+      <source>Purple</source>
+      <translation>Фиолетовый</translation>
     </message>
     <message>
       <source>Quiet logarithmic sweep</source>
@@ -2563,6 +2623,10 @@ Do you want to delete it anyway?</source>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Red</source>
+      <translation>Красный</translation>
+    </message>
+    <message>
       <source>Redo</source>
       <translation>Повторить</translation>
       <extracomment>Reapply the last undone text edit; does not reset the audio profile.</extracomment>
@@ -2631,6 +2695,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Reset</source>
       <translation>Сбросить</translation>
+    </message>
+    <message>
+      <source>Reset accent</source>
+      <translation>Сбросить цвет акцента</translation>
     </message>
     <message>
       <source>Reset enhancements</source>
@@ -3149,6 +3217,10 @@ Do you want to delete it anyway?</source>
       <extracomment>Speaker used for surround audio channels; not an app surround-mode toggle.</extracomment>
     </message>
     <message>
+      <source>System accent color</source>
+      <translation>Цвет акцента системы</translation>
+    </message>
+    <message>
       <source>System response profile editor opened. Saved profiles are available in the equipment library.</source>
       <translation>Редактор профиля характеристики системы открыт. Сохранённые профили доступны в библиотеке оборудования.</translation>
     </message>
@@ -3157,8 +3229,8 @@ Do you want to delete it anyway?</source>
       <translation>Телевизионные диалоги</translation>
     </message>
     <message>
-      <source>Teal: correction EQ. Orange: measured response, when supplied. Vertical scale is relative dB.</source>
-      <translation>Бирюзовая: корректирующий EQ. Оранжевая: измеренная характеристика, если предоставлена. Вертикальная шкала показывает относительные значения в dB.</translation>
+      <source>Teal</source>
+      <translation>Бирюзовый</translation>
     </message>
     <message>
       <source>Test level</source>
@@ -3249,6 +3321,14 @@ Do you want to delete it anyway?</source>
     <message>
       <source>The update's release signature is missing or invalid. Nothing was installed.</source>
       <translation>Подпись выпуска обновления отсутствует или недействительна. Ничего не установлено.</translation>
+    </message>
+    <message>
+      <source>Theme</source>
+      <translation>Тема</translation>
+    </message>
+    <message>
+      <source>Theme default</source>
+      <translation>По умолчанию для темы</translation>
     </message>
     <message>
       <source>This imports measured RESPONSE, not already-inverted EQ gains. Confirm equipment type. Absolute SPL needs normalization before import.</source>

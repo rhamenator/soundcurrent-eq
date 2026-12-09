@@ -162,6 +162,10 @@ Bạn vẫn muốn xóa không?</translation>
       <translation>Dừng</translation>
     </message>
     <message>
+      <source>Accent color</source>
+      <translation>Màu nhấn</translation>
+    </message>
+    <message>
       <source>Acoustic</source>
       <translation>Acoustic</translation>
     </message>
@@ -310,6 +314,10 @@ Bạn vẫn muốn xóa không?</translation>
     <message>
       <source>Another equalizer route is present: %1. Quit it before using SoundCurrent.</source>
       <translation>Có tuyến cân bằng âm khác: %1. Thoát chương trình đó trước khi dùng SoundCurrent.</translation>
+    </message>
+    <message>
+      <source>Appearance</source>
+      <translation>Giao diện</translation>
     </message>
     <message>
       <source>Application update</source>
@@ -779,6 +787,10 @@ Bạn vẫn muốn xóa không?</translation>
       <extracomment>Qt text-editing context-menu action; operates on text selection and clipboard, not files or audio processing.</extracomment>
     </message>
     <message>
+      <source>Correction EQ</source>
+      <translation>EQ hiệu chỉnh</translation>
+    </message>
+    <message>
       <source>Correction filters:</source>
       <translation>Bộ lọc hiệu chỉnh:</translation>
       <extracomment>Heading for the actual bounded EQ correction filters in the imported profile; JSON identifiers below remain unchanged.</extracomment>
@@ -937,6 +949,14 @@ Bạn vẫn muốn xóa không?</translation>
       <translation>Tùy chỉnh</translation>
     </message>
     <message>
+      <source>Custom accent color, as #RRGGBB</source>
+      <translation>Màu nhấn tùy chỉnh, dạng #RRGGBB</translation>
+    </message>
+    <message>
+      <source>Custom color</source>
+      <translation>Màu tùy chỉnh</translation>
+    </message>
+    <message>
       <source>Custom copy of %1</source>
       <translation>Bản sao tùy chỉnh của %1</translation>
       <extracomment>App-authored editable defaults or provenance for a newly created/imported profile or explicitly saved copy. Existing saved/imported metadata remains verbatim. Never translate filenames, hashes or source IDs substituted for placeholders.</extracomment>
@@ -949,6 +969,10 @@ Bạn vẫn muốn xóa không?</translation>
     <message>
       <source>Dance</source>
       <translation>Nhạc dance</translation>
+    </message>
+    <message>
+      <source>Dark</source>
+      <translation>Tối</translation>
     </message>
     <message>
       <source>Date modified</source>
@@ -1365,6 +1389,14 @@ Bạn vẫn muốn xóa không?</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Follow system</source>
+      <translation>Theo hệ thống</translation>
+    </message>
+    <message>
+      <source>Follow system switches between light and dark with your system setting, and uses high contrast when it is turned on. Accent colors are adjusted where needed so text stays readable.</source>
+      <translation>Theo hệ thống sẽ chuyển giữa sáng và tối theo cài đặt hệ thống của bạn, và dùng độ tương phản cao khi chế độ này được bật. Màu nhấn được điều chỉnh khi cần để chữ vẫn dễ đọc.</translation>
+    </message>
+    <message>
       <source>Forward</source>
       <translation>Tiến tới</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
@@ -1423,6 +1455,10 @@ Bạn vẫn muốn xóa không?</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Gold</source>
+      <translation>Vàng kim</translation>
+    </message>
+    <message>
       <source>Gray</source>
       <translation>Xám</translation>
     </message>
@@ -1449,6 +1485,10 @@ Bạn vẫn muốn xóa không?</translation>
     <message>
       <source>Hide advanced controls</source>
       <translation>Ẩn điều khiển nâng cao</translation>
+    </message>
+    <message>
+      <source>High contrast</source>
+      <translation>Độ tương phản cao</translation>
     </message>
     <message>
       <source>High-shelf filter</source>
@@ -1753,6 +1793,10 @@ Bạn vẫn muốn xóa không?</translation>
       <translation>Thư viện vượt quá 16 MiB.</translation>
     </message>
     <message>
+      <source>Light</source>
+      <translation>Sáng</translation>
+    </message>
+    <message>
       <source>Linear</source>
       <translation>Tuyến tính</translation>
     </message>
@@ -1868,6 +1912,10 @@ Bạn vẫn muốn xóa không?</translation>
       <source>Measured response</source>
       <translation>Đáp ứng đã đo</translation>
       <extracomment>Editable family default for imported relative frequency-response measurements; not the already-inverted correction EQ.</extracomment>
+    </message>
+    <message>
+      <source>Measured response, when supplied. Vertical scale is relative dB.</source>
+      <translation>Đáp tuyến đã đo, nếu có. Thang dọc tính bằng dB tương đối.</translation>
     </message>
     <message>
       <source>Measured responses must overlap by at least two octaves.</source>
@@ -2197,6 +2245,10 @@ Bạn vẫn muốn xóa không?</translation>
       <extracomment>Cable setup launch progress. %1 is stable VB-CABLE name. Opening installer, not claim of successful installation.</extracomment>
     </message>
     <message>
+      <source>Orange</source>
+      <translation>Cam</translation>
+    </message>
+    <message>
       <source>Outdoor speaker</source>
       <translation>Loa ngoài trời</translation>
       <extracomment>Speaker designed for outdoor use; not an output device selector.</extracomment>
@@ -2256,6 +2308,10 @@ Bạn vẫn muốn xóa không?</translation>
     <message>
       <source>Piano</source>
       <translation>Piano</translation>
+    </message>
+    <message>
+      <source>Pink</source>
+      <translation>Hồng</translation>
     </message>
     <message>
       <source>Pink noise</source>
@@ -2408,6 +2464,10 @@ Bạn vẫn muốn xóa không?</translation>
     <message>
       <source>Punchy Bass</source>
       <translation>Âm trầm mạnh</translation>
+    </message>
+    <message>
+      <source>Purple</source>
+      <translation>Tím</translation>
     </message>
     <message>
       <source>Quiet logarithmic sweep</source>
@@ -2563,6 +2623,10 @@ Bạn vẫn muốn xóa không?</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Red</source>
+      <translation>Đỏ</translation>
+    </message>
+    <message>
       <source>Redo</source>
       <translation>Làm lại</translation>
       <extracomment>Reapply the last undone text edit; does not reset the audio profile.</extracomment>
@@ -2631,6 +2695,10 @@ Bạn vẫn muốn xóa không?</translation>
     <message>
       <source>Reset</source>
       <translation>Đặt lại</translation>
+    </message>
+    <message>
+      <source>Reset accent</source>
+      <translation>Đặt lại màu nhấn</translation>
     </message>
     <message>
       <source>Reset enhancements</source>
@@ -3149,6 +3217,10 @@ Bạn vẫn muốn xóa không?</translation>
       <extracomment>Speaker used for surround audio channels; not an app surround-mode toggle.</extracomment>
     </message>
     <message>
+      <source>System accent color</source>
+      <translation>Màu nhấn của hệ thống</translation>
+    </message>
+    <message>
       <source>System response profile editor opened. Saved profiles are available in the equipment library.</source>
       <translation>Đã mở trình sửa cấu hình đáp tuyến hệ thống. Các cấu hình đã lưu có trong thư viện thiết bị.</translation>
     </message>
@@ -3157,8 +3229,8 @@ Bạn vẫn muốn xóa không?</translation>
       <translation>Lời thoại TV</translation>
     </message>
     <message>
-      <source>Teal: correction EQ. Orange: measured response, when supplied. Vertical scale is relative dB.</source>
-      <translation>Xanh ngọc: EQ hiệu chỉnh. Cam: đáp tuyến đo được, nếu có. Thang dọc là dB tương đối.</translation>
+      <source>Teal</source>
+      <translation>Xanh mòng két</translation>
     </message>
     <message>
       <source>Test level</source>
@@ -3249,6 +3321,14 @@ Bạn vẫn muốn xóa không?</translation>
     <message>
       <source>The update's release signature is missing or invalid. Nothing was installed.</source>
       <translation>Chữ ký bản phát hành của bản cập nhật bị thiếu hoặc không hợp lệ. Không có gì được cài đặt.</translation>
+    </message>
+    <message>
+      <source>Theme</source>
+      <translation>Chủ đề</translation>
+    </message>
+    <message>
+      <source>Theme default</source>
+      <translation>Mặc định của chủ đề</translation>
     </message>
     <message>
       <source>This imports measured RESPONSE, not already-inverted EQ gains. Confirm equipment type. Absolute SPL needs normalization before import.</source>
