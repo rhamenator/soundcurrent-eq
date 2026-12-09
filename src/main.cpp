@@ -36,10 +36,10 @@
 #ifdef _WIN32
 #include "windows_audio.h"
 #include "windows_managed_route.h"
+#endif
 #include "theme.h"
 #include "appearance_controls.h"
 #include "theme_self_test.h"
-#endif
 #include <QApplication>
 #include <QDesktopServices>
 #include <QUrl>
