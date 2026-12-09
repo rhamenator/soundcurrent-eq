@@ -787,6 +787,10 @@ Vill du ta bort den ändå?</translation>
       <extracomment>Qt text-editing context-menu action; operates on text selection and clipboard, not files or audio processing.</extracomment>
     </message>
     <message>
+      <source>Correction EQ</source>
+      <translation>Korrigerings-EQ</translation>
+    </message>
+    <message>
       <source>Correction filters:</source>
       <translation>Korrigeringsfilter:</translation>
       <extracomment>Heading for the actual bounded EQ correction filters in the imported profile; JSON identifiers below remain unchanged.</extracomment>
@@ -1908,6 +1912,10 @@ Vill du ta bort den ändå?</translation>
       <source>Measured response</source>
       <translation>Uppmätt respons</translation>
       <extracomment>Editable family default for imported relative frequency-response measurements; not the already-inverted correction EQ.</extracomment>
+    </message>
+    <message>
+      <source>Measured response, when supplied. Vertical scale is relative dB.</source>
+      <translation>Uppmätt respons, när den finns. Den lodräta skalan är relativa dB.</translation>
     </message>
     <message>
       <source>Measured responses must overlap by at least two octaves.</source>
@@ -3223,10 +3231,6 @@ Vill du ta bort den ändå?</translation>
     <message>
       <source>Teal</source>
       <translation>Blågrön</translation>
-    </message>
-    <message>
-      <source>Teal: correction EQ. Orange: measured response, when supplied. Vertical scale is relative dB.</source>
-      <translation>Turkos: korrigerings-EQ. Orange: uppmätt frekvensgång, när den finns. Den vertikala skalan visar relativa dB.</translation>
     </message>
     <message>
       <source>Test level</source>

@@ -787,6 +787,10 @@ Chcete ho aj tak zmazať?</translation>
       <extracomment>Qt text-editing context-menu action; operates on text selection and clipboard, not files or audio processing.</extracomment>
     </message>
     <message>
+      <source>Correction EQ</source>
+      <translation>Korekčný ekvalizér</translation>
+    </message>
+    <message>
       <source>Correction filters:</source>
       <translation>Korekčné filtre:</translation>
       <extracomment>Heading for the actual bounded EQ correction filters in the imported profile; JSON identifiers below remain unchanged.</extracomment>
@@ -1908,6 +1912,10 @@ Chcete ho aj tak zmazať?</translation>
       <source>Measured response</source>
       <translation>Nameraná odozva</translation>
       <extracomment>Editable family default for imported relative frequency-response measurements; not the already-inverted correction EQ.</extracomment>
+    </message>
+    <message>
+      <source>Measured response, when supplied. Vertical scale is relative dB.</source>
+      <translation>Nameraná odozva, ak je k dispozícii. Zvislá stupnica je v relatívnych dB.</translation>
     </message>
     <message>
       <source>Measured responses must overlap by at least two octaves.</source>
@@ -3223,10 +3231,6 @@ Chcete ho aj tak zmazať?</translation>
     <message>
       <source>Teal</source>
       <translation>Modrozelená</translation>
-    </message>
-    <message>
-      <source>Teal: correction EQ. Orange: measured response, when supplied. Vertical scale is relative dB.</source>
-      <translation>Tyrkysová: korekčný EQ. Oranžová: nameraná odozva, ak je dodaná. Zvislá stupnica zobrazuje relatívne hodnoty v dB.</translation>
     </message>
     <message>
       <source>Test level</source>
