@@ -162,6 +162,10 @@ Yine de silmek istiyor musunuz?</translation>
       <translation>Durdur</translation>
     </message>
     <message>
+      <source>Accent color</source>
+      <translation>Vurgu rengi</translation>
+    </message>
+    <message>
       <source>Acoustic</source>
       <translation>Akustik</translation>
     </message>
@@ -310,6 +314,10 @@ Yine de silmek istiyor musunuz?</translation>
     <message>
       <source>Another equalizer route is present: %1. Quit it before using SoundCurrent.</source>
       <translation>Başka bir ekolayzırın ses yolu mevcut: %1. SoundCurrent'ı kullanmadan önce ondan çıkın.</translation>
+    </message>
+    <message>
+      <source>Appearance</source>
+      <translation>Görünüm</translation>
     </message>
     <message>
       <source>Application update</source>
@@ -937,6 +945,14 @@ Yine de silmek istiyor musunuz?</translation>
       <translation>Özel</translation>
     </message>
     <message>
+      <source>Custom accent color, as #RRGGBB</source>
+      <translation>#RRGGBB biçiminde özel vurgu rengi</translation>
+    </message>
+    <message>
+      <source>Custom color</source>
+      <translation>Özel renk</translation>
+    </message>
+    <message>
       <source>Custom copy of %1</source>
       <translation>%1 için özel kopya</translation>
       <extracomment>App-authored editable defaults or provenance for a newly created/imported profile or explicitly saved copy. Existing saved/imported metadata remains verbatim. Never translate filenames, hashes or source IDs substituted for placeholders.</extracomment>
@@ -949,6 +965,10 @@ Yine de silmek istiyor musunuz?</translation>
     <message>
       <source>Dance</source>
       <translation>Dans müziği</translation>
+    </message>
+    <message>
+      <source>Dark</source>
+      <translation>Koyu</translation>
     </message>
     <message>
       <source>Date modified</source>
@@ -1365,6 +1385,14 @@ Yine de silmek istiyor musunuz?</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Follow system</source>
+      <translation>Sistemi izle</translation>
+    </message>
+    <message>
+      <source>Follow system switches between light and dark with your system setting, and uses high contrast when it is turned on. Accent colors are adjusted where needed so text stays readable.</source>
+      <translation>Sistemi izle seçeneği, sistem ayarınıza göre açık ve koyu arasında geçiş yapar ve yüksek karşıtlık açıkken onu kullanır. Metnin okunabilir kalması için vurgu renkleri gerektiğinde ayarlanır.</translation>
+    </message>
+    <message>
       <source>Forward</source>
       <translation>İleri</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
@@ -1423,6 +1451,10 @@ Yine de silmek istiyor musunuz?</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Gold</source>
+      <translation>Altın</translation>
+    </message>
+    <message>
       <source>Gray</source>
       <translation>Gri</translation>
     </message>
@@ -1449,6 +1481,10 @@ Yine de silmek istiyor musunuz?</translation>
     <message>
       <source>Hide advanced controls</source>
       <translation>Gelişmiş kontrolleri gizle</translation>
+    </message>
+    <message>
+      <source>High contrast</source>
+      <translation>Yüksek karşıtlık</translation>
     </message>
     <message>
       <source>High-shelf filter</source>
@@ -1751,6 +1787,10 @@ Yine de silmek istiyor musunuz?</translation>
     <message>
       <source>Library exceeds 16 MiB.</source>
       <translation>Kitaplık 16 MiB sınırını aşıyor.</translation>
+    </message>
+    <message>
+      <source>Light</source>
+      <translation>Açık</translation>
     </message>
     <message>
       <source>Linear</source>
@@ -2197,6 +2237,10 @@ Yine de silmek istiyor musunuz?</translation>
       <extracomment>Cable setup launch progress. %1 is stable VB-CABLE name. Opening installer, not claim of successful installation.</extracomment>
     </message>
     <message>
+      <source>Orange</source>
+      <translation>Turuncu</translation>
+    </message>
+    <message>
       <source>Outdoor speaker</source>
       <translation>Dış mekan hoparlörü</translation>
       <extracomment>Speaker designed for outdoor use; not an output device selector.</extracomment>
@@ -2256,6 +2300,10 @@ Yine de silmek istiyor musunuz?</translation>
     <message>
       <source>Piano</source>
       <translation>Piyano</translation>
+    </message>
+    <message>
+      <source>Pink</source>
+      <translation>Pembe</translation>
     </message>
     <message>
       <source>Pink noise</source>
@@ -2408,6 +2456,10 @@ Yine de silmek istiyor musunuz?</translation>
     <message>
       <source>Punchy Bass</source>
       <translation>Vurucu bas</translation>
+    </message>
+    <message>
+      <source>Purple</source>
+      <translation>Mor</translation>
     </message>
     <message>
       <source>Quiet logarithmic sweep</source>
@@ -2563,6 +2615,10 @@ Yine de silmek istiyor musunuz?</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Red</source>
+      <translation>Kırmızı</translation>
+    </message>
+    <message>
       <source>Redo</source>
       <translation>Yinele</translation>
       <extracomment>Reapply the last undone text edit; does not reset the audio profile.</extracomment>
@@ -2631,6 +2687,10 @@ Yine de silmek istiyor musunuz?</translation>
     <message>
       <source>Reset</source>
       <translation>Sıfırla</translation>
+    </message>
+    <message>
+      <source>Reset accent</source>
+      <translation>Vurgu rengini sıfırla</translation>
     </message>
     <message>
       <source>Reset enhancements</source>
@@ -3149,12 +3209,20 @@ Yine de silmek istiyor musunuz?</translation>
       <extracomment>Speaker used for surround audio channels; not an app surround-mode toggle.</extracomment>
     </message>
     <message>
+      <source>System accent color</source>
+      <translation>Sistem vurgu rengi</translation>
+    </message>
+    <message>
       <source>System response profile editor opened. Saved profiles are available in the equipment library.</source>
       <translation>Sistem yanıt profili düzenleyicisi açıldı. Kaydedilen profiller ekipman kitaplığında bulunur.</translation>
     </message>
     <message>
       <source>TV Dialogue</source>
       <translation>TV diyalogları</translation>
+    </message>
+    <message>
+      <source>Teal</source>
+      <translation>Camgöbeği</translation>
     </message>
     <message>
       <source>Teal: correction EQ. Orange: measured response, when supplied. Vertical scale is relative dB.</source>
@@ -3249,6 +3317,14 @@ Yine de silmek istiyor musunuz?</translation>
     <message>
       <source>The update's release signature is missing or invalid. Nothing was installed.</source>
       <translation>Güncellemenin sürüm imzası eksik veya geçersiz. Hiçbir şey yüklenmedi.</translation>
+    </message>
+    <message>
+      <source>Theme</source>
+      <translation>Tema</translation>
+    </message>
+    <message>
+      <source>Theme default</source>
+      <translation>Tema varsayılanı</translation>
     </message>
     <message>
       <source>This imports measured RESPONSE, not already-inverted EQ gains. Confirm equipment type. Absolute SPL needs normalization before import.</source>

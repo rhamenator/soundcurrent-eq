@@ -162,6 +162,10 @@ Voulez-vous quand même le supprimer ?</translation>
       <translation>Abandonner</translation>
     </message>
     <message>
+      <source>Accent color</source>
+      <translation>Couleur d’accentuation</translation>
+    </message>
+    <message>
       <source>Acoustic</source>
       <translation>Acoustique</translation>
     </message>
@@ -310,6 +314,10 @@ Voulez-vous quand même le supprimer ?</translation>
     <message>
       <source>Another equalizer route is present: %1. Quit it before using SoundCurrent.</source>
       <translation>Un autre chemin d’égalisation est présent : %1. Quittez l’application correspondante avant d’utiliser SoundCurrent.</translation>
+    </message>
+    <message>
+      <source>Appearance</source>
+      <translation>Apparence</translation>
     </message>
     <message>
       <source>Application update</source>
@@ -937,6 +945,14 @@ Voulez-vous quand même le supprimer ?</translation>
       <translation>Personnalisé</translation>
     </message>
     <message>
+      <source>Custom accent color, as #RRGGBB</source>
+      <translation>Couleur d’accentuation personnalisée, au format #RRGGBB</translation>
+    </message>
+    <message>
+      <source>Custom color</source>
+      <translation>Couleur personnalisée</translation>
+    </message>
+    <message>
       <source>Custom copy of %1</source>
       <translation>Copie personnalisée de %1</translation>
       <extracomment>App-authored editable defaults or provenance for a newly created/imported profile or explicitly saved copy. Existing saved/imported metadata remains verbatim. Never translate filenames, hashes or source IDs substituted for placeholders.</extracomment>
@@ -949,6 +965,10 @@ Voulez-vous quand même le supprimer ?</translation>
     <message>
       <source>Dance</source>
       <translation>Dance</translation>
+    </message>
+    <message>
+      <source>Dark</source>
+      <translation>Sombre</translation>
     </message>
     <message>
       <source>Date modified</source>
@@ -1365,6 +1385,14 @@ Voulez-vous quand même le supprimer ?</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Follow system</source>
+      <translation>Suivre le système</translation>
+    </message>
+    <message>
+      <source>Follow system switches between light and dark with your system setting, and uses high contrast when it is turned on. Accent colors are adjusted where needed so text stays readable.</source>
+      <translation>« Suivre le système » passe du clair au sombre selon le réglage de votre système et utilise le contraste élevé lorsqu’il est activé. Les couleurs d’accentuation sont ajustées si nécessaire pour que le texte reste lisible.</translation>
+    </message>
+    <message>
       <source>Forward</source>
       <translation>Suivant</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
@@ -1423,6 +1451,10 @@ Voulez-vous quand même le supprimer ?</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Gold</source>
+      <translation>Or</translation>
+    </message>
+    <message>
       <source>Gray</source>
       <translation>Gris</translation>
     </message>
@@ -1449,6 +1481,10 @@ Voulez-vous quand même le supprimer ?</translation>
     <message>
       <source>Hide advanced controls</source>
       <translation>Masquer les réglages avancés</translation>
+    </message>
+    <message>
+      <source>High contrast</source>
+      <translation>Contraste élevé</translation>
     </message>
     <message>
       <source>High-shelf filter</source>
@@ -1751,6 +1787,10 @@ Voulez-vous quand même le supprimer ?</translation>
     <message>
       <source>Library exceeds 16 MiB.</source>
       <translation>La bibliothèque dépasse 16 MiB.</translation>
+    </message>
+    <message>
+      <source>Light</source>
+      <translation>Clair</translation>
     </message>
     <message>
       <source>Linear</source>
@@ -2197,6 +2237,10 @@ Voulez-vous quand même le supprimer ?</translation>
       <extracomment>Cable setup launch progress. %1 is stable VB-CABLE name. Opening installer, not claim of successful installation.</extracomment>
     </message>
     <message>
+      <source>Orange</source>
+      <translation>Orange</translation>
+    </message>
+    <message>
       <source>Outdoor speaker</source>
       <translation>Enceinte extérieure</translation>
       <extracomment>Speaker designed for outdoor use; not an output device selector.</extracomment>
@@ -2256,6 +2300,10 @@ Voulez-vous quand même le supprimer ?</translation>
     <message>
       <source>Piano</source>
       <translation>Piano</translation>
+    </message>
+    <message>
+      <source>Pink</source>
+      <translation>Rose</translation>
     </message>
     <message>
       <source>Pink noise</source>
@@ -2408,6 +2456,10 @@ Voulez-vous quand même le supprimer ?</translation>
     <message>
       <source>Punchy Bass</source>
       <translation>Basses percutantes</translation>
+    </message>
+    <message>
+      <source>Purple</source>
+      <translation>Violet</translation>
     </message>
     <message>
       <source>Quiet logarithmic sweep</source>
@@ -2563,6 +2615,10 @@ Voulez-vous quand même le supprimer ?</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Red</source>
+      <translation>Rouge</translation>
+    </message>
+    <message>
       <source>Redo</source>
       <translation>Rétablir</translation>
       <extracomment>Reapply the last undone text edit; does not reset the audio profile.</extracomment>
@@ -2631,6 +2687,10 @@ Voulez-vous quand même le supprimer ?</translation>
     <message>
       <source>Reset</source>
       <translation>Réinitialiser</translation>
+    </message>
+    <message>
+      <source>Reset accent</source>
+      <translation>Réinitialiser la couleur d’accentuation</translation>
     </message>
     <message>
       <source>Reset enhancements</source>
@@ -3149,12 +3209,20 @@ Voulez-vous quand même le supprimer ?</translation>
       <extracomment>Speaker used for surround audio channels; not an app surround-mode toggle.</extracomment>
     </message>
     <message>
+      <source>System accent color</source>
+      <translation>Couleur d’accentuation du système</translation>
+    </message>
+    <message>
       <source>System response profile editor opened. Saved profiles are available in the equipment library.</source>
       <translation>Éditeur de profil de réponse du système ouvert. Les profils enregistrés sont disponibles dans la bibliothèque d’équipement.</translation>
     </message>
     <message>
       <source>TV Dialogue</source>
       <translation>Dialogues TV</translation>
+    </message>
+    <message>
+      <source>Teal</source>
+      <translation>Bleu-vert</translation>
     </message>
     <message>
       <source>Teal: correction EQ. Orange: measured response, when supplied. Vertical scale is relative dB.</source>
@@ -3249,6 +3317,14 @@ Voulez-vous quand même le supprimer ?</translation>
     <message>
       <source>The update's release signature is missing or invalid. Nothing was installed.</source>
       <translation>La signature de version de la mise à jour est absente ou non valide. Rien n'a été installé.</translation>
+    </message>
+    <message>
+      <source>Theme</source>
+      <translation>Thème</translation>
+    </message>
+    <message>
+      <source>Theme default</source>
+      <translation>Par défaut du thème</translation>
     </message>
     <message>
       <source>This imports measured RESPONSE, not already-inverted EQ gains. Confirm equipment type. Absolute SPL needs normalization before import.</source>

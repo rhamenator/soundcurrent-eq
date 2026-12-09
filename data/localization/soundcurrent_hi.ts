@@ -162,6 +162,10 @@ Do you want to delete it anyway?</source>
       <translation>बंद करें</translation>
     </message>
     <message>
+      <source>Accent color</source>
+      <translation>एक्सेंट रंग</translation>
+    </message>
+    <message>
       <source>Acoustic</source>
       <translation>अकूस्टिक</translation>
     </message>
@@ -310,6 +314,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Another equalizer route is present: %1. Quit it before using SoundCurrent.</source>
       <translation>एक अन्य इक्वलाइज़र रूट मौजूद है: %1। SoundCurrent इस्तेमाल करने से पहले उसे बंद करें।</translation>
+    </message>
+    <message>
+      <source>Appearance</source>
+      <translation>रूप-रंग</translation>
     </message>
     <message>
       <source>Application update</source>
@@ -937,6 +945,14 @@ Do you want to delete it anyway?</source>
       <translation>कस्टम</translation>
     </message>
     <message>
+      <source>Custom accent color, as #RRGGBB</source>
+      <translation>कस्टम एक्सेंट रंग, #RRGGBB के रूप में</translation>
+    </message>
+    <message>
+      <source>Custom color</source>
+      <translation>कस्टम रंग</translation>
+    </message>
+    <message>
       <source>Custom copy of %1</source>
       <translation>%1 की अनुकूलित प्रतिलिपि</translation>
       <extracomment>App-authored editable defaults or provenance for a newly created/imported profile or explicitly saved copy. Existing saved/imported metadata remains verbatim. Never translate filenames, hashes or source IDs substituted for placeholders.</extracomment>
@@ -949,6 +965,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Dance</source>
       <translation>डांस</translation>
+    </message>
+    <message>
+      <source>Dark</source>
+      <translation>गहरा</translation>
     </message>
     <message>
       <source>Date modified</source>
@@ -1365,6 +1385,14 @@ Do you want to delete it anyway?</source>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Follow system</source>
+      <translation>सिस्टम के अनुसार</translation>
+    </message>
+    <message>
+      <source>Follow system switches between light and dark with your system setting, and uses high contrast when it is turned on. Accent colors are adjusted where needed so text stays readable.</source>
+      <translation>"सिस्टम के अनुसार" आपकी सिस्टम सेटिंग के हिसाब से हल्के और गहरे के बीच बदलता है, और हाई कॉन्ट्रास्ट चालू होने पर उसका उपयोग करता है। टेक्स्ट पढ़ने योग्य बना रहे, इसके लिए ज़रूरत पड़ने पर एक्सेंट रंग समायोजित किए जाते हैं।</translation>
+    </message>
+    <message>
       <source>Forward</source>
       <translation>आगे</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
@@ -1423,6 +1451,10 @@ Do you want to delete it anyway?</source>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Gold</source>
+      <translation>सुनहरा</translation>
+    </message>
+    <message>
       <source>Gray</source>
       <translation>धूसर</translation>
     </message>
@@ -1449,6 +1481,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Hide advanced controls</source>
       <translation>उन्नत नियंत्रण छिपाएँ</translation>
+    </message>
+    <message>
+      <source>High contrast</source>
+      <translation>हाई कॉन्ट्रास्ट</translation>
     </message>
     <message>
       <source>High-shelf filter</source>
@@ -1751,6 +1787,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Library exceeds 16 MiB.</source>
       <translation>लाइब्रेरी 16 MiB से बड़ी है।</translation>
+    </message>
+    <message>
+      <source>Light</source>
+      <translation>हल्का</translation>
     </message>
     <message>
       <source>Linear</source>
@@ -2197,6 +2237,10 @@ Do you want to delete it anyway?</source>
       <extracomment>Cable setup launch progress. %1 is stable VB-CABLE name. Opening installer, not claim of successful installation.</extracomment>
     </message>
     <message>
+      <source>Orange</source>
+      <translation>नारंगी</translation>
+    </message>
+    <message>
       <source>Outdoor speaker</source>
       <translation>बाहरी उपयोग का स्पीकर</translation>
       <extracomment>Speaker designed for outdoor use; not an output device selector.</extracomment>
@@ -2256,6 +2300,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Piano</source>
       <translation>पियानो</translation>
+    </message>
+    <message>
+      <source>Pink</source>
+      <translation>गुलाबी</translation>
     </message>
     <message>
       <source>Pink noise</source>
@@ -2408,6 +2456,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Punchy Bass</source>
       <translation>दमदार बास</translation>
+    </message>
+    <message>
+      <source>Purple</source>
+      <translation>बैंगनी</translation>
     </message>
     <message>
       <source>Quiet logarithmic sweep</source>
@@ -2563,6 +2615,10 @@ Do you want to delete it anyway?</source>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Red</source>
+      <translation>लाल</translation>
+    </message>
+    <message>
       <source>Redo</source>
       <translation>फिर करें</translation>
       <extracomment>Reapply the last undone text edit; does not reset the audio profile.</extracomment>
@@ -2631,6 +2687,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Reset</source>
       <translation>रीसेट करें</translation>
+    </message>
+    <message>
+      <source>Reset accent</source>
+      <translation>एक्सेंट रंग रीसेट करें</translation>
     </message>
     <message>
       <source>Reset enhancements</source>
@@ -3149,12 +3209,20 @@ Do you want to delete it anyway?</source>
       <extracomment>Speaker used for surround audio channels; not an app surround-mode toggle.</extracomment>
     </message>
     <message>
+      <source>System accent color</source>
+      <translation>सिस्टम का एक्सेंट रंग</translation>
+    </message>
+    <message>
       <source>System response profile editor opened. Saved profiles are available in the equipment library.</source>
       <translation>सिस्टम प्रतिक्रिया प्रोफ़ाइल संपादक खोला गया। सहेजी गई प्रोफ़ाइल उपकरण लाइब्रेरी में उपलब्ध हैं।</translation>
     </message>
     <message>
       <source>TV Dialogue</source>
       <translation>टीवी संवाद</translation>
+    </message>
+    <message>
+      <source>Teal</source>
+      <translation>हरा-नीला</translation>
     </message>
     <message>
       <source>Teal: correction EQ. Orange: measured response, when supplied. Vertical scale is relative dB.</source>
@@ -3249,6 +3317,14 @@ Do you want to delete it anyway?</source>
     <message>
       <source>The update's release signature is missing or invalid. Nothing was installed.</source>
       <translation>अपडेट का रिलीज़ हस्ताक्षर मौजूद नहीं है या अमान्य है। कुछ भी इंस्टॉल नहीं किया गया।</translation>
+    </message>
+    <message>
+      <source>Theme</source>
+      <translation>थीम</translation>
+    </message>
+    <message>
+      <source>Theme default</source>
+      <translation>थीम का डिफ़ॉल्ट</translation>
     </message>
     <message>
       <source>This imports measured RESPONSE, not already-inverted EQ gains. Confirm equipment type. Absolute SPL needs normalization before import.</source>

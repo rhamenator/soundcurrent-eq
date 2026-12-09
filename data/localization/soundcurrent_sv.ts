@@ -162,6 +162,10 @@ Vill du ta bort den ändå?</translation>
       <translation>Avbryt</translation>
     </message>
     <message>
+      <source>Accent color</source>
+      <translation>Accentfärg</translation>
+    </message>
+    <message>
       <source>Acoustic</source>
       <translation>Akustiskt</translation>
     </message>
@@ -310,6 +314,10 @@ Vill du ta bort den ändå?</translation>
     <message>
       <source>Another equalizer route is present: %1. Quit it before using SoundCurrent.</source>
       <translation>En annan equalizers signalväg finns: %1. Avsluta den innan du använder SoundCurrent.</translation>
+    </message>
+    <message>
+      <source>Appearance</source>
+      <translation>Utseende</translation>
     </message>
     <message>
       <source>Application update</source>
@@ -937,6 +945,14 @@ Vill du ta bort den ändå?</translation>
       <translation>Egen</translation>
     </message>
     <message>
+      <source>Custom accent color, as #RRGGBB</source>
+      <translation>Anpassad accentfärg som #RRGGBB</translation>
+    </message>
+    <message>
+      <source>Custom color</source>
+      <translation>Anpassad färg</translation>
+    </message>
+    <message>
       <source>Custom copy of %1</source>
       <translation>Anpassad kopia av %1</translation>
       <extracomment>App-authored editable defaults or provenance for a newly created/imported profile or explicitly saved copy. Existing saved/imported metadata remains verbatim. Never translate filenames, hashes or source IDs substituted for placeholders.</extracomment>
@@ -949,6 +965,10 @@ Vill du ta bort den ändå?</translation>
     <message>
       <source>Dance</source>
       <translation>Dansmusik</translation>
+    </message>
+    <message>
+      <source>Dark</source>
+      <translation>Mörkt</translation>
     </message>
     <message>
       <source>Date modified</source>
@@ -1365,6 +1385,14 @@ Vill du ta bort den ändå?</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Follow system</source>
+      <translation>Följ systemet</translation>
+    </message>
+    <message>
+      <source>Follow system switches between light and dark with your system setting, and uses high contrast when it is turned on. Accent colors are adjusted where needed so text stays readable.</source>
+      <translation>Följ systemet växlar mellan ljust och mörkt enligt din systeminställning och använder hög kontrast när det är aktiverat. Accentfärger justeras vid behov så att texten förblir läsbar.</translation>
+    </message>
+    <message>
       <source>Forward</source>
       <translation>Framåt</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
@@ -1423,6 +1451,10 @@ Vill du ta bort den ändå?</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Gold</source>
+      <translation>Guld</translation>
+    </message>
+    <message>
       <source>Gray</source>
       <translation>Grå</translation>
     </message>
@@ -1449,6 +1481,10 @@ Vill du ta bort den ändå?</translation>
     <message>
       <source>Hide advanced controls</source>
       <translation>Dölj avancerade kontroller</translation>
+    </message>
+    <message>
+      <source>High contrast</source>
+      <translation>Hög kontrast</translation>
     </message>
     <message>
       <source>High-shelf filter</source>
@@ -1751,6 +1787,10 @@ Vill du ta bort den ändå?</translation>
     <message>
       <source>Library exceeds 16 MiB.</source>
       <translation>Biblioteket överstiger 16 MiB.</translation>
+    </message>
+    <message>
+      <source>Light</source>
+      <translation>Ljust</translation>
     </message>
     <message>
       <source>Linear</source>
@@ -2197,6 +2237,10 @@ Vill du ta bort den ändå?</translation>
       <extracomment>Cable setup launch progress. %1 is stable VB-CABLE name. Opening installer, not claim of successful installation.</extracomment>
     </message>
     <message>
+      <source>Orange</source>
+      <translation>Orange</translation>
+    </message>
+    <message>
       <source>Outdoor speaker</source>
       <translation>Utomhushögtalare</translation>
       <extracomment>Speaker designed for outdoor use; not an output device selector.</extracomment>
@@ -2256,6 +2300,10 @@ Vill du ta bort den ändå?</translation>
     <message>
       <source>Piano</source>
       <translation>Piano</translation>
+    </message>
+    <message>
+      <source>Pink</source>
+      <translation>Rosa</translation>
     </message>
     <message>
       <source>Pink noise</source>
@@ -2408,6 +2456,10 @@ Vill du ta bort den ändå?</translation>
     <message>
       <source>Punchy Bass</source>
       <translation>Slagkraftig bas</translation>
+    </message>
+    <message>
+      <source>Purple</source>
+      <translation>Lila</translation>
     </message>
     <message>
       <source>Quiet logarithmic sweep</source>
@@ -2563,6 +2615,10 @@ Vill du ta bort den ändå?</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Red</source>
+      <translation>Röd</translation>
+    </message>
+    <message>
       <source>Redo</source>
       <translation>Gör om</translation>
       <extracomment>Reapply the last undone text edit; does not reset the audio profile.</extracomment>
@@ -2631,6 +2687,10 @@ Vill du ta bort den ändå?</translation>
     <message>
       <source>Reset</source>
       <translation>Återställ</translation>
+    </message>
+    <message>
+      <source>Reset accent</source>
+      <translation>Återställ accentfärg</translation>
     </message>
     <message>
       <source>Reset enhancements</source>
@@ -3149,12 +3209,20 @@ Vill du ta bort den ändå?</translation>
       <extracomment>Speaker used for surround audio channels; not an app surround-mode toggle.</extracomment>
     </message>
     <message>
+      <source>System accent color</source>
+      <translation>Systemets accentfärg</translation>
+    </message>
+    <message>
       <source>System response profile editor opened. Saved profiles are available in the equipment library.</source>
       <translation>Profilredigeraren för systemets frekvensgång har öppnats. Sparade profiler finns i utrustningsbiblioteket.</translation>
     </message>
     <message>
       <source>TV Dialogue</source>
       <translation>TV-dialog</translation>
+    </message>
+    <message>
+      <source>Teal</source>
+      <translation>Blågrön</translation>
     </message>
     <message>
       <source>Teal: correction EQ. Orange: measured response, when supplied. Vertical scale is relative dB.</source>
@@ -3249,6 +3317,14 @@ Vill du ta bort den ändå?</translation>
     <message>
       <source>The update's release signature is missing or invalid. Nothing was installed.</source>
       <translation>Versionssignaturen för uppdateringen saknas eller är ogiltig. Ingenting installerades.</translation>
+    </message>
+    <message>
+      <source>Theme</source>
+      <translation>Tema</translation>
+    </message>
+    <message>
+      <source>Theme default</source>
+      <translation>Temats standard</translation>
     </message>
     <message>
       <source>This imports measured RESPONSE, not already-inverted EQ gains. Confirm equipment type. Absolute SPL needs normalization before import.</source>
