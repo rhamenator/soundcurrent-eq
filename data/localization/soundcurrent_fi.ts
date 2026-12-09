@@ -461,6 +461,10 @@ Haluatko silti poistaa sen?</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Background color</source>
+      <translation>Taustaväri</translation>
+    </message>
+    <message>
       <source>Balance</source>
       <extracomment>Left/right audio channel balance. Not bank balance or physical equilibrium.</extracomment>
       <translation>Tasapaino</translation>
@@ -508,6 +512,10 @@ Haluatko silti poistaa sen?</translation>
       <extracomment>Instrument tuner preset for standard bass-guitar strings.</extracomment>
     </message>
     <message>
+      <source>Black</source>
+      <translation>Musta</translation>
+    </message>
+    <message>
       <source>Blue</source>
       <translation>Sininen</translation>
     </message>
@@ -533,12 +541,20 @@ Haluatko silti poistaa sen?</translation>
       <translation>Kirkas</translation>
     </message>
     <message>
+      <source>Brown</source>
+      <translation>Ruskea</translation>
+    </message>
+    <message>
       <source>Brown noise</source>
       <translation>Ruskea kohina</translation>
     </message>
     <message>
       <source>Browse all equipment profiles / editor</source>
       <translation>Selaa kaikkia laiteprofiileja / muokkaa</translation>
+    </message>
+    <message>
+      <source>Burgundy</source>
+      <translation>Viininpunainen</translation>
     </message>
     <message>
       <source>Cable packet exceeds its capture buffer</source>
@@ -665,6 +681,10 @@ Haluatko silti poistaa sen?</translation>
       <source>Change to list view mode</source>
       <translation>Vaihda listanäkymään</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
+    </message>
+    <message>
+      <source>Changes take effect at once. Dark is SoundCurrent's original look. Follow system switches between Dark and Light with your system setting, and uses High contrast when it is turned on. Any accent color can go with any theme, and is adjusted where needed so text stays readable.</source>
+      <translation>Muutokset tulevat voimaan heti. Tumma on SoundCurrentin alkuperäinen ulkoasu. Järjestelmän mukaan vaihtaa Tumman ja Vaalean välillä järjestelmäasetuksen mukaan ja käyttää Suurta kontrastia, kun se on käytössä. Mitä tahansa korostusväriä voi käyttää minkä tahansa teeman kanssa, ja sitä säädetään tarvittaessa, jotta teksti pysyy luettavana.</translation>
     </message>
     <message>
       <source>Channel</source>
@@ -957,6 +977,14 @@ Haluatko silti poistaa sen?</translation>
       <translation>Mukautettu korostusväri muodossa #RRGGBB</translation>
     </message>
     <message>
+      <source>Custom background</source>
+      <translation>Oma tausta</translation>
+    </message>
+    <message>
+      <source>Custom background color, as #RRGGBB</source>
+      <translation>Oma taustaväri muodossa #RRGGBB</translation>
+    </message>
+    <message>
       <source>Custom color</source>
       <translation>Mukautettu väri</translation>
     </message>
@@ -995,6 +1023,10 @@ Haluatko silti poistaa sen?</translation>
     <message>
       <source>Delete this saved custom profile.</source>
       <translation>Poista tämä tallennettu mukautettu profiili.</translation>
+    </message>
+    <message>
+      <source>Denim</source>
+      <translation>Farkku</translation>
     </message>
     <message>
       <source>Derivation metadata exceeds 32 KiB.</source>
@@ -1082,6 +1114,10 @@ Haluatko silti poistaa sen?</translation>
       <source>Duplicate Studio route</source>
       <translation>Päällekkäinen Studio-ääniyhteys</translation>
       <extracomment>Same input/output routing edge appears more than once; not duplicated media or road route.</extracomment>
+    </message>
+    <message>
+      <source>Dusk</source>
+      <translation>Hämärä</translation>
     </message>
     <message>
       <source>Dynamic Boost</source>
@@ -1229,6 +1265,10 @@ Haluatko silti poistaa sen?</translation>
     <message>
       <source>Equipment type</source>
       <translation>Laitetyyppi</translation>
+    </message>
+    <message>
+      <source>Espresso</source>
+      <translation>Espresso</translation>
     </message>
     <message>
       <source>Estimate profile</source>
@@ -1397,8 +1437,8 @@ Haluatko silti poistaa sen?</translation>
       <translation>Järjestelmän mukaan</translation>
     </message>
     <message>
-      <source>Follow system switches between light and dark with your system setting, and uses high contrast when it is turned on. Accent colors are adjusted where needed so text stays readable.</source>
-      <translation>Järjestelmän mukaan -valinta vaihtaa vaalean ja tumman välillä järjestelmäasetuksesi mukaan ja käyttää suurta kontrastia, kun se on käytössä. Korostusvärejä säädetään tarvittaessa, jotta teksti pysyy luettavana.</translation>
+      <source>Forest</source>
+      <translation>Metsä</translation>
     </message>
     <message>
       <source>Forward</source>
@@ -1463,6 +1503,10 @@ Haluatko silti poistaa sen?</translation>
       <translation>Kulta</translation>
     </message>
     <message>
+      <source>Graphite</source>
+      <translation>Grafiitti</translation>
+    </message>
+    <message>
       <source>Gray</source>
       <translation>Harmaa</translation>
     </message>
@@ -1481,6 +1525,10 @@ Haluatko silti poistaa sen?</translation>
     <message>
       <source>Headphones</source>
       <translation>Kuulokkeet</translation>
+    </message>
+    <message>
+      <source>Heather</source>
+      <translation>Kanerva</translation>
     </message>
     <message>
       <source>Help</source>
@@ -1777,6 +1825,10 @@ Haluatko silti poistaa sen?</translation>
       <translation>Kieli ja alueasetukset</translation>
     </message>
     <message>
+      <source>Lavender</source>
+      <translation>Laventeli</translation>
+    </message>
+    <message>
       <source>Left</source>
       <translation>Vasen</translation>
     </message>
@@ -2034,8 +2086,16 @@ Haluatko silti poistaa sen?</translation>
       <translation>Mikrofonin käynnistys aikakatkaistiin</translation>
     </message>
     <message>
+      <source>Midnight</source>
+      <translation>Keskiyö</translation>
+    </message>
+    <message>
       <source>Minimum frequency</source>
       <translation>Vähimmäistaajuus</translation>
+    </message>
+    <message>
+      <source>Mint</source>
+      <translation>Minttu</translation>
     </message>
     <message>
       <source>Mix</source>
@@ -2048,6 +2108,10 @@ Haluatko silti poistaa sen?</translation>
     <message>
       <source>Mono</source>
       <translation>Mono</translation>
+    </message>
+    <message>
+      <source>Moss</source>
+      <translation>Sammal</translation>
     </message>
     <message>
       <source>Move right for a broader adjustment.</source>
@@ -2087,6 +2151,10 @@ Haluatko silti poistaa sen?</translation>
     <message>
       <source>Natural microphone equalizer on or off</source>
       <translation>Luonnollinen mikrofonin taajuuskorjain päällä tai pois</translation>
+    </message>
+    <message>
+      <source>Navy</source>
+      <translation>Laivastonsininen</translation>
     </message>
     <message>
       <source>New folder</source>
@@ -2165,6 +2233,10 @@ Haluatko silti poistaa sen?</translation>
     <message>
       <source>OK</source>
       <translation>OK</translation>
+    </message>
+    <message>
+      <source>Ocean</source>
+      <translation>Valtameri</translation>
     </message>
     <message>
       <source>Octave</source>
@@ -2278,6 +2350,14 @@ Haluatko silti poistaa sen?</translation>
       <translation>Kokonaislähtö</translation>
     </message>
     <message>
+      <source>Pale blue</source>
+      <translation>Vaaleansininen</translation>
+    </message>
+    <message>
+      <source>Pale green</source>
+      <translation>Vaaleanvihreä</translation>
+    </message>
+    <message>
       <source>Palette</source>
       <translation>Väripaletti</translation>
     </message>
@@ -2285,6 +2365,10 @@ Haluatko silti poistaa sen?</translation>
       <source>Panel speaker</source>
       <translation>Paneelikaiutin</translation>
       <extracomment>Panel-format speaker category, including planar/electrostatic models; not an application UI panel.</extracomment>
+    </message>
+    <message>
+      <source>Paper</source>
+      <translation>Paperi</translation>
     </message>
     <message>
       <source>Parent directory</source>
@@ -2312,6 +2396,10 @@ Haluatko silti poistaa sen?</translation>
       <source>Peaking filter</source>
       <translation>Kellokäyräsuodatin</translation>
       <extracomment>Bell-shaped parametric EQ filter centered at its frequency; this is not a peak/clipping indicator.</extracomment>
+    </message>
+    <message>
+      <source>Phosphor</source>
+      <translation>Fosfori</translation>
     </message>
     <message>
       <source>Piano</source>
@@ -2369,6 +2457,10 @@ Haluatko silti poistaa sen?</translation>
     <message>
       <source>Plug in your microphone to select a microphone profile</source>
       <translation>Liitä mikrofoni valitaksesi mikrofoniprofiilin</translation>
+    </message>
+    <message>
+      <source>Plum</source>
+      <translation>Luumu</translation>
     </message>
     <message>
       <source>Podcast</source>
@@ -2786,6 +2878,18 @@ Haluatko silti poistaa sen?</translation>
       <translation>Rock</translation>
     </message>
     <message>
+      <source>Rose</source>
+      <translation>Ruusu</translation>
+    </message>
+    <message>
+      <source>Sage</source>
+      <translation>Salvia</translation>
+    </message>
+    <message>
+      <source>Sand</source>
+      <translation>Hiekka</translation>
+    </message>
+    <message>
       <source>Save</source>
       <translation>Tallenna</translation>
     </message>
@@ -3032,6 +3136,14 @@ Haluatko silti poistaa sen?</translation>
       <translation>Testitoistopuskurin koon määrittäminen</translation>
     </message>
     <message>
+      <source>Sky</source>
+      <translation>Taivas</translation>
+    </message>
+    <message>
+      <source>Slate</source>
+      <translation>Liuske</translation>
+    </message>
+    <message>
       <source>Small Speakers</source>
       <translation>Pienet kaiuttimet</translation>
     </message>
@@ -3172,6 +3284,10 @@ Haluatko silti poistaa sen?</translation>
       <translation>Käynnistys</translation>
     </message>
     <message>
+      <source>Steel</source>
+      <translation>Teräs</translation>
+    </message>
+    <message>
       <source>Step down</source>
       <translation>Pienennä arvoa</translation>
       <extracomment>Decrease the numeric spin-box value by one step; not physical movement.</extracomment>
@@ -3184,6 +3300,10 @@ Haluatko silti poistaa sen?</translation>
     <message>
       <source>Stereo</source>
       <translation>Stereo</translation>
+    </message>
+    <message>
+      <source>Stone</source>
+      <translation>Kivi</translation>
     </message>
     <message>
       <source>Stop the microphone calibration before changing the audio driver.</source>
@@ -3692,6 +3812,10 @@ Haluatko silti poistaa sen?</translation>
     <message>
       <source>Windows will request administrator approval for the signed driver manager. Setup will tell you if a restart is required.</source>
       <translation>Windows pyytää järjestelmänvalvojan hyväksyntää allekirjoitetulle ajurien hallintaohjelmalle. Asennusohjelma ilmoittaa, tarvitaanko uudelleenkäynnistys.</translation>
+    </message>
+    <message>
+      <source>Wine</source>
+      <translation>Viini</translation>
     </message>
     <message>
       <source>Write speaker buffer</source>

@@ -461,6 +461,10 @@ Do you want to delete it anyway?</source>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Background color</source>
+      <translation>رنگ پس‌زمینه</translation>
+    </message>
+    <message>
       <source>Balance</source>
       <extracomment>Left/right audio channel balance. Not bank balance or physical equilibrium.</extracomment>
       <translation>توازن</translation>
@@ -508,6 +512,10 @@ Do you want to delete it anyway?</source>
       <extracomment>Instrument tuner preset for standard bass-guitar strings.</extracomment>
     </message>
     <message>
+      <source>Black</source>
+      <translation>سیاه</translation>
+    </message>
+    <message>
       <source>Blue</source>
       <translation>آبی</translation>
     </message>
@@ -533,12 +541,20 @@ Do you want to delete it anyway?</source>
       <translation>روشن</translation>
     </message>
     <message>
+      <source>Brown</source>
+      <translation>قهوه‌ای</translation>
+    </message>
+    <message>
       <source>Brown noise</source>
       <translation>نویز قهوه‌ای</translation>
     </message>
     <message>
       <source>Browse all equipment profiles / editor</source>
       <translation>مرور همه پروفایل‌های تجهیزات / ویرایشگر</translation>
+    </message>
+    <message>
+      <source>Burgundy</source>
+      <translation>زرشکی</translation>
     </message>
     <message>
       <source>Cable packet exceeds its capture buffer</source>
@@ -665,6 +681,10 @@ Do you want to delete it anyway?</source>
       <source>Change to list view mode</source>
       <translation>تغییر به حالت نمایش لیستی</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
+    </message>
+    <message>
+      <source>Changes take effect at once. Dark is SoundCurrent's original look. Follow system switches between Dark and Light with your system setting, and uses High contrast when it is turned on. Any accent color can go with any theme, and is adjusted where needed so text stays readable.</source>
+      <translation>تغییرات بی‌درنگ اعمال می‌شوند. تیره ظاهر اصلی SoundCurrent است. «پیروی از سیستم» بنا به تنظیم سیستم شما بین تیره و روشن جابه‌جا می‌شود و وقتی کنتراست بالا روشن باشد از آن استفاده می‌کند. هر رنگ تأکیدی با هر پوسته‌ای قابل استفاده است و در صورت نیاز تنظیم می‌شود تا متن خوانا بماند.</translation>
     </message>
     <message>
       <source>Channel</source>
@@ -957,6 +977,14 @@ Do you want to delete it anyway?</source>
       <translation>رنگ تأکیدی سفارشی، به شکل #RRGGBB</translation>
     </message>
     <message>
+      <source>Custom background</source>
+      <translation>پس‌زمینهٔ سفارشی</translation>
+    </message>
+    <message>
+      <source>Custom background color, as #RRGGBB</source>
+      <translation>رنگ پس‌زمینهٔ سفارشی، به شکل #RRGGBB</translation>
+    </message>
+    <message>
       <source>Custom color</source>
       <translation>رنگ سفارشی</translation>
     </message>
@@ -995,6 +1023,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Delete this saved custom profile.</source>
       <translation>این نمایهٔ سفارشی ذخیره‌شده را حذف کنید.</translation>
+    </message>
+    <message>
+      <source>Denim</source>
+      <translation>جین</translation>
     </message>
     <message>
       <source>Derivation metadata exceeds 32 KiB.</source>
@@ -1082,6 +1114,10 @@ Do you want to delete it anyway?</source>
       <source>Duplicate Studio route</source>
       <translation>اتصال صوتی Studio تکراری است</translation>
       <extracomment>Same input/output routing edge appears more than once; not duplicated media or road route.</extracomment>
+    </message>
+    <message>
+      <source>Dusk</source>
+      <translation>شامگاه</translation>
     </message>
     <message>
       <source>Dynamic Boost</source>
@@ -1229,6 +1265,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Equipment type</source>
       <translation>نوع تجهیزات</translation>
+    </message>
+    <message>
+      <source>Espresso</source>
+      <translation>اسپرسو</translation>
     </message>
     <message>
       <source>Estimate profile</source>
@@ -1397,8 +1437,8 @@ Do you want to delete it anyway?</source>
       <translation>پیروی از سیستم</translation>
     </message>
     <message>
-      <source>Follow system switches between light and dark with your system setting, and uses high contrast when it is turned on. Accent colors are adjusted where needed so text stays readable.</source>
-      <translation>«پیروی از سیستم» بر اساس تنظیم سیستم شما میان روشن و تیره جابه‌جا می‌شود و هنگامی که کنتراست بالا روشن باشد از آن استفاده می‌کند. رنگ‌های تأکیدی در صورت نیاز تنظیم می‌شوند تا متن خوانا بماند.</translation>
+      <source>Forest</source>
+      <translation>جنگل</translation>
     </message>
     <message>
       <source>Forward</source>
@@ -1463,6 +1503,10 @@ Do you want to delete it anyway?</source>
       <translation>طلایی</translation>
     </message>
     <message>
+      <source>Graphite</source>
+      <translation>گرافیتی</translation>
+    </message>
+    <message>
       <source>Gray</source>
       <translation>خاکستری</translation>
     </message>
@@ -1481,6 +1525,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Headphones</source>
       <translation>هدفون</translation>
+    </message>
+    <message>
+      <source>Heather</source>
+      <translation>خلنگ</translation>
     </message>
     <message>
       <source>Help</source>
@@ -1777,6 +1825,10 @@ Do you want to delete it anyway?</source>
       <translation>زبان و تنظیمات منطقه‌ای</translation>
     </message>
     <message>
+      <source>Lavender</source>
+      <translation>اسطوخودوس</translation>
+    </message>
+    <message>
       <source>Left</source>
       <translation>چپ</translation>
     </message>
@@ -2034,8 +2086,16 @@ Do you want to delete it anyway?</source>
       <translation>مهلت شروع میکروفون به پایان رسید</translation>
     </message>
     <message>
+      <source>Midnight</source>
+      <translation>نیمه‌شب</translation>
+    </message>
+    <message>
       <source>Minimum frequency</source>
       <translation>کمینهٔ بسامد</translation>
+    </message>
+    <message>
+      <source>Mint</source>
+      <translation>نعنا</translation>
     </message>
     <message>
       <source>Mix</source>
@@ -2048,6 +2108,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Mono</source>
       <translation>مونو</translation>
+    </message>
+    <message>
+      <source>Moss</source>
+      <translation>خزه</translation>
     </message>
     <message>
       <source>Move right for a broader adjustment.</source>
@@ -2087,6 +2151,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Natural microphone equalizer on or off</source>
       <translation>روشن یا خاموش کردن اکولایزر طبیعی میکروفون</translation>
+    </message>
+    <message>
+      <source>Navy</source>
+      <translation>سرمه‌ای</translation>
     </message>
     <message>
       <source>New folder</source>
@@ -2165,6 +2233,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>OK</source>
       <translation>تأیید</translation>
+    </message>
+    <message>
+      <source>Ocean</source>
+      <translation>اقیانوس</translation>
     </message>
     <message>
       <source>Octave</source>
@@ -2278,6 +2350,14 @@ Do you want to delete it anyway?</source>
       <translation>خروجی کلی</translation>
     </message>
     <message>
+      <source>Pale blue</source>
+      <translation>آبی کم‌رنگ</translation>
+    </message>
+    <message>
+      <source>Pale green</source>
+      <translation>سبز کم‌رنگ</translation>
+    </message>
+    <message>
       <source>Palette</source>
       <translation>پالت رنگ</translation>
     </message>
@@ -2285,6 +2365,10 @@ Do you want to delete it anyway?</source>
       <source>Panel speaker</source>
       <translation>بلندگوی پنلی</translation>
       <extracomment>Panel-format speaker category, including planar/electrostatic models; not an application UI panel.</extracomment>
+    </message>
+    <message>
+      <source>Paper</source>
+      <translation>کاغذی</translation>
     </message>
     <message>
       <source>Parent directory</source>
@@ -2312,6 +2396,10 @@ Do you want to delete it anyway?</source>
       <source>Peaking filter</source>
       <translation>فیلتر زنگوله‌ای</translation>
       <extracomment>Bell-shaped parametric EQ filter centered at its frequency; this is not a peak/clipping indicator.</extracomment>
+    </message>
+    <message>
+      <source>Phosphor</source>
+      <translation>فسفری</translation>
     </message>
     <message>
       <source>Piano</source>
@@ -2369,6 +2457,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Plug in your microphone to select a microphone profile</source>
       <translation>برای انتخاب پروفایل میکروفون، میکروفون خود را وصل کنید</translation>
+    </message>
+    <message>
+      <source>Plum</source>
+      <translation>آلویی</translation>
     </message>
     <message>
       <source>Podcast</source>
@@ -2786,6 +2878,18 @@ Do you want to delete it anyway?</source>
       <translation>راک</translation>
     </message>
     <message>
+      <source>Rose</source>
+      <translation>صورتی</translation>
+    </message>
+    <message>
+      <source>Sage</source>
+      <translation>مریم‌گلی</translation>
+    </message>
+    <message>
+      <source>Sand</source>
+      <translation>شنی</translation>
+    </message>
+    <message>
       <source>Save</source>
       <translation>ذخیره</translation>
     </message>
@@ -3032,6 +3136,14 @@ Do you want to delete it anyway?</source>
       <translation>تعیین اندازهٔ بافر پخش آزمایشی</translation>
     </message>
     <message>
+      <source>Sky</source>
+      <translation>آسمان</translation>
+    </message>
+    <message>
+      <source>Slate</source>
+      <translation>تخته‌سنگی</translation>
+    </message>
+    <message>
       <source>Small Speakers</source>
       <translation>بلندگوهای کوچک</translation>
     </message>
@@ -3172,6 +3284,10 @@ Do you want to delete it anyway?</source>
       <translation>شروع خودکار</translation>
     </message>
     <message>
+      <source>Steel</source>
+      <translation>فولادی</translation>
+    </message>
+    <message>
       <source>Step down</source>
       <translation>کاهش مقدار</translation>
       <extracomment>Decrease the numeric spin-box value by one step; not physical movement.</extracomment>
@@ -3184,6 +3300,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Stereo</source>
       <translation>استریو</translation>
+    </message>
+    <message>
+      <source>Stone</source>
+      <translation>سنگی</translation>
     </message>
     <message>
       <source>Stop the microphone calibration before changing the audio driver.</source>
@@ -3692,6 +3812,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Windows will request administrator approval for the signed driver manager. Setup will tell you if a restart is required.</source>
       <translation>Windows برای مدیر درایور دارای امضای دیجیتال تأیید مدیر سیستم را درخواست می‌کند. نصب‌کننده اعلام می‌کند که آیا راه‌اندازی مجدد لازم است.</translation>
+    </message>
+    <message>
+      <source>Wine</source>
+      <translation>شرابی</translation>
     </message>
     <message>
       <source>Write speaker buffer</source>

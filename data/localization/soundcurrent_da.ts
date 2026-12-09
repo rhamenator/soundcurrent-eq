@@ -461,6 +461,10 @@ Vil du slette den alligevel?</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Background color</source>
+      <translation>Baggrundsfarve</translation>
+    </message>
+    <message>
       <source>Balance</source>
       <extracomment>Left/right audio channel balance. Not bank balance or physical equilibrium.</extracomment>
       <translation>Balance</translation>
@@ -508,6 +512,10 @@ Vil du slette den alligevel?</translation>
       <extracomment>Instrument tuner preset for standard bass-guitar strings.</extracomment>
     </message>
     <message>
+      <source>Black</source>
+      <translation>Sort</translation>
+    </message>
+    <message>
       <source>Blue</source>
       <translation>Blå</translation>
     </message>
@@ -533,12 +541,20 @@ Vil du slette den alligevel?</translation>
       <translation>Lys</translation>
     </message>
     <message>
+      <source>Brown</source>
+      <translation>Brun</translation>
+    </message>
+    <message>
       <source>Brown noise</source>
       <translation>Brun støj</translation>
     </message>
     <message>
       <source>Browse all equipment profiles / editor</source>
       <translation>Gennemse alle udstyrsprofiler / redigér</translation>
+    </message>
+    <message>
+      <source>Burgundy</source>
+      <translation>Bordeaux</translation>
     </message>
     <message>
       <source>Cable packet exceeds its capture buffer</source>
@@ -665,6 +681,10 @@ Vil du slette den alligevel?</translation>
       <source>Change to list view mode</source>
       <translation>Skift til listevisningstilstand</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
+    </message>
+    <message>
+      <source>Changes take effect at once. Dark is SoundCurrent's original look. Follow system switches between Dark and Light with your system setting, and uses High contrast when it is turned on. Any accent color can go with any theme, and is adjusted where needed so text stays readable.</source>
+      <translation>Ændringer træder i kraft med det samme. Mørk er SoundCurrents oprindelige udseende. Følg systemet skifter mellem Mørk og Lys efter din systemindstilling og bruger Høj kontrast, når den er slået til. Enhver accentfarve kan bruges med ethvert tema og justeres efter behov, så teksten forbliver læsbar.</translation>
     </message>
     <message>
       <source>Channel</source>
@@ -957,6 +977,14 @@ Vil du slette den alligevel?</translation>
       <translation>Brugerdefineret accentfarve som #RRGGBB</translation>
     </message>
     <message>
+      <source>Custom background</source>
+      <translation>Tilpasset baggrund</translation>
+    </message>
+    <message>
+      <source>Custom background color, as #RRGGBB</source>
+      <translation>Tilpasset baggrundsfarve, som #RRGGBB</translation>
+    </message>
+    <message>
       <source>Custom color</source>
       <translation>Brugerdefineret farve</translation>
     </message>
@@ -995,6 +1023,10 @@ Vil du slette den alligevel?</translation>
     <message>
       <source>Delete this saved custom profile.</source>
       <translation>Slet denne gemte brugerdefinerede profil.</translation>
+    </message>
+    <message>
+      <source>Denim</source>
+      <translation>Denim</translation>
     </message>
     <message>
       <source>Derivation metadata exceeds 32 KiB.</source>
@@ -1082,6 +1114,10 @@ Vil du slette den alligevel?</translation>
       <source>Duplicate Studio route</source>
       <translation>Duplikeret Studio-lydforbindelse</translation>
       <extracomment>Same input/output routing edge appears more than once; not duplicated media or road route.</extracomment>
+    </message>
+    <message>
+      <source>Dusk</source>
+      <translation>Skumring</translation>
     </message>
     <message>
       <source>Dynamic Boost</source>
@@ -1229,6 +1265,10 @@ Vil du slette den alligevel?</translation>
     <message>
       <source>Equipment type</source>
       <translation>Udstyrstype</translation>
+    </message>
+    <message>
+      <source>Espresso</source>
+      <translation>Espresso</translation>
     </message>
     <message>
       <source>Estimate profile</source>
@@ -1397,8 +1437,8 @@ Vil du slette den alligevel?</translation>
       <translation>Følg systemet</translation>
     </message>
     <message>
-      <source>Follow system switches between light and dark with your system setting, and uses high contrast when it is turned on. Accent colors are adjusted where needed so text stays readable.</source>
-      <translation>Følg systemet skifter mellem lys og mørk efter din systemindstilling og bruger høj kontrast, når den er slået til. Accentfarver justeres efter behov, så teksten forbliver læsbar.</translation>
+      <source>Forest</source>
+      <translation>Skov</translation>
     </message>
     <message>
       <source>Forward</source>
@@ -1463,6 +1503,10 @@ Vil du slette den alligevel?</translation>
       <translation>Guld</translation>
     </message>
     <message>
+      <source>Graphite</source>
+      <translation>Grafit</translation>
+    </message>
+    <message>
       <source>Gray</source>
       <translation>Grå</translation>
     </message>
@@ -1481,6 +1525,10 @@ Vil du slette den alligevel?</translation>
     <message>
       <source>Headphones</source>
       <translation>Hovedtelefoner</translation>
+    </message>
+    <message>
+      <source>Heather</source>
+      <translation>Lyng</translation>
     </message>
     <message>
       <source>Help</source>
@@ -1777,6 +1825,10 @@ Vil du slette den alligevel?</translation>
       <translation>Sprog og regionale indstillinger</translation>
     </message>
     <message>
+      <source>Lavender</source>
+      <translation>Lavendel</translation>
+    </message>
+    <message>
       <source>Left</source>
       <translation>Venstre</translation>
     </message>
@@ -2034,8 +2086,16 @@ Vil du slette den alligevel?</translation>
       <translation>Tidsgrænsen for mikrofonstart blev overskredet</translation>
     </message>
     <message>
+      <source>Midnight</source>
+      <translation>Midnat</translation>
+    </message>
+    <message>
       <source>Minimum frequency</source>
       <translation>Laveste frekvens</translation>
+    </message>
+    <message>
+      <source>Mint</source>
+      <translation>Mynte</translation>
     </message>
     <message>
       <source>Mix</source>
@@ -2048,6 +2108,10 @@ Vil du slette den alligevel?</translation>
     <message>
       <source>Mono</source>
       <translation>Mono</translation>
+    </message>
+    <message>
+      <source>Moss</source>
+      <translation>Mos</translation>
     </message>
     <message>
       <source>Move right for a broader adjustment.</source>
@@ -2087,6 +2151,10 @@ Vil du slette den alligevel?</translation>
     <message>
       <source>Natural microphone equalizer on or off</source>
       <translation>Equalizer til naturlig mikrofonstemme til eller fra</translation>
+    </message>
+    <message>
+      <source>Navy</source>
+      <translation>Marineblå</translation>
     </message>
     <message>
       <source>New folder</source>
@@ -2165,6 +2233,10 @@ Vil du slette den alligevel?</translation>
     <message>
       <source>OK</source>
       <translation>OK</translation>
+    </message>
+    <message>
+      <source>Ocean</source>
+      <translation>Hav</translation>
     </message>
     <message>
       <source>Octave</source>
@@ -2278,6 +2350,14 @@ Vil du slette den alligevel?</translation>
       <translation>Samlet udgang</translation>
     </message>
     <message>
+      <source>Pale blue</source>
+      <translation>Lyseblå</translation>
+    </message>
+    <message>
+      <source>Pale green</source>
+      <translation>Lysegrøn</translation>
+    </message>
+    <message>
       <source>Palette</source>
       <translation>Palette</translation>
     </message>
@@ -2285,6 +2365,10 @@ Vil du slette den alligevel?</translation>
       <source>Panel speaker</source>
       <translation>Panelhøjttaler</translation>
       <extracomment>Panel-format speaker category, including planar/electrostatic models; not an application UI panel.</extracomment>
+    </message>
+    <message>
+      <source>Paper</source>
+      <translation>Papir</translation>
     </message>
     <message>
       <source>Parent directory</source>
@@ -2312,6 +2396,10 @@ Vil du slette den alligevel?</translation>
       <source>Peaking filter</source>
       <translation>Klokkefilter</translation>
       <extracomment>Bell-shaped parametric EQ filter centered at its frequency; this is not a peak/clipping indicator.</extracomment>
+    </message>
+    <message>
+      <source>Phosphor</source>
+      <translation>Fosfor</translation>
     </message>
     <message>
       <source>Piano</source>
@@ -2369,6 +2457,10 @@ Vil du slette den alligevel?</translation>
     <message>
       <source>Plug in your microphone to select a microphone profile</source>
       <translation>Tilslut din mikrofon for at vælge en mikrofonprofil</translation>
+    </message>
+    <message>
+      <source>Plum</source>
+      <translation>Blomme</translation>
     </message>
     <message>
       <source>Podcast</source>
@@ -2786,6 +2878,18 @@ Vil du slette den alligevel?</translation>
       <translation>Rock</translation>
     </message>
     <message>
+      <source>Rose</source>
+      <translation>Rosa</translation>
+    </message>
+    <message>
+      <source>Sage</source>
+      <translation>Salvie</translation>
+    </message>
+    <message>
+      <source>Sand</source>
+      <translation>Sand</translation>
+    </message>
+    <message>
       <source>Save</source>
       <translation>Gem</translation>
     </message>
@@ -3032,6 +3136,14 @@ Vil du slette den alligevel?</translation>
       <translation>Bestemmelse af testafspilningens bufferstørrelse</translation>
     </message>
     <message>
+      <source>Sky</source>
+      <translation>Himmel</translation>
+    </message>
+    <message>
+      <source>Slate</source>
+      <translation>Skifer</translation>
+    </message>
+    <message>
       <source>Small Speakers</source>
       <translation>Små højttalere</translation>
     </message>
@@ -3172,6 +3284,10 @@ Vil du slette den alligevel?</translation>
       <translation>Autostart</translation>
     </message>
     <message>
+      <source>Steel</source>
+      <translation>Stål</translation>
+    </message>
+    <message>
       <source>Step down</source>
       <translation>Formindsk værdien</translation>
       <extracomment>Decrease the numeric spin-box value by one step; not physical movement.</extracomment>
@@ -3184,6 +3300,10 @@ Vil du slette den alligevel?</translation>
     <message>
       <source>Stereo</source>
       <translation>Stereo</translation>
+    </message>
+    <message>
+      <source>Stone</source>
+      <translation>Sten</translation>
     </message>
     <message>
       <source>Stop the microphone calibration before changing the audio driver.</source>
@@ -3692,6 +3812,10 @@ Vil du slette den alligevel?</translation>
     <message>
       <source>Windows will request administrator approval for the signed driver manager. Setup will tell you if a restart is required.</source>
       <translation>Windows vil bede om administratorgodkendelse til det signerede program til administration af drivere. Installationsprogrammet fortæller, om en genstart er nødvendig.</translation>
+    </message>
+    <message>
+      <source>Wine</source>
+      <translation>Vin</translation>
     </message>
     <message>
       <source>Write speaker buffer</source>

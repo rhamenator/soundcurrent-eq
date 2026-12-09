@@ -461,6 +461,10 @@ Vill du ta bort den ändå?</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Background color</source>
+      <translation>Bakgrundsfärg</translation>
+    </message>
+    <message>
       <source>Balance</source>
       <extracomment>Left/right audio channel balance. Not bank balance or physical equilibrium.</extracomment>
       <translation>Balans</translation>
@@ -508,6 +512,10 @@ Vill du ta bort den ändå?</translation>
       <extracomment>Instrument tuner preset for standard bass-guitar strings.</extracomment>
     </message>
     <message>
+      <source>Black</source>
+      <translation>Svart</translation>
+    </message>
+    <message>
       <source>Blue</source>
       <translation>Blå</translation>
     </message>
@@ -533,12 +541,20 @@ Vill du ta bort den ändå?</translation>
       <translation>Ljust</translation>
     </message>
     <message>
+      <source>Brown</source>
+      <translation>Brun</translation>
+    </message>
+    <message>
       <source>Brown noise</source>
       <translation>Brunt brus</translation>
     </message>
     <message>
       <source>Browse all equipment profiles / editor</source>
       <translation>Bläddra bland alla utrustningsprofiler / redigera</translation>
+    </message>
+    <message>
+      <source>Burgundy</source>
+      <translation>Vinröd</translation>
     </message>
     <message>
       <source>Cable packet exceeds its capture buffer</source>
@@ -665,6 +681,10 @@ Vill du ta bort den ändå?</translation>
       <source>Change to list view mode</source>
       <translation>Byt till listvyläget</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
+    </message>
+    <message>
+      <source>Changes take effect at once. Dark is SoundCurrent's original look. Follow system switches between Dark and Light with your system setting, and uses High contrast when it is turned on. Any accent color can go with any theme, and is adjusted where needed so text stays readable.</source>
+      <translation>Ändringar gäller direkt. Mörkt är SoundCurrents ursprungliga utseende. Följ systemet växlar mellan Mörkt och Ljust efter systeminställningen och använder Hög kontrast när det är aktiverat. Vilken accentfärg som helst passar med vilket tema som helst och justeras vid behov så att texten förblir läsbar.</translation>
     </message>
     <message>
       <source>Channel</source>
@@ -957,6 +977,14 @@ Vill du ta bort den ändå?</translation>
       <translation>Anpassad accentfärg som #RRGGBB</translation>
     </message>
     <message>
+      <source>Custom background</source>
+      <translation>Egen bakgrund</translation>
+    </message>
+    <message>
+      <source>Custom background color, as #RRGGBB</source>
+      <translation>Egen bakgrundsfärg, som #RRGGBB</translation>
+    </message>
+    <message>
       <source>Custom color</source>
       <translation>Anpassad färg</translation>
     </message>
@@ -995,6 +1023,10 @@ Vill du ta bort den ändå?</translation>
     <message>
       <source>Delete this saved custom profile.</source>
       <translation>Ta bort den här sparade anpassade profilen.</translation>
+    </message>
+    <message>
+      <source>Denim</source>
+      <translation>Denim</translation>
     </message>
     <message>
       <source>Derivation metadata exceeds 32 KiB.</source>
@@ -1082,6 +1114,10 @@ Vill du ta bort den ändå?</translation>
       <source>Duplicate Studio route</source>
       <translation>Duplicerad Studio-ljudanslutning</translation>
       <extracomment>Same input/output routing edge appears more than once; not duplicated media or road route.</extracomment>
+    </message>
+    <message>
+      <source>Dusk</source>
+      <translation>Skymning</translation>
     </message>
     <message>
       <source>Dynamic Boost</source>
@@ -1229,6 +1265,10 @@ Vill du ta bort den ändå?</translation>
     <message>
       <source>Equipment type</source>
       <translation>Utrustningstyp</translation>
+    </message>
+    <message>
+      <source>Espresso</source>
+      <translation>Espresso</translation>
     </message>
     <message>
       <source>Estimate profile</source>
@@ -1397,8 +1437,8 @@ Vill du ta bort den ändå?</translation>
       <translation>Följ systemet</translation>
     </message>
     <message>
-      <source>Follow system switches between light and dark with your system setting, and uses high contrast when it is turned on. Accent colors are adjusted where needed so text stays readable.</source>
-      <translation>Följ systemet växlar mellan ljust och mörkt enligt din systeminställning och använder hög kontrast när det är aktiverat. Accentfärger justeras vid behov så att texten förblir läsbar.</translation>
+      <source>Forest</source>
+      <translation>Skog</translation>
     </message>
     <message>
       <source>Forward</source>
@@ -1463,6 +1503,10 @@ Vill du ta bort den ändå?</translation>
       <translation>Guld</translation>
     </message>
     <message>
+      <source>Graphite</source>
+      <translation>Grafit</translation>
+    </message>
+    <message>
       <source>Gray</source>
       <translation>Grå</translation>
     </message>
@@ -1481,6 +1525,10 @@ Vill du ta bort den ändå?</translation>
     <message>
       <source>Headphones</source>
       <translation>Hörlurar</translation>
+    </message>
+    <message>
+      <source>Heather</source>
+      <translation>Ljung</translation>
     </message>
     <message>
       <source>Help</source>
@@ -1777,6 +1825,10 @@ Vill du ta bort den ändå?</translation>
       <translation>Språk och regionala inställningar</translation>
     </message>
     <message>
+      <source>Lavender</source>
+      <translation>Lavendel</translation>
+    </message>
+    <message>
       <source>Left</source>
       <translation>Vänster</translation>
     </message>
@@ -2034,8 +2086,16 @@ Vill du ta bort den ändå?</translation>
       <translation>Tidsgränsen för mikrofonstart överskreds</translation>
     </message>
     <message>
+      <source>Midnight</source>
+      <translation>Midnatt</translation>
+    </message>
+    <message>
       <source>Minimum frequency</source>
       <translation>Lägsta frekvens</translation>
+    </message>
+    <message>
+      <source>Mint</source>
+      <translation>Mint</translation>
     </message>
     <message>
       <source>Mix</source>
@@ -2048,6 +2108,10 @@ Vill du ta bort den ändå?</translation>
     <message>
       <source>Mono</source>
       <translation>Mono</translation>
+    </message>
+    <message>
+      <source>Moss</source>
+      <translation>Mossa</translation>
     </message>
     <message>
       <source>Move right for a broader adjustment.</source>
@@ -2087,6 +2151,10 @@ Vill du ta bort den ändå?</translation>
     <message>
       <source>Natural microphone equalizer on or off</source>
       <translation>Equalizer för naturlig mikrofonröst på eller av</translation>
+    </message>
+    <message>
+      <source>Navy</source>
+      <translation>Marinblå</translation>
     </message>
     <message>
       <source>New folder</source>
@@ -2165,6 +2233,10 @@ Vill du ta bort den ändå?</translation>
     <message>
       <source>OK</source>
       <translation>OK</translation>
+    </message>
+    <message>
+      <source>Ocean</source>
+      <translation>Hav</translation>
     </message>
     <message>
       <source>Octave</source>
@@ -2278,6 +2350,14 @@ Vill du ta bort den ändå?</translation>
       <translation>Total utgång</translation>
     </message>
     <message>
+      <source>Pale blue</source>
+      <translation>Ljusblå</translation>
+    </message>
+    <message>
+      <source>Pale green</source>
+      <translation>Ljusgrön</translation>
+    </message>
+    <message>
       <source>Palette</source>
       <translation>Palett</translation>
     </message>
@@ -2285,6 +2365,10 @@ Vill du ta bort den ändå?</translation>
       <source>Panel speaker</source>
       <translation>Panelhögtalare</translation>
       <extracomment>Panel-format speaker category, including planar/electrostatic models; not an application UI panel.</extracomment>
+    </message>
+    <message>
+      <source>Paper</source>
+      <translation>Papper</translation>
     </message>
     <message>
       <source>Parent directory</source>
@@ -2312,6 +2396,10 @@ Vill du ta bort den ändå?</translation>
       <source>Peaking filter</source>
       <translation>Klockfilter</translation>
       <extracomment>Bell-shaped parametric EQ filter centered at its frequency; this is not a peak/clipping indicator.</extracomment>
+    </message>
+    <message>
+      <source>Phosphor</source>
+      <translation>Fosfor</translation>
     </message>
     <message>
       <source>Piano</source>
@@ -2369,6 +2457,10 @@ Vill du ta bort den ändå?</translation>
     <message>
       <source>Plug in your microphone to select a microphone profile</source>
       <translation>Anslut din mikrofon för att välja en mikrofonprofil</translation>
+    </message>
+    <message>
+      <source>Plum</source>
+      <translation>Plommon</translation>
     </message>
     <message>
       <source>Podcast</source>
@@ -2786,6 +2878,18 @@ Vill du ta bort den ändå?</translation>
       <translation>Rock</translation>
     </message>
     <message>
+      <source>Rose</source>
+      <translation>Ros</translation>
+    </message>
+    <message>
+      <source>Sage</source>
+      <translation>Salvia</translation>
+    </message>
+    <message>
+      <source>Sand</source>
+      <translation>Sand</translation>
+    </message>
+    <message>
       <source>Save</source>
       <translation>Spara</translation>
     </message>
@@ -3032,6 +3136,14 @@ Vill du ta bort den ändå?</translation>
       <translation>Bestämma testuppspelningsbuffertens storlek</translation>
     </message>
     <message>
+      <source>Sky</source>
+      <translation>Himmel</translation>
+    </message>
+    <message>
+      <source>Slate</source>
+      <translation>Skiffer</translation>
+    </message>
+    <message>
       <source>Small Speakers</source>
       <translation>Små högtalare</translation>
     </message>
@@ -3172,6 +3284,10 @@ Vill du ta bort den ändå?</translation>
       <translation>Autostart</translation>
     </message>
     <message>
+      <source>Steel</source>
+      <translation>Stål</translation>
+    </message>
+    <message>
       <source>Step down</source>
       <translation>Minska värdet</translation>
       <extracomment>Decrease the numeric spin-box value by one step; not physical movement.</extracomment>
@@ -3184,6 +3300,10 @@ Vill du ta bort den ändå?</translation>
     <message>
       <source>Stereo</source>
       <translation>Stereo</translation>
+    </message>
+    <message>
+      <source>Stone</source>
+      <translation>Sten</translation>
     </message>
     <message>
       <source>Stop the microphone calibration before changing the audio driver.</source>
@@ -3692,6 +3812,10 @@ Vill du ta bort den ändå?</translation>
     <message>
       <source>Windows will request administrator approval for the signed driver manager. Setup will tell you if a restart is required.</source>
       <translation>Windows begär administratörens godkännande för den signerade drivrutinshanteraren. Installationsprogrammet meddelar om en omstart krävs.</translation>
+    </message>
+    <message>
+      <source>Wine</source>
+      <translation>Vin</translation>
     </message>
     <message>
       <source>Write speaker buffer</source>

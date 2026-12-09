@@ -461,6 +461,10 @@ Do you want to delete it anyway?</source>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Background color</source>
+      <translation>背景色</translation>
+    </message>
+    <message>
       <source>Balance</source>
       <extracomment>Left/right audio channel balance. Not bank balance or physical equilibrium.</extracomment>
       <translation>バランス</translation>
@@ -508,6 +512,10 @@ Do you want to delete it anyway?</source>
       <extracomment>Instrument tuner preset for standard bass-guitar strings.</extracomment>
     </message>
     <message>
+      <source>Black</source>
+      <translation>ブラック</translation>
+    </message>
+    <message>
       <source>Blue</source>
       <translation>ブルー</translation>
     </message>
@@ -533,12 +541,20 @@ Do you want to delete it anyway?</source>
       <translation>明るい音</translation>
     </message>
     <message>
+      <source>Brown</source>
+      <translation>ブラウン</translation>
+    </message>
+    <message>
       <source>Brown noise</source>
       <translation>ブラウンノイズ</translation>
     </message>
     <message>
       <source>Browse all equipment profiles / editor</source>
       <translation>すべての機器プロファイルを参照 / 編集</translation>
+    </message>
+    <message>
+      <source>Burgundy</source>
+      <translation>バーガンディ</translation>
     </message>
     <message>
       <source>Cable packet exceeds its capture buffer</source>
@@ -665,6 +681,10 @@ Do you want to delete it anyway?</source>
       <source>Change to list view mode</source>
       <translation>リスト表示モードへ変更</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
+    </message>
+    <message>
+      <source>Changes take effect at once. Dark is SoundCurrent's original look. Follow system switches between Dark and Light with your system setting, and uses High contrast when it is turned on. Any accent color can go with any theme, and is adjusted where needed so text stays readable.</source>
+      <translation>変更はすぐに反映されます。ダークは SoundCurrent の元の外観です。「システムに合わせる」はシステム設定に応じてダークとライトを切り替え、ハイコントラストがオンのときはそれを使います。どのアクセントカラーもどのテーマとも組み合わせられ、文字が読みやすいよう必要に応じて調整されます。</translation>
     </message>
     <message>
       <source>Channel</source>
@@ -957,6 +977,14 @@ Do you want to delete it anyway?</source>
       <translation>カスタムのアクセントカラー（#RRGGBB 形式）</translation>
     </message>
     <message>
+      <source>Custom background</source>
+      <translation>カスタム背景</translation>
+    </message>
+    <message>
+      <source>Custom background color, as #RRGGBB</source>
+      <translation>カスタム背景色（#RRGGBB 形式）</translation>
+    </message>
+    <message>
       <source>Custom color</source>
       <translation>カスタムカラー</translation>
     </message>
@@ -995,6 +1023,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Delete this saved custom profile.</source>
       <translation>この保存済みカスタムプロファイルを削除します。</translation>
+    </message>
+    <message>
+      <source>Denim</source>
+      <translation>デニム</translation>
     </message>
     <message>
       <source>Derivation metadata exceeds 32 KiB.</source>
@@ -1082,6 +1114,10 @@ Do you want to delete it anyway?</source>
       <source>Duplicate Studio route</source>
       <translation>Studio の音声接続が重複しています</translation>
       <extracomment>Same input/output routing edge appears more than once; not duplicated media or road route.</extracomment>
+    </message>
+    <message>
+      <source>Dusk</source>
+      <translation>ダスク</translation>
     </message>
     <message>
       <source>Dynamic Boost</source>
@@ -1229,6 +1265,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Equipment type</source>
       <translation>機器の種類</translation>
+    </message>
+    <message>
+      <source>Espresso</source>
+      <translation>エスプレッソ</translation>
     </message>
     <message>
       <source>Estimate profile</source>
@@ -1397,8 +1437,8 @@ Do you want to delete it anyway?</source>
       <translation>システムに合わせる</translation>
     </message>
     <message>
-      <source>Follow system switches between light and dark with your system setting, and uses high contrast when it is turned on. Accent colors are adjusted where needed so text stays readable.</source>
-      <translation>「システムに合わせる」は、システムの設定に従ってライトとダークを切り替え、ハイコントラストがオンのときはハイコントラストを使います。文字が読みやすいように、必要に応じてアクセントカラーが調整されます。</translation>
+      <source>Forest</source>
+      <translation>フォレスト</translation>
     </message>
     <message>
       <source>Forward</source>
@@ -1463,6 +1503,10 @@ Do you want to delete it anyway?</source>
       <translation>ゴールド</translation>
     </message>
     <message>
+      <source>Graphite</source>
+      <translation>グラファイト</translation>
+    </message>
+    <message>
       <source>Gray</source>
       <translation>グレー</translation>
     </message>
@@ -1481,6 +1525,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Headphones</source>
       <translation>ヘッドホン</translation>
+    </message>
+    <message>
+      <source>Heather</source>
+      <translation>ヘザー</translation>
     </message>
     <message>
       <source>Help</source>
@@ -1777,6 +1825,10 @@ Do you want to delete it anyway?</source>
       <translation>言語と地域の設定</translation>
     </message>
     <message>
+      <source>Lavender</source>
+      <translation>ラベンダー</translation>
+    </message>
+    <message>
       <source>Left</source>
       <translation>左</translation>
     </message>
@@ -2034,8 +2086,16 @@ Do you want to delete it anyway?</source>
       <translation>マイクの開始がタイムアウトしました</translation>
     </message>
     <message>
+      <source>Midnight</source>
+      <translation>ミッドナイト</translation>
+    </message>
+    <message>
       <source>Minimum frequency</source>
       <translation>最低周波数</translation>
+    </message>
+    <message>
+      <source>Mint</source>
+      <translation>ミント</translation>
     </message>
     <message>
       <source>Mix</source>
@@ -2048,6 +2108,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Mono</source>
       <translation>モノラル</translation>
+    </message>
+    <message>
+      <source>Moss</source>
+      <translation>モス</translation>
     </message>
     <message>
       <source>Move right for a broader adjustment.</source>
@@ -2087,6 +2151,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Natural microphone equalizer on or off</source>
       <translation>自然なマイクイコライザーのオン / オフ</translation>
+    </message>
+    <message>
+      <source>Navy</source>
+      <translation>ネイビー</translation>
     </message>
     <message>
       <source>New folder</source>
@@ -2165,6 +2233,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>OK</source>
       <translation>OK</translation>
+    </message>
+    <message>
+      <source>Ocean</source>
+      <translation>オーシャン</translation>
     </message>
     <message>
       <source>Octave</source>
@@ -2278,6 +2350,14 @@ Do you want to delete it anyway?</source>
       <translation>全体出力</translation>
     </message>
     <message>
+      <source>Pale blue</source>
+      <translation>ペールブルー</translation>
+    </message>
+    <message>
+      <source>Pale green</source>
+      <translation>ペールグリーン</translation>
+    </message>
+    <message>
       <source>Palette</source>
       <translation>パレット</translation>
     </message>
@@ -2285,6 +2365,10 @@ Do you want to delete it anyway?</source>
       <source>Panel speaker</source>
       <translation>パネル型スピーカー</translation>
       <extracomment>Panel-format speaker category, including planar/electrostatic models; not an application UI panel.</extracomment>
+    </message>
+    <message>
+      <source>Paper</source>
+      <translation>ペーパー</translation>
     </message>
     <message>
       <source>Parent directory</source>
@@ -2312,6 +2396,10 @@ Do you want to delete it anyway?</source>
       <source>Peaking filter</source>
       <translation>ベル型フィルター</translation>
       <extracomment>Bell-shaped parametric EQ filter centered at its frequency; this is not a peak/clipping indicator.</extracomment>
+    </message>
+    <message>
+      <source>Phosphor</source>
+      <translation>蛍光グリーン</translation>
     </message>
     <message>
       <source>Piano</source>
@@ -2369,6 +2457,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Plug in your microphone to select a microphone profile</source>
       <translation>マイクを接続すると、マイクプロファイルを選択できます</translation>
+    </message>
+    <message>
+      <source>Plum</source>
+      <translation>プラム</translation>
     </message>
     <message>
       <source>Podcast</source>
@@ -2786,6 +2878,18 @@ Do you want to delete it anyway?</source>
       <translation>ロック</translation>
     </message>
     <message>
+      <source>Rose</source>
+      <translation>ローズ</translation>
+    </message>
+    <message>
+      <source>Sage</source>
+      <translation>セージ</translation>
+    </message>
+    <message>
+      <source>Sand</source>
+      <translation>サンド</translation>
+    </message>
+    <message>
       <source>Save</source>
       <translation>保存</translation>
     </message>
@@ -3032,6 +3136,14 @@ Do you want to delete it anyway?</source>
       <translation>テスト再生バッファサイズの取得</translation>
     </message>
     <message>
+      <source>Sky</source>
+      <translation>スカイ</translation>
+    </message>
+    <message>
+      <source>Slate</source>
+      <translation>スレート</translation>
+    </message>
+    <message>
       <source>Small Speakers</source>
       <translation>小型スピーカー</translation>
     </message>
@@ -3172,6 +3284,10 @@ Do you want to delete it anyway?</source>
       <translation>自動起動</translation>
     </message>
     <message>
+      <source>Steel</source>
+      <translation>スチール</translation>
+    </message>
+    <message>
       <source>Step down</source>
       <translation>値を減らす</translation>
       <extracomment>Decrease the numeric spin-box value by one step; not physical movement.</extracomment>
@@ -3184,6 +3300,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Stereo</source>
       <translation>ステレオ</translation>
+    </message>
+    <message>
+      <source>Stone</source>
+      <translation>ストーン</translation>
     </message>
     <message>
       <source>Stop the microphone calibration before changing the audio driver.</source>
@@ -3692,6 +3812,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Windows will request administrator approval for the signed driver manager. Setup will tell you if a restart is required.</source>
       <translation>Windows は署名済みドライバーマネージャーに対する管理者の承認を求めます。再起動が必要な場合はセットアップが通知します。</translation>
+    </message>
+    <message>
+      <source>Wine</source>
+      <translation>ワイン</translation>
     </message>
     <message>
       <source>Write speaker buffer</source>

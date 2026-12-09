@@ -461,6 +461,10 @@ Deseja excluí-lo mesmo assim?</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
     </message>
     <message>
+      <source>Background color</source>
+      <translation>Cor de fundo</translation>
+    </message>
+    <message>
       <source>Balance</source>
       <extracomment>Left/right audio channel balance. Not bank balance or physical equilibrium.</extracomment>
       <translation>Balanço</translation>
@@ -508,6 +512,10 @@ Deseja excluí-lo mesmo assim?</translation>
       <extracomment>Instrument tuner preset for standard bass-guitar strings.</extracomment>
     </message>
     <message>
+      <source>Black</source>
+      <translation>Preto</translation>
+    </message>
+    <message>
       <source>Blue</source>
       <translation>Azul</translation>
     </message>
@@ -533,12 +541,20 @@ Deseja excluí-lo mesmo assim?</translation>
       <translation>Brilhante</translation>
     </message>
     <message>
+      <source>Brown</source>
+      <translation>Marrom</translation>
+    </message>
+    <message>
       <source>Brown noise</source>
       <translation>Ruído marrom</translation>
     </message>
     <message>
       <source>Browse all equipment profiles / editor</source>
       <translation>Explorar todos os perfis de equipamento / editor</translation>
+    </message>
+    <message>
+      <source>Burgundy</source>
+      <translation>Bordô</translation>
     </message>
     <message>
       <source>Cable packet exceeds its capture buffer</source>
@@ -665,6 +681,10 @@ Deseja excluí-lo mesmo assim?</translation>
       <source>Change to list view mode</source>
       <translation>Alterar para o modo de exibição em lista</translation>
       <extracomment>Qt fallback file chooser caption. Navigation refers to folders/files, never audio playback or signal routing. User filenames and paths must remain unchanged.</extracomment>
+    </message>
+    <message>
+      <source>Changes take effect at once. Dark is SoundCurrent's original look. Follow system switches between Dark and Light with your system setting, and uses High contrast when it is turned on. Any accent color can go with any theme, and is adjusted where needed so text stays readable.</source>
+      <translation>As alterações têm efeito imediato. Escuro é a aparência original do SoundCurrent. Seguir o sistema alterna entre Escuro e Claro conforme a configuração do sistema e usa Alto contraste quando ele está ativado. Qualquer cor de destaque combina com qualquer tema e é ajustada quando necessário para que o texto continue legível.</translation>
     </message>
     <message>
       <source>Channel</source>
@@ -957,6 +977,14 @@ Deseja excluí-lo mesmo assim?</translation>
       <translation>Cor de destaque personalizada, como #RRGGBB</translation>
     </message>
     <message>
+      <source>Custom background</source>
+      <translation>Fundo personalizado</translation>
+    </message>
+    <message>
+      <source>Custom background color, as #RRGGBB</source>
+      <translation>Cor de fundo personalizada, como #RRGGBB</translation>
+    </message>
+    <message>
       <source>Custom color</source>
       <translation>Cor personalizada</translation>
     </message>
@@ -995,6 +1023,10 @@ Deseja excluí-lo mesmo assim?</translation>
     <message>
       <source>Delete this saved custom profile.</source>
       <translation>Excluir este perfil personalizado salvo.</translation>
+    </message>
+    <message>
+      <source>Denim</source>
+      <translation>Jeans</translation>
     </message>
     <message>
       <source>Derivation metadata exceeds 32 KiB.</source>
@@ -1082,6 +1114,10 @@ Deseja excluí-lo mesmo assim?</translation>
       <source>Duplicate Studio route</source>
       <translation>Conexão de áudio do Studio duplicada</translation>
       <extracomment>Same input/output routing edge appears more than once; not duplicated media or road route.</extracomment>
+    </message>
+    <message>
+      <source>Dusk</source>
+      <translation>Crepúsculo</translation>
     </message>
     <message>
       <source>Dynamic Boost</source>
@@ -1229,6 +1265,10 @@ Deseja excluí-lo mesmo assim?</translation>
     <message>
       <source>Equipment type</source>
       <translation>Tipo de equipamento</translation>
+    </message>
+    <message>
+      <source>Espresso</source>
+      <translation>Espresso</translation>
     </message>
     <message>
       <source>Estimate profile</source>
@@ -1397,8 +1437,8 @@ Deseja excluí-lo mesmo assim?</translation>
       <translation>Seguir o sistema</translation>
     </message>
     <message>
-      <source>Follow system switches between light and dark with your system setting, and uses high contrast when it is turned on. Accent colors are adjusted where needed so text stays readable.</source>
-      <translation>Seguir o sistema alterna entre claro e escuro conforme a configuração do sistema e usa alto contraste quando ele está ativado. As cores de destaque são ajustadas quando necessário para que o texto continue legível.</translation>
+      <source>Forest</source>
+      <translation>Floresta</translation>
     </message>
     <message>
       <source>Forward</source>
@@ -1463,6 +1503,10 @@ Deseja excluí-lo mesmo assim?</translation>
       <translation>Dourado</translation>
     </message>
     <message>
+      <source>Graphite</source>
+      <translation>Grafite</translation>
+    </message>
+    <message>
       <source>Gray</source>
       <translation>Cinza</translation>
     </message>
@@ -1481,6 +1525,10 @@ Deseja excluí-lo mesmo assim?</translation>
     <message>
       <source>Headphones</source>
       <translation>Fones de ouvido</translation>
+    </message>
+    <message>
+      <source>Heather</source>
+      <translation>Urze</translation>
     </message>
     <message>
       <source>Help</source>
@@ -1777,6 +1825,10 @@ Deseja excluí-lo mesmo assim?</translation>
       <translation>Idioma e configurações regionais</translation>
     </message>
     <message>
+      <source>Lavender</source>
+      <translation>Lavanda</translation>
+    </message>
+    <message>
       <source>Left</source>
       <translation>Esquerdo</translation>
     </message>
@@ -2034,8 +2086,16 @@ Deseja excluí-lo mesmo assim?</translation>
       <translation>O tempo limite para iniciar o microfone foi excedido</translation>
     </message>
     <message>
+      <source>Midnight</source>
+      <translation>Meia-noite</translation>
+    </message>
+    <message>
       <source>Minimum frequency</source>
       <translation>Frequência mínima</translation>
+    </message>
+    <message>
+      <source>Mint</source>
+      <translation>Menta</translation>
     </message>
     <message>
       <source>Mix</source>
@@ -2048,6 +2108,10 @@ Deseja excluí-lo mesmo assim?</translation>
     <message>
       <source>Mono</source>
       <translation>Mono</translation>
+    </message>
+    <message>
+      <source>Moss</source>
+      <translation>Musgo</translation>
     </message>
     <message>
       <source>Move right for a broader adjustment.</source>
@@ -2087,6 +2151,10 @@ Deseja excluí-lo mesmo assim?</translation>
     <message>
       <source>Natural microphone equalizer on or off</source>
       <translation>Ativar ou desativar equalização natural do microfone</translation>
+    </message>
+    <message>
+      <source>Navy</source>
+      <translation>Azul-marinho</translation>
     </message>
     <message>
       <source>New folder</source>
@@ -2165,6 +2233,10 @@ Deseja excluí-lo mesmo assim?</translation>
     <message>
       <source>OK</source>
       <translation>OK</translation>
+    </message>
+    <message>
+      <source>Ocean</source>
+      <translation>Oceano</translation>
     </message>
     <message>
       <source>Octave</source>
@@ -2278,6 +2350,14 @@ Deseja excluí-lo mesmo assim?</translation>
       <translation>Saída geral</translation>
     </message>
     <message>
+      <source>Pale blue</source>
+      <translation>Azul-claro</translation>
+    </message>
+    <message>
+      <source>Pale green</source>
+      <translation>Verde-claro</translation>
+    </message>
+    <message>
       <source>Palette</source>
       <translation>Paleta</translation>
     </message>
@@ -2285,6 +2365,10 @@ Deseja excluí-lo mesmo assim?</translation>
       <source>Panel speaker</source>
       <translation>Caixa acústica de painel</translation>
       <extracomment>Panel-format speaker category, including planar/electrostatic models; not an application UI panel.</extracomment>
+    </message>
+    <message>
+      <source>Paper</source>
+      <translation>Papel</translation>
     </message>
     <message>
       <source>Parent directory</source>
@@ -2312,6 +2396,10 @@ Deseja excluí-lo mesmo assim?</translation>
       <source>Peaking filter</source>
       <translation>Filtro em sino</translation>
       <extracomment>Bell-shaped parametric EQ filter centered at its frequency; this is not a peak/clipping indicator.</extracomment>
+    </message>
+    <message>
+      <source>Phosphor</source>
+      <translation>Fósforo</translation>
     </message>
     <message>
       <source>Piano</source>
@@ -2369,6 +2457,10 @@ Deseja excluí-lo mesmo assim?</translation>
     <message>
       <source>Plug in your microphone to select a microphone profile</source>
       <translation>Conecte o microfone para selecionar um perfil de microfone</translation>
+    </message>
+    <message>
+      <source>Plum</source>
+      <translation>Ameixa</translation>
     </message>
     <message>
       <source>Podcast</source>
@@ -2786,6 +2878,18 @@ Deseja excluí-lo mesmo assim?</translation>
       <translation>Rock</translation>
     </message>
     <message>
+      <source>Rose</source>
+      <translation>Rosa</translation>
+    </message>
+    <message>
+      <source>Sage</source>
+      <translation>Sálvia</translation>
+    </message>
+    <message>
+      <source>Sand</source>
+      <translation>Areia</translation>
+    </message>
+    <message>
       <source>Save</source>
       <translation>Salvar</translation>
     </message>
@@ -3032,6 +3136,14 @@ Deseja excluí-lo mesmo assim?</translation>
       <translation>Determinar o tamanho do buffer de reprodução de teste</translation>
     </message>
     <message>
+      <source>Sky</source>
+      <translation>Céu</translation>
+    </message>
+    <message>
+      <source>Slate</source>
+      <translation>Ardósia</translation>
+    </message>
+    <message>
       <source>Small Speakers</source>
       <translation>Alto-falantes pequenos</translation>
     </message>
@@ -3172,6 +3284,10 @@ Deseja excluí-lo mesmo assim?</translation>
       <translation>Inicialização</translation>
     </message>
     <message>
+      <source>Steel</source>
+      <translation>Aço</translation>
+    </message>
+    <message>
       <source>Step down</source>
       <translation>Diminuir o valor</translation>
       <extracomment>Decrease the numeric spin-box value by one step; not physical movement.</extracomment>
@@ -3184,6 +3300,10 @@ Deseja excluí-lo mesmo assim?</translation>
     <message>
       <source>Stereo</source>
       <translation>Estéreo</translation>
+    </message>
+    <message>
+      <source>Stone</source>
+      <translation>Pedra</translation>
     </message>
     <message>
       <source>Stop the microphone calibration before changing the audio driver.</source>
@@ -3692,6 +3812,10 @@ Deseja excluí-lo mesmo assim?</translation>
     <message>
       <source>Windows will request administrator approval for the signed driver manager. Setup will tell you if a restart is required.</source>
       <translation>O Windows solicitará aprovação do administrador para o gerenciador de drivers assinado. O instalador informará se é necessário reiniciar.</translation>
+    </message>
+    <message>
+      <source>Wine</source>
+      <translation>Vinho</translation>
     </message>
     <message>
       <source>Write speaker buffer</source>
