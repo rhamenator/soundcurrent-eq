@@ -1,4 +1,5 @@
 #include "responsive_ui.h"
+#include "label_fit_check.h"
 #include "readable_peak.h"
 #include "system_volume_control.h"
 #include <QFontDatabase>
@@ -2426,7 +2427,9 @@ public:
         status_ = new QLabel(SC_TR("Equalizer is off. Your audio uses its normal output."));
         status_->setWordWrap(true);
         status_->setObjectName("status");
-        outputLayout->addWidget(status_);
+        // The status shares the peak readout's row (as in Studio), saving a footer row for the page above.
+        status_->setSizePolicy(QSizePolicy::Ignored, QSizePolicy::Preferred);
+        peakRow->insertWidget(0, status_, 1);
 #ifdef Q_OS_WIN
         auto *driverSetup = new QPushButton(SC_TR("Audio driver setup"));
         driverSetup->setObjectName("audioDriverSetup");
@@ -2887,6 +2890,7 @@ public:
         eqLayout->addWidget(curve_);
 
         bandScroll_ = new BandScrollArea;
+        bandScroll_->setProperty("scrollsSideways", true); // many bands may scroll; the label-fit check allows it
         bandScroll_->setLayoutDirection(Qt::LeftToRight);
         bandScroll_->setWidgetResizable(false);
         // The fixed-width band strip scrolls inside this viewport.  Do not let
@@ -5991,6 +5995,14 @@ int main(int argc, char **argv) {
     if (app.arguments().contains("--localization-ui-test")) {
         auto ownedWindow=std::make_unique<MainWindow>(false);
         auto &window=*ownedWindow;
+        // With --check-label-fit, every visible label, button and content-sized drop-down
+        // must show its whole text at a typical window size in this language.
+        if(app.arguments().contains("--check-label-fit")) {
+            const auto problems=soundcurrent::ui::unfittedTextInApplication(&window);
+            for(const auto &problem:problems)qWarning().noquote()<<problem;
+            if(!problems.isEmpty())qFatal("%lld text controls are too narrow for their text",static_cast<long long>(problems.size()));
+            qInfo("Label fit check passed");
+        }
         if(QCoreApplication::instance()->property("soundcurrentInterfaceLanguage").toString()!=localization.loaded())
             qFatal("Audio helper language does not follow the loaded interface catalog");
         for(const auto &reason:QStringList{"Unsupported Studio profile schema","Studio profile has an invalid numeric field","Studio profile has an invalid boolean field","Invalid Studio channel count","Invalid Studio profile channel count","Invalid Studio channel name or filters","Too many Studio channel filters","Invalid Studio route","Duplicate Studio route","Invalid route indexes or weight","Invalid route number","Too many Studio routes","Invalid filter type","Shared and channel EQ exceed 96 filters; remove some channel filters","Invalid enhancement parameter count","Invalid enhancement parameter type","Enhancements outside supported ranges"})
