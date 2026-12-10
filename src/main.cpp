@@ -2406,7 +2406,10 @@ public:
         auto *peakRow = new QHBoxLayout;
         peakRow->addWidget(peakStatus_, 1);
         outputLayout->addLayout(peakRow);
-        auto *refreshRow = new QHBoxLayout;
+        // Level refresh and peak markers sit at the end of the meter row, saving a footer row
+        // (with taller fonts such as Noto Sans the Equalizer page otherwise needs scrolling).
+        auto *refreshRow = meterRow;
+        refreshRow->addSpacing(8);
         refreshRow->addWidget(new QLabel(SC_TR("Level refresh")));
         levelRefresh_ = new soundcurrent::AcceleratingSpinBox;
         levelRefresh_->setRange(1, 100);
@@ -2422,8 +2425,6 @@ public:
         peakMarkers_->setChecked(QSettings().value("showPeakMarkers", false).toBool());
         refreshRow->addWidget(peakMarkers_);
         overallLevel_->setPeakMarkersEnabled(peakMarkers_->isChecked());
-        refreshRow->addStretch();
-        outputLayout->addLayout(refreshRow);
         status_ = new QLabel(SC_TR("Equalizer is off. Your audio uses its normal output."));
         status_->setWordWrap(true);
         status_->setObjectName("status");
@@ -3273,6 +3274,15 @@ public:
                 QCoreApplication::processEvents();
                 const QRect volumeRect(systemVolume_->slider()->mapTo(this, QPoint()), systemVolume_->slider()->size());
                 if (!systemVolume_->slider()->isVisible() || !rect().contains(volumeRect)) qFatal("System volume is not visible on every tab");
+                {   // Let any deferred layout pass finish before taking the baseline; under load it can land late.
+                    QRect a,b,c;
+                    for(int pass=0;pass<20;++pass){
+                        QCoreApplication::sendPostedEvents(nullptr,QEvent::LayoutRequest);QCoreApplication::processEvents();
+                        const QRect m=overallLevel_->geometry(),t=peakStatus_->geometry(),g=systemVolume_->slider()->geometry();
+                        if(pass && m==a && t==b && g==c)break;
+                        a=m;b=t;c=g;
+                    }
+                }
                 const auto meterGeometry = overallLevel_->geometry();
                 const auto textGeometry = peakStatus_->geometry();
                 for (double peak : {0.0, 0.01, 0.5, 1.2, 0.0}) {
@@ -4069,8 +4079,12 @@ private:
         if(scroll_ && scroll_->widget() && scroll_->viewport()->height()>0){
             auto *content=scroll_->widget();
             const int page=scroll_->viewport()->height();
+            // Measure at the width the page has without its vertical scroll bar: the aim is a page
+            // that fits, which hides the bar. Measuring at the current width made the strip flip
+            // between two sizes as the bar came and went.
+            const int fullWidth=std::max(1,scroll_->width()-2*scroll_->frameWidth());
             const int needed=content->layout() && content->layout()->hasHeightForWidth()
-                ? content->layout()->totalHeightForWidth(scroll_->viewport()->width()) : content->sizeHint().height();
+                ? content->layout()->totalHeightForWidth(fullWidth) : content->sizeHint().height();
             height=height+page-needed;
         }
         height=std::max(std::min(height,kMaxBandStrip),std::max(kMinBandStrip,body->minimumSizeHint().height()));
