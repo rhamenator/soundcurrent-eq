@@ -244,18 +244,6 @@ Wilt u het toch verwijderen?</translation>
       <translation>Amber</translation>
     </message>
     <message>
-      <source>Ambience</source>
-      <translation>Ambiance</translation>
-    </message>
-    <message>
-      <source>Ambience damping</source>
-      <translation>Demping van ambiance</translation>
-    </message>
-    <message>
-      <source>Ambience decay</source>
-      <translation>Uitklinktijd van ambiance</translation>
-    </message>
-    <message>
       <source>Amp details</source>
       <translation>Versterkerdetails</translation>
     </message>
@@ -339,6 +327,10 @@ Wilt u het toch verwijderen?</translation>
       <source>Apply amplifier correction?</source>
       <translation>Versterkercorrectie toepassen?</translation>
       <extracomment>Confirmation title before applying a measured amplifier frequency-response correction. Correction changes EQ, not hardware gain or firmware.</extracomment>
+    </message>
+    <message>
+      <source>Apply changes</source>
+      <translation>Wijzigingen toepassen</translation>
     </message>
     <message>
       <source>Apply only if these conditions match your system.</source>
@@ -499,8 +491,12 @@ Wilt u het toch verwijderen?</translation>
       <translation>Basvermindering</translation>
     </message>
     <message>
-      <source>Bass adds low-frequency weight; Clarity adds high-frequency detail; Ambience adds room reflections; Surround widens stereo; Dynamic Boost compresses and raises quieter material with a peak ceiling. Boosting can increase output level.</source>
-      <translation>Bas geeft gewicht aan lage frequenties; Helderheid voegt detail toe aan hoge frequenties; Ambiance voegt kamerreflecties toe; Surround verbreedt het stereobeeld; Dynamische versterking comprimeert en versterkt zachter materiaal met een pieklimiet. Versterking kan het uitgangsniveau verhogen.</translation>
+      <source>Bass enhancement</source>
+      <translation>Basversterking</translation>
+    </message>
+    <message>
+      <source>Bass enhancement adds low-frequency weight; Presence adds upper-frequency detail; Stereo width widens the stereo image; Room reverb adds room reflections; Compression evens out levels and raises quieter passages under a peak ceiling. These can raise the output level.</source>
+      <translation>Basversterking geeft de lage tonen meer gewicht; presence voegt detail toe aan de hoge tonen; stereobreedte verbreedt het stereobeeld; ruimtegalm voegt reflecties van de ruimte toe; compressie vlakt niveaus af en tilt zachtere passages op onder een piekplafond. Deze effecten kunnen het uitgangsniveau verhogen.</translation>
     </message>
     <message>
       <source>Bass frequency</source>
@@ -747,10 +743,6 @@ Wilt u het toch verwijderen?</translation>
       <translation>Helderheid</translation>
     </message>
     <message>
-      <source>Clarity frequency</source>
-      <translation>Frequentie van helderheid</translation>
-    </message>
-    <message>
       <source>Classical</source>
       <translation>Klassiek</translation>
     </message>
@@ -787,6 +779,26 @@ Wilt u het toch verwijderen?</translation>
       <source>Combined speaker/amplifier/microphone/room response; not an isolated equipment measurement. %1 / %2</source>
       <translation>Gecombineerde respons van luidspreker/versterker/microfoon/ruimte; geen afzonderlijke meting van een apparaat. %1 / %2</translation>
       <extracomment>New authored measurement condition note. %1 and %2 preserve input/output device captions. Does not claim independent speaker or microphone calibration.</extracomment>
+    </message>
+    <message>
+      <source>Compression</source>
+      <translation>Compressie</translation>
+    </message>
+    <message>
+      <source>Compressor attack</source>
+      <translation>Compressor-attack</translation>
+    </message>
+    <message>
+      <source>Compressor ratio</source>
+      <translation>Compressor-ratio</translation>
+    </message>
+    <message>
+      <source>Compressor release</source>
+      <translation>Compressor-release</translation>
+    </message>
+    <message>
+      <source>Compressor threshold</source>
+      <translation>Compressordrempel</translation>
     </message>
     <message>
       <source>Conditions</source>
@@ -1120,34 +1132,6 @@ Wilt u het toch verwijderen?</translation>
       <translation>Schemer</translation>
     </message>
     <message>
-      <source>Dynamic Boost</source>
-      <translation>Dynamische versterking</translation>
-    </message>
-    <message>
-      <source>Dynamics attack</source>
-      <translation>Aanspreektijd van compressor</translation>
-    </message>
-    <message>
-      <source>Dynamics ceiling</source>
-      <translation>Pieklimiet van compressor</translation>
-    </message>
-    <message>
-      <source>Dynamics makeup</source>
-      <translation>Compensatieversterking van compressor</translation>
-    </message>
-    <message>
-      <source>Dynamics ratio</source>
-      <translation>Compressieverhouding</translation>
-    </message>
-    <message>
-      <source>Dynamics release</source>
-      <translation>Hersteltijd van compressor</translation>
-    </message>
-    <message>
-      <source>Dynamics threshold</source>
-      <translation>Compressordrempel</translation>
-    </message>
-    <message>
       <source>Edit / save copy</source>
       <translation>Bewerken / kopie opslaan</translation>
     </message>
@@ -1162,6 +1146,10 @@ Wilt u het toch verwijderen?</translation>
     <message>
       <source>Electronic</source>
       <translation>Elektronisch</translation>
+    </message>
+    <message>
+      <source>Enhancements</source>
+      <translation>Geluidseffecten</translation>
     </message>
     <message>
       <source>Enhancements outside supported ranges</source>
@@ -1342,6 +1330,10 @@ Wilt u het toch verwijderen?</translation>
     <message>
       <source>Expanded test language</source>
       <translation>Testtaal met uitgerekte tekst</translation>
+    </message>
+    <message>
+      <source>Expansion / compression</source>
+      <translation>Expansie / compressie</translation>
     </message>
     <message>
       <source>Expected a JSON equipment profile. Import response text using the response import button.</source>
@@ -1554,6 +1546,10 @@ Wilt u het toch verwijderen?</translation>
     <message>
       <source>History length</source>
       <translation>Geschiedenisduur</translation>
+    </message>
+    <message>
+      <source>How many decibels the graph shows below its top. Raise it to see the noise floor. Ctrl+wheel on the graph changes it too.</source>
+      <translation>Hoeveel decibel de grafiek onder de bovenkant toont. Verhoog dit om de ruisvloer te zien. Ctrl+scrollwiel op de grafiek wijzigt het ook.</translation>
     </message>
     <message>
       <source>I understand that unknown room, microphone, clothing and placement effects remain in this estimate.</source>
@@ -1853,6 +1849,10 @@ Wilt u het toch verwijderen?</translation>
       <translation>Licht</translation>
     </message>
     <message>
+      <source>Limiter</source>
+      <translation>Limiter</translation>
+    </message>
+    <message>
       <source>Linear</source>
       <translation>Lineair</translation>
     </message>
@@ -1913,6 +1913,10 @@ Wilt u het toch verwijderen?</translation>
       <source>Low-shelf filter</source>
       <translation>Low-shelffilter</translation>
       <extracomment>Shelving EQ: raise/lower the low-frequency region. Do not translate as low-pass; it is not a cutoff filter.</extracomment>
+    </message>
+    <message>
+      <source>Makeup gain</source>
+      <translation>Make-upversterking</translation>
     </message>
     <message>
       <source>Manage profiles</source>
@@ -2128,6 +2132,10 @@ Wilt u het toch verwijderen?</translation>
     <message>
       <source>Music mode</source>
       <translation>Muziekmodus</translation>
+    </message>
+    <message>
+      <source>Mute</source>
+      <translation>Dempen</translation>
     </message>
     <message>
       <source>My equipment</source>
@@ -2385,6 +2393,10 @@ Wilt u het toch verwijderen?</translation>
       <translation>Pauzeer verwerking en open de audio-instellingen. De app blijft geopend en meldt het resultaat. Start Windows opnieuw na het installeren van de driver.</translation>
     </message>
     <message>
+      <source>Peak ceiling</source>
+      <translation>Piekplafond</translation>
+    </message>
+    <message>
       <source>Peak hold</source>
       <translation>Piek vasthouden</translation>
     </message>
@@ -2487,6 +2499,14 @@ Wilt u het toch verwijderen?</translation>
     <message>
       <source>Post gain value in decibels</source>
       <translation>Eindversterkingswaarde in decibel</translation>
+    </message>
+    <message>
+      <source>Presence</source>
+      <translation>Presence</translation>
+    </message>
+    <message>
+      <source>Presence frequency</source>
+      <translation>Presence-frequentie</translation>
     </message>
     <message>
       <source>Preset name:</source>
@@ -2846,6 +2866,10 @@ Wilt u het toch verwijderen?</translation>
       <translation>Start Windows opnieuw voordat u de equalizer of VB-CABLE-instellingen gebruikt. Wijzigingen aan de audiodriver vereisen een herstart van het systeem.</translation>
     </message>
     <message>
+      <source>Restart now in the selected language and formats. Audio pauses briefly while the app restarts.</source>
+      <translation>Nu opnieuw starten met de gekozen taal en notaties. Het geluid valt kort weg terwijl de app opnieuw start.</translation>
+    </message>
+    <message>
       <source>Restore Defaults</source>
       <translation>Standaardinstellingen herstellen</translation>
     </message>
@@ -2862,6 +2886,14 @@ Wilt u het toch verwijderen?</translation>
       <translation>Opnieuw proberen</translation>
     </message>
     <message>
+      <source>Reverb damping</source>
+      <translation>Galmdemping</translation>
+    </message>
+    <message>
+      <source>Reverb decay</source>
+      <translation>Galmuitsterftijd</translation>
+    </message>
+    <message>
       <source>Review estimated profile</source>
       <translation>Geschat profiel bekijken</translation>
     </message>
@@ -2876,6 +2908,10 @@ Wilt u het toch verwijderen?</translation>
     <message>
       <source>Rock</source>
       <translation>Rock</translation>
+    </message>
+    <message>
+      <source>Room reverb</source>
+      <translation>Ruimtegalm</translation>
     </message>
     <message>
       <source>Rose</source>
@@ -3302,6 +3338,10 @@ Wilt u het toch verwijderen?</translation>
       <translation>Stereo</translation>
     </message>
     <message>
+      <source>Stereo width</source>
+      <translation>Stereobreedte</translation>
+    </message>
+    <message>
       <source>Stone</source>
       <translation>Steen</translation>
     </message>
@@ -3336,10 +3376,6 @@ Wilt u het toch verwijderen?</translation>
       <translation>Voorgestelde wijzigingen aan de weergave-EQ</translation>
     </message>
     <message>
-      <source>Surround Sound</source>
-      <translation>Surroundgeluid</translation>
-    </message>
-    <message>
       <source>Surround speaker</source>
       <translation>Surroundluidspreker</translation>
       <extracomment>Speaker used for surround audio channels; not an app surround-mode toggle.</extracomment>
@@ -3351,6 +3387,10 @@ Wilt u het toch verwijderen?</translation>
     <message>
       <source>System response profile editor opened. Saved profiles are available in the equipment library.</source>
       <translation>Systeemresponsprofieleditor geopend. Opgeslagen profielen zijn beschikbaar in de apparatuurbibliotheek.</translation>
+    </message>
+    <message>
+      <source>System volume</source>
+      <translation>Systeemvolume</translation>
     </message>
     <message>
       <source>TV Dialogue</source>

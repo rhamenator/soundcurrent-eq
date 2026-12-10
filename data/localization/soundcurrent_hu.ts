@@ -244,18 +244,6 @@ Mindenképp törölni szeretné?</translation>
       <translation>Borostyán</translation>
     </message>
     <message>
-      <source>Ambience</source>
-      <translation>Térérzet</translation>
-    </message>
-    <message>
-      <source>Ambience damping</source>
-      <translation>Térérzet csillapítása</translation>
-    </message>
-    <message>
-      <source>Ambience decay</source>
-      <translation>Térérzet lecsengési ideje</translation>
-    </message>
-    <message>
       <source>Amp details</source>
       <translation>Erősítő részletei</translation>
     </message>
@@ -339,6 +327,10 @@ Mindenképp törölni szeretné?</translation>
       <source>Apply amplifier correction?</source>
       <translation>Alkalmazza az erősítő korrekcióját?</translation>
       <extracomment>Confirmation title before applying a measured amplifier frequency-response correction. Correction changes EQ, not hardware gain or firmware.</extracomment>
+    </message>
+    <message>
+      <source>Apply changes</source>
+      <translation>Módosítások alkalmazása</translation>
     </message>
     <message>
       <source>Apply only if these conditions match your system.</source>
@@ -499,8 +491,12 @@ Mindenképp törölni szeretné?</translation>
       <translation>Basszuscsökkentés</translation>
     </message>
     <message>
-      <source>Bass adds low-frequency weight; Clarity adds high-frequency detail; Ambience adds room reflections; Surround widens stereo; Dynamic Boost compresses and raises quieter material with a peak ceiling. Boosting can increase output level.</source>
-      <translation>A Basszus súlyt ad az alacsony frekvenciáknak; a Tisztaság részleteket ad a magas frekvenciáknak; a Térérzet szobai visszaverődéseket ad hozzá; a Surround szélesíti a sztereóképet; a Dinamikus erősítés kompresszálja és emeli a halkabb anyagot, csúcsszinthatárral. A kiemelés növelheti a kimeneti szintet.</translation>
+      <source>Bass enhancement</source>
+      <translation>Basszuskiemelés</translation>
+    </message>
+    <message>
+      <source>Bass enhancement adds low-frequency weight; Presence adds upper-frequency detail; Stereo width widens the stereo image; Room reverb adds room reflections; Compression evens out levels and raises quieter passages under a peak ceiling. These can raise the output level.</source>
+      <translation>A basszuskiemelés súlyt ad a mély frekvenciáknak; a jelenlét részletességet ad a magas frekvenciáknak; a sztereószélesség kiszélesíti a sztereóképet; a teremzengés helyiségreflexiókat ad hozzá; a kompresszió kiegyenlíti a szinteket, és csúcsplafon alatt megemeli a halkabb részeket. Ezek növelhetik a kimeneti szintet.</translation>
     </message>
     <message>
       <source>Bass frequency</source>
@@ -747,10 +743,6 @@ Mindenképp törölni szeretné?</translation>
       <translation>Tisztaság</translation>
     </message>
     <message>
-      <source>Clarity frequency</source>
-      <translation>Tisztaság frekvenciája</translation>
-    </message>
-    <message>
       <source>Classical</source>
       <translation>Klasszikus</translation>
     </message>
@@ -787,6 +779,26 @@ Mindenképp törölni szeretné?</translation>
       <source>Combined speaker/amplifier/microphone/room response; not an isolated equipment measurement. %1 / %2</source>
       <translation>A hangszórók/erősítő/mikrofon/szoba együttes frekvenciamenete; nem egyetlen eszköz külön mérése. %1 / %2</translation>
       <extracomment>New authored measurement condition note. %1 and %2 preserve input/output device captions. Does not claim independent speaker or microphone calibration.</extracomment>
+    </message>
+    <message>
+      <source>Compression</source>
+      <translation>Kompresszió</translation>
+    </message>
+    <message>
+      <source>Compressor attack</source>
+      <translation>Kompresszor felfutása</translation>
+    </message>
+    <message>
+      <source>Compressor ratio</source>
+      <translation>Kompresszor aránya</translation>
+    </message>
+    <message>
+      <source>Compressor release</source>
+      <translation>Kompresszor lecsengése</translation>
+    </message>
+    <message>
+      <source>Compressor threshold</source>
+      <translation>Kompresszor küszöbe</translation>
     </message>
     <message>
       <source>Conditions</source>
@@ -1120,34 +1132,6 @@ Mindenképp törölni szeretné?</translation>
       <translation>Alkonyat</translation>
     </message>
     <message>
-      <source>Dynamic Boost</source>
-      <translation>Dinamikus erősítés</translation>
-    </message>
-    <message>
-      <source>Dynamics attack</source>
-      <translation>Dinamika felfutási ideje</translation>
-    </message>
-    <message>
-      <source>Dynamics ceiling</source>
-      <translation>Dinamika csúcsszinthatára</translation>
-    </message>
-    <message>
-      <source>Dynamics makeup</source>
-      <translation>Dinamika kompenzációs erősítése</translation>
-    </message>
-    <message>
-      <source>Dynamics ratio</source>
-      <translation>Dinamika kompressziós aránya</translation>
-    </message>
-    <message>
-      <source>Dynamics release</source>
-      <translation>Dinamika elengedési ideje</translation>
-    </message>
-    <message>
-      <source>Dynamics threshold</source>
-      <translation>Dinamika küszöbe</translation>
-    </message>
-    <message>
       <source>Edit / save copy</source>
       <translation>Szerkesztés / másolat mentése</translation>
     </message>
@@ -1162,6 +1146,10 @@ Mindenképp törölni szeretné?</translation>
     <message>
       <source>Electronic</source>
       <translation>Elektronikus</translation>
+    </message>
+    <message>
+      <source>Enhancements</source>
+      <translation>Hangjavítások</translation>
     </message>
     <message>
       <source>Enhancements outside supported ranges</source>
@@ -1342,6 +1330,10 @@ Mindenképp törölni szeretné?</translation>
     <message>
       <source>Expanded test language</source>
       <translation>Kibővített tesztnyelv</translation>
+    </message>
+    <message>
+      <source>Expansion / compression</source>
+      <translation>Expanzió / kompresszió</translation>
     </message>
     <message>
       <source>Expected a JSON equipment profile. Import response text using the response import button.</source>
@@ -1554,6 +1546,10 @@ Mindenképp törölni szeretné?</translation>
     <message>
       <source>History length</source>
       <translation>Előzmények időtartama</translation>
+    </message>
+    <message>
+      <source>How many decibels the graph shows below its top. Raise it to see the noise floor. Ctrl+wheel on the graph changes it too.</source>
+      <translation>Hány decibelt mutat a grafikon a felső széle alatt. Növelje, hogy lássa a zajszintet. A grafikon fölött a Ctrl+görgő is módosítja.</translation>
     </message>
     <message>
       <source>I understand that unknown room, microphone, clothing and placement effects remain in this estimate.</source>
@@ -1853,6 +1849,10 @@ Mindenképp törölni szeretné?</translation>
       <translation>Világos</translation>
     </message>
     <message>
+      <source>Limiter</source>
+      <translation>Limiter</translation>
+    </message>
+    <message>
       <source>Linear</source>
       <translation>Lineáris</translation>
     </message>
@@ -1913,6 +1913,10 @@ Mindenképp törölni szeretné?</translation>
       <source>Low-shelf filter</source>
       <translation>Mély polcszűrő</translation>
       <extracomment>Shelving EQ: raise/lower the low-frequency region. Do not translate as low-pass; it is not a cutoff filter.</extracomment>
+    </message>
+    <message>
+      <source>Makeup gain</source>
+      <translation>Kiegyenlítő erősítés</translation>
     </message>
     <message>
       <source>Manage profiles</source>
@@ -2128,6 +2132,10 @@ Mindenképp törölni szeretné?</translation>
     <message>
       <source>Music mode</source>
       <translation>Zenei mód</translation>
+    </message>
+    <message>
+      <source>Mute</source>
+      <translation>Némítás</translation>
     </message>
     <message>
       <source>My equipment</source>
@@ -2385,6 +2393,10 @@ Mindenképp törölni szeretné?</translation>
       <translation>A feldolgozás szüneteltetése és a hangbeállítás megnyitása. Az alkalmazás nyitva marad és jelzi az eredményt. Az illesztőprogram telepítése után indítsa újra a Windowst.</translation>
     </message>
     <message>
+      <source>Peak ceiling</source>
+      <translation>Csúcsplafon</translation>
+    </message>
+    <message>
       <source>Peak hold</source>
       <translation>Csúcsérték tartása</translation>
     </message>
@@ -2487,6 +2499,14 @@ Mindenképp törölni szeretné?</translation>
     <message>
       <source>Post gain value in decibels</source>
       <translation>Utóerősítés értéke decibelben</translation>
+    </message>
+    <message>
+      <source>Presence</source>
+      <translation>Jelenlét</translation>
+    </message>
+    <message>
+      <source>Presence frequency</source>
+      <translation>Jelenléti frekvencia</translation>
     </message>
     <message>
       <source>Preset name:</source>
@@ -2846,6 +2866,10 @@ Mindenképp törölni szeretné?</translation>
       <translation>A hangszínszabályzó vagy a VB-CABLE-beállítások használata előtt indítsa újra a Windowst. A hangillesztőprogram változásai rendszer-újraindítást igényelnek.</translation>
     </message>
     <message>
+      <source>Restart now in the selected language and formats. Audio pauses briefly while the app restarts.</source>
+      <translation>Újraindítás most a kiválasztott nyelvvel és formátumokkal. Az alkalmazás újraindítása alatt a hang rövid időre megszakad.</translation>
+    </message>
+    <message>
       <source>Restore Defaults</source>
       <translation>Alapértékek visszaállítása</translation>
     </message>
@@ -2862,6 +2886,14 @@ Mindenképp törölni szeretné?</translation>
       <translation>Újra</translation>
     </message>
     <message>
+      <source>Reverb damping</source>
+      <translation>Zengéscsillapítás</translation>
+    </message>
+    <message>
+      <source>Reverb decay</source>
+      <translation>Zengés lecsengése</translation>
+    </message>
+    <message>
       <source>Review estimated profile</source>
       <translation>Becsült profil áttekintése</translation>
     </message>
@@ -2876,6 +2908,10 @@ Mindenképp törölni szeretné?</translation>
     <message>
       <source>Rock</source>
       <translation>Rock</translation>
+    </message>
+    <message>
+      <source>Room reverb</source>
+      <translation>Teremzengés</translation>
     </message>
     <message>
       <source>Rose</source>
@@ -3302,6 +3338,10 @@ Mindenképp törölni szeretné?</translation>
       <translation>Sztereó</translation>
     </message>
     <message>
+      <source>Stereo width</source>
+      <translation>Sztereószélesség</translation>
+    </message>
+    <message>
       <source>Stone</source>
       <translation>Kő</translation>
     </message>
@@ -3336,10 +3376,6 @@ Mindenképp törölni szeretné?</translation>
       <translation>Javasolt módosítások a lejátszási EQ-hoz</translation>
     </message>
     <message>
-      <source>Surround Sound</source>
-      <translation>Surround hang</translation>
-    </message>
-    <message>
       <source>Surround speaker</source>
       <translation>Surround hangsugárzó</translation>
       <extracomment>Speaker used for surround audio channels; not an app surround-mode toggle.</extracomment>
@@ -3351,6 +3387,10 @@ Mindenképp törölni szeretné?</translation>
     <message>
       <source>System response profile editor opened. Saved profiles are available in the equipment library.</source>
       <translation>A rendszer-frekvenciamenetprofil szerkesztője megnyílt. A mentett profilok az eszközkönyvtárban érhetők el.</translation>
+    </message>
+    <message>
+      <source>System volume</source>
+      <translation>Rendszerhangerő</translation>
     </message>
     <message>
       <source>TV Dialogue</source>

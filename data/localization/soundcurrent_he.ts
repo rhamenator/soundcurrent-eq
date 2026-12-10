@@ -244,18 +244,6 @@ Do you want to delete it anyway?</source>
       <translation>ענבר</translation>
     </message>
     <message>
-      <source>Ambience</source>
-      <translation>אווירה אקוסטית</translation>
-    </message>
-    <message>
-      <source>Ambience damping</source>
-      <translation>ריסון האווירה האקוסטית</translation>
-    </message>
-    <message>
-      <source>Ambience decay</source>
-      <translation>זמן דעיכת האווירה האקוסטית</translation>
-    </message>
-    <message>
       <source>Amp details</source>
       <translation>פרטי המגבר</translation>
     </message>
@@ -339,6 +327,10 @@ Do you want to delete it anyway?</source>
       <source>Apply amplifier correction?</source>
       <translation>להחיל תיקון למגבר?</translation>
       <extracomment>Confirmation title before applying a measured amplifier frequency-response correction. Correction changes EQ, not hardware gain or firmware.</extracomment>
+    </message>
+    <message>
+      <source>Apply changes</source>
+      <translation>החלת השינויים</translation>
     </message>
     <message>
       <source>Apply only if these conditions match your system.</source>
@@ -499,8 +491,12 @@ Do you want to delete it anyway?</source>
       <translation>הפחתת בס</translation>
     </message>
     <message>
-      <source>Bass adds low-frequency weight; Clarity adds high-frequency detail; Ambience adds room reflections; Surround widens stereo; Dynamic Boost compresses and raises quieter material with a peak ceiling. Boosting can increase output level.</source>
-      <translation>בס מוסיף משקל לתדרים נמוכים; בהירות מוסיפה פירוט לתדרים גבוהים; אווירה אקוסטית מוסיפה החזרי חדר; סראונד מרחיב את הסטריאו; הגברה דינמית דוחסת ומגבירה חומר חלש יותר עם תקרת שיא. הגברה עלולה להעלות את רמת היציאה.</translation>
+      <source>Bass enhancement</source>
+      <translation>הגברת בס</translation>
+    </message>
+    <message>
+      <source>Bass enhancement adds low-frequency weight; Presence adds upper-frequency detail; Stereo width widens the stereo image; Room reverb adds room reflections; Compression evens out levels and raises quieter passages under a peak ceiling. These can raise the output level.</source>
+      <translation>הגברת בס מוסיפה משקל לתדרים הנמוכים; נוכחות מוסיפה פירוט לתדרים הגבוהים; רוחב סטריאו מרחיב את התמונה הסטריאופונית; הדהוד חדר מוסיף החזרים מהחדר; דחיסה מאזנת את הרמות ומגבירה קטעים שקטים יותר מתחת לתקרת שיא. הם עלולים להעלות את רמת הפלט.</translation>
     </message>
     <message>
       <source>Bass frequency</source>
@@ -747,10 +743,6 @@ Do you want to delete it anyway?</source>
       <translation>בהירות</translation>
     </message>
     <message>
-      <source>Clarity frequency</source>
-      <translation>תדר הבהירות</translation>
-    </message>
-    <message>
       <source>Classical</source>
       <translation>מוזיקה קלאסית</translation>
     </message>
@@ -787,6 +779,26 @@ Do you want to delete it anyway?</source>
       <source>Combined speaker/amplifier/microphone/room response; not an isolated equipment measurement. %1 / %2</source>
       <translation>תגובה משולבת של הרמקולים/המגבר/המיקרופון/החדר; זו אינה מדידה נפרדת של ציוד יחיד. %1 / %2</translation>
       <extracomment>New authored measurement condition note. %1 and %2 preserve input/output device captions. Does not claim independent speaker or microphone calibration.</extracomment>
+    </message>
+    <message>
+      <source>Compression</source>
+      <translation>דחיסה</translation>
+    </message>
+    <message>
+      <source>Compressor attack</source>
+      <translation>זמן התקפה של המדחס</translation>
+    </message>
+    <message>
+      <source>Compressor ratio</source>
+      <translation>יחס המדחס</translation>
+    </message>
+    <message>
+      <source>Compressor release</source>
+      <translation>זמן שחרור של המדחס</translation>
+    </message>
+    <message>
+      <source>Compressor threshold</source>
+      <translation>סף המדחס</translation>
     </message>
     <message>
       <source>Conditions</source>
@@ -1120,34 +1132,6 @@ Do you want to delete it anyway?</source>
       <translation>דמדומים</translation>
     </message>
     <message>
-      <source>Dynamic Boost</source>
-      <translation>הגברה דינמית</translation>
-    </message>
-    <message>
-      <source>Dynamics attack</source>
-      <translation>זמן התקיפה של עיבוד הדינמיקה</translation>
-    </message>
-    <message>
-      <source>Dynamics ceiling</source>
-      <translation>תקרת עיבוד הדינמיקה</translation>
-    </message>
-    <message>
-      <source>Dynamics makeup</source>
-      <translation>הגבר הפיצוי של עיבוד הדינמיקה</translation>
-    </message>
-    <message>
-      <source>Dynamics ratio</source>
-      <translation>יחס עיבוד הדינמיקה</translation>
-    </message>
-    <message>
-      <source>Dynamics release</source>
-      <translation>זמן השחרור של עיבוד הדינמיקה</translation>
-    </message>
-    <message>
-      <source>Dynamics threshold</source>
-      <translation>סף עיבוד הדינמיקה</translation>
-    </message>
-    <message>
       <source>Edit / save copy</source>
       <translation>עריכה / שמירת עותק</translation>
     </message>
@@ -1162,6 +1146,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Electronic</source>
       <translation>מוזיקה אלקטרונית</translation>
+    </message>
+    <message>
+      <source>Enhancements</source>
+      <translation>שיפורי שמע</translation>
     </message>
     <message>
       <source>Enhancements outside supported ranges</source>
@@ -1342,6 +1330,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Expanded test language</source>
       <translation>שפת בדיקה עם טקסט מורחב</translation>
+    </message>
+    <message>
+      <source>Expansion / compression</source>
+      <translation>הרחבה / דחיסה</translation>
     </message>
     <message>
       <source>Expected a JSON equipment profile. Import response text using the response import button.</source>
@@ -1554,6 +1546,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>History length</source>
       <translation>משך היסטוריה</translation>
+    </message>
+    <message>
+      <source>How many decibels the graph shows below its top. Raise it to see the noise floor. Ctrl+wheel on the graph changes it too.</source>
+      <translation>כמה דציבלים הגרף מציג מתחת לקצה העליון שלו. הגדילו את הערך כדי לראות את רצפת הרעש. גם Ctrl+גלגלת העכבר על הגרף משנה אותו.</translation>
     </message>
     <message>
       <source>I understand that unknown room, microphone, clothing and placement effects remain in this estimate.</source>
@@ -1853,6 +1849,10 @@ Do you want to delete it anyway?</source>
       <translation>בהיר</translation>
     </message>
     <message>
+      <source>Limiter</source>
+      <translation>מגביל</translation>
+    </message>
+    <message>
       <source>Linear</source>
       <translation>ליניארי</translation>
     </message>
@@ -1913,6 +1913,10 @@ Do you want to delete it anyway?</source>
       <source>Low-shelf filter</source>
       <translation>מסנן מדף לתדרים נמוכים</translation>
       <extracomment>Shelving EQ: raise/lower the low-frequency region. Do not translate as low-pass; it is not a cutoff filter.</extracomment>
+    </message>
+    <message>
+      <source>Makeup gain</source>
+      <translation>הגבר פיצוי</translation>
     </message>
     <message>
       <source>Manage profiles</source>
@@ -2128,6 +2132,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Music mode</source>
       <translation>מצב מוזיקה</translation>
+    </message>
+    <message>
+      <source>Mute</source>
+      <translation>השתקה</translation>
     </message>
     <message>
       <source>My equipment</source>
@@ -2385,6 +2393,10 @@ Do you want to delete it anyway?</source>
       <translation>השהיית העיבוד ופתיחת הגדרת השמע. האפליקציה נשארת פתוחה ומדווחת על התוצאה. יש להפעיל מחדש את Windows לאחר התקנת מנהל ההתקן.</translation>
     </message>
     <message>
+      <source>Peak ceiling</source>
+      <translation>תקרת שיא</translation>
+    </message>
+    <message>
       <source>Peak hold</source>
       <translation>החזקת שיאים</translation>
     </message>
@@ -2487,6 +2499,14 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Post gain value in decibels</source>
       <translation>ערך ההגבר לאחר העיבוד בדציבלים</translation>
+    </message>
+    <message>
+      <source>Presence</source>
+      <translation>נוכחות</translation>
+    </message>
+    <message>
+      <source>Presence frequency</source>
+      <translation>תדר נוכחות</translation>
     </message>
     <message>
       <source>Preset name:</source>
@@ -2846,6 +2866,10 @@ Do you want to delete it anyway?</source>
       <translation>יש להפעיל מחדש את Windows לפני השימוש באקולייזר או בהגדרות VB-CABLE. שינויים במנהל התקן השמע דורשים הפעלה מחדש של המערכת.</translation>
     </message>
     <message>
+      <source>Restart now in the selected language and formats. Audio pauses briefly while the app restarts.</source>
+      <translation>הפעלה מחדש עכשיו בשפה ובתבניות שנבחרו. השמע נקטע לזמן קצר בזמן שהיישום מופעל מחדש.</translation>
+    </message>
+    <message>
       <source>Restore Defaults</source>
       <translation>שחזור ברירות המחדל</translation>
     </message>
@@ -2862,6 +2886,14 @@ Do you want to delete it anyway?</source>
       <translation>ניסיון חוזר</translation>
     </message>
     <message>
+      <source>Reverb damping</source>
+      <translation>ריסון הדהוד</translation>
+    </message>
+    <message>
+      <source>Reverb decay</source>
+      <translation>דעיכת הדהוד</translation>
+    </message>
+    <message>
       <source>Review estimated profile</source>
       <translation>סקירת הפרופיל המוערך</translation>
     </message>
@@ -2876,6 +2908,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Rock</source>
       <translation>רוק</translation>
+    </message>
+    <message>
+      <source>Room reverb</source>
+      <translation>הדהוד חדר</translation>
     </message>
     <message>
       <source>Rose</source>
@@ -3302,6 +3338,10 @@ Do you want to delete it anyway?</source>
       <translation>סטריאו</translation>
     </message>
     <message>
+      <source>Stereo width</source>
+      <translation>רוחב סטריאו</translation>
+    </message>
+    <message>
       <source>Stone</source>
       <translation>אבן</translation>
     </message>
@@ -3336,10 +3376,6 @@ Do you want to delete it anyway?</source>
       <translation>שינויים מוצעים באקולייזר ההשמעה</translation>
     </message>
     <message>
-      <source>Surround Sound</source>
-      <translation>צליל היקפי</translation>
-    </message>
-    <message>
       <source>Surround speaker</source>
       <translation>רמקול סראונד</translation>
       <extracomment>Speaker used for surround audio channels; not an app surround-mode toggle.</extracomment>
@@ -3351,6 +3387,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>System response profile editor opened. Saved profiles are available in the equipment library.</source>
       <translation>עורך פרופיל תגובת המערכת נפתח. פרופילים שנשמרו זמינים בספריית הציוד.</translation>
+    </message>
+    <message>
+      <source>System volume</source>
+      <translation>עוצמת הקול של המערכת</translation>
     </message>
     <message>
       <source>TV Dialogue</source>

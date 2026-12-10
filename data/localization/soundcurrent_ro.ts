@@ -244,18 +244,6 @@ Doriți să îl ștergeți totuși?</translation>
       <translation>Chihlimbar</translation>
     </message>
     <message>
-      <source>Ambience</source>
-      <translation>Ambianță</translation>
-    </message>
-    <message>
-      <source>Ambience damping</source>
-      <translation>Amortizarea ambianței</translation>
-    </message>
-    <message>
-      <source>Ambience decay</source>
-      <translation>Timpul de stingere al ambianței</translation>
-    </message>
-    <message>
       <source>Amp details</source>
       <translation>Detalii amplificator</translation>
     </message>
@@ -339,6 +327,10 @@ Doriți să îl ștergeți totuși?</translation>
       <source>Apply amplifier correction?</source>
       <translation>Aplicați corecția amplificatorului?</translation>
       <extracomment>Confirmation title before applying a measured amplifier frequency-response correction. Correction changes EQ, not hardware gain or firmware.</extracomment>
+    </message>
+    <message>
+      <source>Apply changes</source>
+      <translation>Aplică modificările</translation>
     </message>
     <message>
       <source>Apply only if these conditions match your system.</source>
@@ -499,8 +491,12 @@ Doriți să îl ștergeți totuși?</translation>
       <translation>Atenuare bas</translation>
     </message>
     <message>
-      <source>Bass adds low-frequency weight; Clarity adds high-frequency detail; Ambience adds room reflections; Surround widens stereo; Dynamic Boost compresses and raises quieter material with a peak ceiling. Boosting can increase output level.</source>
-      <translation>Basul adaugă greutate frecvențelor joase; Claritatea adaugă detalii frecvențelor înalte; Ambianța adaugă reflexii de cameră; Surround lărgește imaginea stereo; Amplificarea dinamică comprimă și ridică materialul mai încet, cu o limită superioară a vârfurilor. Amplificarea poate crește nivelul de ieșire.</translation>
+      <source>Bass enhancement</source>
+      <translation>Amplificarea basului</translation>
+    </message>
+    <message>
+      <source>Bass enhancement adds low-frequency weight; Presence adds upper-frequency detail; Stereo width widens the stereo image; Room reverb adds room reflections; Compression evens out levels and raises quieter passages under a peak ceiling. These can raise the output level.</source>
+      <translation>Amplificarea basului adaugă greutate frecvențelor joase; prezența adaugă detaliu frecvențelor înalte; lățimea stereo lărgește imaginea stereo; reverberația camerei adaugă reflexii ale camerei; compresia uniformizează nivelurile și ridică pasajele mai încete sub un plafon de vârf. Acestea pot crește nivelul de ieșire.</translation>
     </message>
     <message>
       <source>Bass frequency</source>
@@ -747,10 +743,6 @@ Doriți să îl ștergeți totuși?</translation>
       <translation>Claritate</translation>
     </message>
     <message>
-      <source>Clarity frequency</source>
-      <translation>Frecvență claritate</translation>
-    </message>
-    <message>
       <source>Classical</source>
       <translation>Clasic</translation>
     </message>
@@ -787,6 +779,26 @@ Doriți să îl ștergeți totuși?</translation>
       <source>Combined speaker/amplifier/microphone/room response; not an isolated equipment measurement. %1 / %2</source>
       <translation>Răspuns combinat al boxelor/amplificatorului/microfonului/camerei; nu este o măsurare izolată a unui echipament. %1 / %2</translation>
       <extracomment>New authored measurement condition note. %1 and %2 preserve input/output device captions. Does not claim independent speaker or microphone calibration.</extracomment>
+    </message>
+    <message>
+      <source>Compression</source>
+      <translation>Compresie</translation>
+    </message>
+    <message>
+      <source>Compressor attack</source>
+      <translation>Atacul compresorului</translation>
+    </message>
+    <message>
+      <source>Compressor ratio</source>
+      <translation>Raportul compresorului</translation>
+    </message>
+    <message>
+      <source>Compressor release</source>
+      <translation>Eliberarea compresorului</translation>
+    </message>
+    <message>
+      <source>Compressor threshold</source>
+      <translation>Pragul compresorului</translation>
     </message>
     <message>
       <source>Conditions</source>
@@ -1120,34 +1132,6 @@ Doriți să îl ștergeți totuși?</translation>
       <translation>Amurg</translation>
     </message>
     <message>
-      <source>Dynamic Boost</source>
-      <translation>Amplificare dinamică</translation>
-    </message>
-    <message>
-      <source>Dynamics attack</source>
-      <translation>Timp de atac al dinamicii</translation>
-    </message>
-    <message>
-      <source>Dynamics ceiling</source>
-      <translation>Plafon al dinamicii</translation>
-    </message>
-    <message>
-      <source>Dynamics makeup</source>
-      <translation>Câștig de compensare al dinamicii</translation>
-    </message>
-    <message>
-      <source>Dynamics ratio</source>
-      <translation>Raport de compresie al dinamicii</translation>
-    </message>
-    <message>
-      <source>Dynamics release</source>
-      <translation>Timp de revenire al dinamicii</translation>
-    </message>
-    <message>
-      <source>Dynamics threshold</source>
-      <translation>Prag al dinamicii</translation>
-    </message>
-    <message>
       <source>Edit / save copy</source>
       <translation>Editați / salvați copie</translation>
     </message>
@@ -1162,6 +1146,10 @@ Doriți să îl ștergeți totuși?</translation>
     <message>
       <source>Electronic</source>
       <translation>Electronic</translation>
+    </message>
+    <message>
+      <source>Enhancements</source>
+      <translation>Îmbunătățiri sonore</translation>
     </message>
     <message>
       <source>Enhancements outside supported ranges</source>
@@ -1342,6 +1330,10 @@ Doriți să îl ștergeți totuși?</translation>
     <message>
       <source>Expanded test language</source>
       <translation>Limbă de test extinsă</translation>
+    </message>
+    <message>
+      <source>Expansion / compression</source>
+      <translation>Expansiune / compresie</translation>
     </message>
     <message>
       <source>Expected a JSON equipment profile. Import response text using the response import button.</source>
@@ -1554,6 +1546,10 @@ Doriți să îl ștergeți totuși?</translation>
     <message>
       <source>History length</source>
       <translation>Durata istoricului</translation>
+    </message>
+    <message>
+      <source>How many decibels the graph shows below its top. Raise it to see the noise floor. Ctrl+wheel on the graph changes it too.</source>
+      <translation>Câți decibeli arată graficul sub marginea de sus. Măriți valoarea pentru a vedea nivelul de zgomot. Ctrl+rotița mouse-ului pe grafic o modifică și ea.</translation>
     </message>
     <message>
       <source>I understand that unknown room, microphone, clothing and placement effects remain in this estimate.</source>
@@ -1853,6 +1849,10 @@ Doriți să îl ștergeți totuși?</translation>
       <translation>Luminos</translation>
     </message>
     <message>
+      <source>Limiter</source>
+      <translation>Limitator</translation>
+    </message>
+    <message>
       <source>Linear</source>
       <translation>Liniară</translation>
     </message>
@@ -1913,6 +1913,10 @@ Doriți să îl ștergeți totuși?</translation>
       <source>Low-shelf filter</source>
       <translation>Filtru shelving pentru frecvențe joase</translation>
       <extracomment>Shelving EQ: raise/lower the low-frequency region. Do not translate as low-pass; it is not a cutoff filter.</extracomment>
+    </message>
+    <message>
+      <source>Makeup gain</source>
+      <translation>Câștig de compensare</translation>
     </message>
     <message>
       <source>Manage profiles</source>
@@ -2128,6 +2132,10 @@ Doriți să îl ștergeți totuși?</translation>
     <message>
       <source>Music mode</source>
       <translation>Mod muzical</translation>
+    </message>
+    <message>
+      <source>Mute</source>
+      <translation>Dezactivați sunetul</translation>
     </message>
     <message>
       <source>My equipment</source>
@@ -2385,6 +2393,10 @@ Doriți să îl ștergeți totuși?</translation>
       <translation>Suspendați procesarea și deschideți configurarea audio. Aplicația rămâne deschisă și raportează rezultatul. Reporniți Windows după instalarea driverului.</translation>
     </message>
     <message>
+      <source>Peak ceiling</source>
+      <translation>Plafon de vârf</translation>
+    </message>
+    <message>
       <source>Peak hold</source>
       <translation>Menținerea vârfurilor</translation>
     </message>
@@ -2487,6 +2499,14 @@ Doriți să îl ștergeți totuși?</translation>
     <message>
       <source>Post gain value in decibels</source>
       <translation>Valoarea câștigului final în decibeli</translation>
+    </message>
+    <message>
+      <source>Presence</source>
+      <translation>Prezență</translation>
+    </message>
+    <message>
+      <source>Presence frequency</source>
+      <translation>Frecvența prezenței</translation>
     </message>
     <message>
       <source>Preset name:</source>
@@ -2846,6 +2866,10 @@ Doriți să îl ștergeți totuși?</translation>
       <translation>Reporniți Windows înainte de a folosi egalizatorul sau setările VB-CABLE. Modificările driverului audio necesită o repornire a sistemului.</translation>
     </message>
     <message>
+      <source>Restart now in the selected language and formats. Audio pauses briefly while the app restarts.</source>
+      <translation>Repornește acum cu limba și formatele selectate. Sunetul se întrerupe scurt cât timp aplicația repornește.</translation>
+    </message>
+    <message>
       <source>Restore Defaults</source>
       <translation>Restaurați valorile implicite</translation>
     </message>
@@ -2862,6 +2886,14 @@ Doriți să îl ștergeți totuși?</translation>
       <translation>Reîncercați</translation>
     </message>
     <message>
+      <source>Reverb damping</source>
+      <translation>Amortizarea reverberației</translation>
+    </message>
+    <message>
+      <source>Reverb decay</source>
+      <translation>Descreșterea reverberației</translation>
+    </message>
+    <message>
       <source>Review estimated profile</source>
       <translation>Examinează profilul estimat</translation>
     </message>
@@ -2876,6 +2908,10 @@ Doriți să îl ștergeți totuși?</translation>
     <message>
       <source>Rock</source>
       <translation>Rock</translation>
+    </message>
+    <message>
+      <source>Room reverb</source>
+      <translation>Reverberația camerei</translation>
     </message>
     <message>
       <source>Rose</source>
@@ -3302,6 +3338,10 @@ Doriți să îl ștergeți totuși?</translation>
       <translation>Stereo</translation>
     </message>
     <message>
+      <source>Stereo width</source>
+      <translation>Lățime stereo</translation>
+    </message>
+    <message>
       <source>Stone</source>
       <translation>Piatră</translation>
     </message>
@@ -3336,10 +3376,6 @@ Doriți să îl ștergeți totuși?</translation>
       <translation>Modificări sugerate ale EQ-ului de redare</translation>
     </message>
     <message>
-      <source>Surround Sound</source>
-      <translation>Sunet surround</translation>
-    </message>
-    <message>
       <source>Surround speaker</source>
       <translation>Boxă surround</translation>
       <extracomment>Speaker used for surround audio channels; not an app surround-mode toggle.</extracomment>
@@ -3351,6 +3387,10 @@ Doriți să îl ștergeți totuși?</translation>
     <message>
       <source>System response profile editor opened. Saved profiles are available in the equipment library.</source>
       <translation>Editorul profilului răspunsului sistemului a fost deschis. Profilurile salvate sunt disponibile în biblioteca de echipament.</translation>
+    </message>
+    <message>
+      <source>System volume</source>
+      <translation>Volumul sistemului</translation>
     </message>
     <message>
       <source>TV Dialogue</source>

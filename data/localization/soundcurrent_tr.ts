@@ -244,18 +244,6 @@ Yine de silmek istiyor musunuz?</translation>
       <translation>Kehribar</translation>
     </message>
     <message>
-      <source>Ambience</source>
-      <translation>Oda ambiyansı</translation>
-    </message>
-    <message>
-      <source>Ambience damping</source>
-      <translation>Yansımaların yüksek frekans sönümlemesi</translation>
-    </message>
-    <message>
-      <source>Ambience decay</source>
-      <translation>Oda yansımalarının süresi</translation>
-    </message>
-    <message>
       <source>Amp details</source>
       <translation>Amplifikatör ayrıntıları</translation>
     </message>
@@ -339,6 +327,10 @@ Yine de silmek istiyor musunuz?</translation>
       <source>Apply amplifier correction?</source>
       <translation>Amplifikatör düzeltmesi uygulansın mı?</translation>
       <extracomment>Confirmation title before applying a measured amplifier frequency-response correction. Correction changes EQ, not hardware gain or firmware.</extracomment>
+    </message>
+    <message>
+      <source>Apply changes</source>
+      <translation>Değişiklikleri uygula</translation>
     </message>
     <message>
       <source>Apply only if these conditions match your system.</source>
@@ -499,8 +491,12 @@ Yine de silmek istiyor musunuz?</translation>
       <translation>Bas azaltma</translation>
     </message>
     <message>
-      <source>Bass adds low-frequency weight; Clarity adds high-frequency detail; Ambience adds room reflections; Surround widens stereo; Dynamic Boost compresses and raises quieter material with a peak ceiling. Boosting can increase output level.</source>
-      <translation>Bas düşük frekanslara ağırlık katar; Netlik yüksek frekans ayrıntıları ekler; Oda ambiyansı oda yansımaları ekler; Çevresel ses stereo alanını genişletir; Dinamik artırma daha sessiz içeriği sıkıştırıp tepe sınırıyla yükseltir. Artırma çıkış seviyesini yükseltebilir.</translation>
+      <source>Bass enhancement</source>
+      <translation>Bas güçlendirme</translation>
+    </message>
+    <message>
+      <source>Bass enhancement adds low-frequency weight; Presence adds upper-frequency detail; Stereo width widens the stereo image; Room reverb adds room reflections; Compression evens out levels and raises quieter passages under a peak ceiling. These can raise the output level.</source>
+      <translation>Bas güçlendirme düşük frekanslara ağırlık katar; belirginlik yüksek frekanslara ayrıntı katar; stereo genişliği stereo görüntüyü genişletir; oda yankısı oda yansımaları ekler; sıkıştırma seviyeleri dengeler ve daha sessiz bölümleri bir tepe tavanının altında yükseltir. Bunlar çıkış seviyesini artırabilir.</translation>
     </message>
     <message>
       <source>Bass frequency</source>
@@ -747,10 +743,6 @@ Yine de silmek istiyor musunuz?</translation>
       <translation>Netlik</translation>
     </message>
     <message>
-      <source>Clarity frequency</source>
-      <translation>Netlik frekansı</translation>
-    </message>
-    <message>
       <source>Classical</source>
       <translation>Klasik müzik</translation>
     </message>
@@ -787,6 +779,26 @@ Yine de silmek istiyor musunuz?</translation>
       <source>Combined speaker/amplifier/microphone/room response; not an isolated equipment measurement. %1 / %2</source>
       <translation>Hoparlör/amplifikatör/mikrofon/oda birleşik yanıtı; tek bir ekipmanın bağımsız ölçümü değildir. %1 / %2</translation>
       <extracomment>New authored measurement condition note. %1 and %2 preserve input/output device captions. Does not claim independent speaker or microphone calibration.</extracomment>
+    </message>
+    <message>
+      <source>Compression</source>
+      <translation>Sıkıştırma</translation>
+    </message>
+    <message>
+      <source>Compressor attack</source>
+      <translation>Kompresör atak süresi</translation>
+    </message>
+    <message>
+      <source>Compressor ratio</source>
+      <translation>Kompresör oranı</translation>
+    </message>
+    <message>
+      <source>Compressor release</source>
+      <translation>Kompresör bırakma süresi</translation>
+    </message>
+    <message>
+      <source>Compressor threshold</source>
+      <translation>Kompresör eşiği</translation>
     </message>
     <message>
       <source>Conditions</source>
@@ -1120,34 +1132,6 @@ Yine de silmek istiyor musunuz?</translation>
       <translation>Alacakaranlık</translation>
     </message>
     <message>
-      <source>Dynamic Boost</source>
-      <translation>Dinamik artırma</translation>
-    </message>
-    <message>
-      <source>Dynamics attack</source>
-      <translation>Kompresör atak süresi</translation>
-    </message>
-    <message>
-      <source>Dynamics ceiling</source>
-      <translation>Kompresör tepe sınırı</translation>
-    </message>
-    <message>
-      <source>Dynamics makeup</source>
-      <translation>Kompresör telafi kazancı</translation>
-    </message>
-    <message>
-      <source>Dynamics ratio</source>
-      <translation>Sıkıştırma oranı</translation>
-    </message>
-    <message>
-      <source>Dynamics release</source>
-      <translation>Kompresör bırakma süresi</translation>
-    </message>
-    <message>
-      <source>Dynamics threshold</source>
-      <translation>Kompresör eşiği</translation>
-    </message>
-    <message>
       <source>Edit / save copy</source>
       <translation>Düzenle / kopya kaydet</translation>
     </message>
@@ -1162,6 +1146,10 @@ Yine de silmek istiyor musunuz?</translation>
     <message>
       <source>Electronic</source>
       <translation>Elektronik müzik</translation>
+    </message>
+    <message>
+      <source>Enhancements</source>
+      <translation>Ses efektleri</translation>
     </message>
     <message>
       <source>Enhancements outside supported ranges</source>
@@ -1342,6 +1330,10 @@ Yine de silmek istiyor musunuz?</translation>
     <message>
       <source>Expanded test language</source>
       <translation>Genişletilmiş test dili</translation>
+    </message>
+    <message>
+      <source>Expansion / compression</source>
+      <translation>Genişletme / sıkıştırma</translation>
     </message>
     <message>
       <source>Expected a JSON equipment profile. Import response text using the response import button.</source>
@@ -1554,6 +1546,10 @@ Yine de silmek istiyor musunuz?</translation>
     <message>
       <source>History length</source>
       <translation>Geçmiş süresi</translation>
+    </message>
+    <message>
+      <source>How many decibels the graph shows below its top. Raise it to see the noise floor. Ctrl+wheel on the graph changes it too.</source>
+      <translation>Grafiğin üst kenarının altında kaç desibel gösterdiği. Gürültü tabanını görmek için artırın. Grafik üzerinde Ctrl+fare tekerleği de bunu değiştirir.</translation>
     </message>
     <message>
       <source>I understand that unknown room, microphone, clothing and placement effects remain in this estimate.</source>
@@ -1853,6 +1849,10 @@ Yine de silmek istiyor musunuz?</translation>
       <translation>Açık</translation>
     </message>
     <message>
+      <source>Limiter</source>
+      <translation>Sınırlayıcı</translation>
+    </message>
+    <message>
       <source>Linear</source>
       <translation>Doğrusal</translation>
     </message>
@@ -1913,6 +1913,10 @@ Yine de silmek istiyor musunuz?</translation>
       <source>Low-shelf filter</source>
       <translation>Bas shelving filtresi</translation>
       <extracomment>Shelving EQ: raise/lower the low-frequency region. Do not translate as low-pass; it is not a cutoff filter.</extracomment>
+    </message>
+    <message>
+      <source>Makeup gain</source>
+      <translation>Telafi kazancı</translation>
     </message>
     <message>
       <source>Manage profiles</source>
@@ -2128,6 +2132,10 @@ Yine de silmek istiyor musunuz?</translation>
     <message>
       <source>Music mode</source>
       <translation>Müzik modu</translation>
+    </message>
+    <message>
+      <source>Mute</source>
+      <translation>Sesi kapat</translation>
     </message>
     <message>
       <source>My equipment</source>
@@ -2385,6 +2393,10 @@ Yine de silmek istiyor musunuz?</translation>
       <translation>İşlemeyi duraklatıp ses kurulumunu açın. Uygulama açık kalır ve sonucu bildirir. Sürücüyü yükledikten sonra Windows'u yeniden başlatın.</translation>
     </message>
     <message>
+      <source>Peak ceiling</source>
+      <translation>Tepe tavanı</translation>
+    </message>
+    <message>
       <source>Peak hold</source>
       <translation>Tepe tutma</translation>
     </message>
@@ -2487,6 +2499,14 @@ Yine de silmek istiyor musunuz?</translation>
     <message>
       <source>Post gain value in decibels</source>
       <translation>Desibel cinsinden çıkış kazancı değeri</translation>
+    </message>
+    <message>
+      <source>Presence</source>
+      <translation>Belirginlik</translation>
+    </message>
+    <message>
+      <source>Presence frequency</source>
+      <translation>Belirginlik frekansı</translation>
     </message>
     <message>
       <source>Preset name:</source>
@@ -2846,6 +2866,10 @@ Yine de silmek istiyor musunuz?</translation>
       <translation>Ekolayzırı veya VB-CABLE ayarlarını kullanmadan önce Windows'u yeniden başlatın. Ses sürücüsü değişiklikleri sistemin yeniden başlatılmasını gerektirir.</translation>
     </message>
     <message>
+      <source>Restart now in the selected language and formats. Audio pauses briefly while the app restarts.</source>
+      <translation>Seçilen dil ve biçimlerle şimdi yeniden başlat. Uygulama yeniden başlarken ses kısa bir süre kesilir.</translation>
+    </message>
+    <message>
       <source>Restore Defaults</source>
       <translation>Varsayılanları geri yükle</translation>
     </message>
@@ -2862,6 +2886,14 @@ Yine de silmek istiyor musunuz?</translation>
       <translation>Yeniden dene</translation>
     </message>
     <message>
+      <source>Reverb damping</source>
+      <translation>Yankı sönümlemesi</translation>
+    </message>
+    <message>
+      <source>Reverb decay</source>
+      <translation>Yankı sönüm süresi</translation>
+    </message>
+    <message>
       <source>Review estimated profile</source>
       <translation>Tahmini profili incele</translation>
     </message>
@@ -2876,6 +2908,10 @@ Yine de silmek istiyor musunuz?</translation>
     <message>
       <source>Rock</source>
       <translation>Rock</translation>
+    </message>
+    <message>
+      <source>Room reverb</source>
+      <translation>Oda yankısı</translation>
     </message>
     <message>
       <source>Rose</source>
@@ -3302,6 +3338,10 @@ Yine de silmek istiyor musunuz?</translation>
       <translation>Stereo</translation>
     </message>
     <message>
+      <source>Stereo width</source>
+      <translation>Stereo genişliği</translation>
+    </message>
+    <message>
       <source>Stone</source>
       <translation>Taş</translation>
     </message>
@@ -3336,10 +3376,6 @@ Yine de silmek istiyor musunuz?</translation>
       <translation>Oynatma EQ'sunda önerilen değişiklikler</translation>
     </message>
     <message>
-      <source>Surround Sound</source>
-      <translation>Çevresel ses</translation>
-    </message>
-    <message>
       <source>Surround speaker</source>
       <translation>Çevresel ses hoparlörü</translation>
       <extracomment>Speaker used for surround audio channels; not an app surround-mode toggle.</extracomment>
@@ -3351,6 +3387,10 @@ Yine de silmek istiyor musunuz?</translation>
     <message>
       <source>System response profile editor opened. Saved profiles are available in the equipment library.</source>
       <translation>Sistem yanıt profili düzenleyicisi açıldı. Kaydedilen profiller ekipman kitaplığında bulunur.</translation>
+    </message>
+    <message>
+      <source>System volume</source>
+      <translation>Sistem ses düzeyi</translation>
     </message>
     <message>
       <source>TV Dialogue</source>

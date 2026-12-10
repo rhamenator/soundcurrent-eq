@@ -8,6 +8,7 @@
 #include "localized_file_dialog.h"
 #include "button_help.h"
 #include "accelerating_spinbox.h"
+#include "detent_slider.h"
 #include "settings_dialogs.h"
 #include "theme.h"
 #include <QSignalBlocker>
@@ -93,8 +94,9 @@ public:
     QSize historyPixelSize() const {return {image.width,image.height};}
     void clearImage(){image={};archive_.clear();scrollBack_=0;ensureImageSize();credit=0;started_=false;waveCols_.clear();waveCap_=0;silenceClock_.invalidate();sinceFrame_.invalidate();latest_.clear();clock.invalidate();carryMs_=0;update();}
     bool advanceIdle() {
-        if(!isVisible()||frozen||(mode!=View::Waterfall&&mode!=View::Waveform))return false;
+        if(!isVisible()||frozen||(mode!=View::Waterfall&&mode!=View::Waveform&&mode!=View::Spectrum))return false;
         if(mode==View::Waterfall)return advanceWaterfall();
+        if(mode==View::Spectrum)return advanceSpectrum();
         return advanceWave();
     }
     // Scrolling waveform on the SAMPLE clock, like the spectrogram: each pixel column is the min/max envelope of the audio between two exact sample positions (history/width seconds apart); late frames catch up by computing the missing columns. Painting is a handful of vertical lines, so it costs almost nothing.
@@ -168,6 +170,17 @@ public:
         if(!drew)return false;
         setProperty("pumpFrames",property("pumpFrames").toInt()+1);if(onFrame)onFrame();update();return true;
     }
+    // The Spectrum on the display clock: each tick analyses the window that ends at a steady playhead a little behind
+    // the newest sample, advanced by real elapsed time. Audio arrives in uneven chunks; rendering on arrival made the
+    // trace jump in bursts, while this moves it evenly. A late chunk holds the playhead instead of jumping back.
+    bool advanceSpectrum() {
+        if(latest_.isEmpty() || !sinceArrival_.isValid() || sinceArrival_.elapsed()>kStallMs)return false;
+        const auto &s=data->settings;
+        const qint64 frames=latest_.size()/4,needed=qint64(std::ceil((s.fft-1)*48000./s.rate))+65;
+        const qint64 sinceArrival=sinceArrival_.nsecsElapsed()*48/1000000;
+        const qint64 trim=std::clamp<qint64>(kSpectrumLagFrames-sinceArrival,0,std::max<qint64>(0,frames-needed));
+        return render(latest_,int(trim));
+    }
     // One spectrogram column for the window that ends `trim` frames before the newest buffered sample.
     bool renderColumn(int trim,double step) {
         QElapsedTimer work;work.start();
@@ -194,7 +207,7 @@ public:
         // A source without a sample counter (tests, other callers): estimate the end from the wall clock.
         if(endFrame<0)endFrame=sinceArrival_.isValid()?latestEnd_+qint64(sinceArrival_.nsecsElapsed()*48/1000000):qint64(pcm.size()/4);
         latest_=pcm;latestEnd_=endFrame;sinceArrival_.restart();
-        if(mode==View::Waterfall||mode==View::Waveform)return false;
+        if(mode==View::Waterfall||mode==View::Waveform||mode==View::Spectrum)return false;
         return render(pcm,0);
     }
     bool render(const QByteArray &source,int trimSamples) {
@@ -257,6 +270,10 @@ protected:
         auto s=data->settings;
         if(mode==View::Waveform){s.autoRange=false;s.ceiling=std::clamp(20*std::log10(waveLimit_)-3*steps,-120.,24.);onZoom(s);event->accept();return;}
         if(!frequencyAxisView()){event->ignore();return;}
+        // Ctrl+wheel zooms the level axis: a smaller dB range shows detail, a larger one brings the noise floor into view.
+        // Touchpads and smooth wheels send small deltas: they add up to whole 6 dB steps.
+        if(event->modifiers()&Qt::ControlModifier){zoomSteps_+=steps;const double whole=std::trunc(zoomSteps_);event->accept();if(whole==0)return;zoomSteps_-=whole;
+            s.sensitivity=std::clamp(s.sensitivity-6*whole,24.,180.);if(s.sensitivity!=data->settings.sensitivity)onZoom(s);return;}
         const double z=std::pow(1.2,steps),f0=frequency(axisRatio(event->position())),low=s.low,upper=s.upper();
         if(s.scale==0){s.low=f0+(low-f0)/z;s.high=f0+(upper-f0)/z;}
         else{const double f=std::max(1.,f0);s.low=f*std::pow(std::max(1.,low)/f,1/z);s.high=f*std::pow(upper/f,1/z);}
@@ -309,7 +326,7 @@ protected:
     void paintEvent(QPaintEvent *) override {
         struct PaintTimer {ScopeCanvas *canvas;QElapsedTimer timer;explicit PaintTimer(ScopeCanvas *c):canvas(c){timer.start();}
             ~PaintTimer(){canvas->paintMs_=.8*canvas->paintMs_+.2*timer.nsecsElapsed()/1e6;}} paintTimer(this);
-        QPainter p(this);p.setLayoutDirection(Qt::LeftToRight);p.setRenderHint(QPainter::Antialiasing);p.fillRect(rect(), ::soundcurrent::theme::current().window);
+        QPainter p(this);p.setLayoutDirection(Qt::LeftToRight);p.setRenderHint(QPainter::Antialiasing);p.fillRect(rect(),::soundcurrent::theme::current().window);
         const auto plot=plotRect();const auto &s=data->settings;
         const auto relative=data->relativeDb();
         const bool comparison=mode==View::Microphone && !relative.empty();
@@ -343,7 +360,7 @@ protected:
             }
             p.setRenderHint(QPainter::SmoothPixmapTransform);p.drawImage(plot,q);
         }
-        p.setPen( ::soundcurrent::theme::current().muted);
+        p.setPen(::soundcurrent::theme::current().muted);
         if(mode!=View::Tuner && mode!=View::Vectorscope){
             const QString unit=mode==View::Waterfall?QString():mode==View::Waveform?QString():comparison?QString("dB"):s.amplitude?QString("×"):QString("dBFS");
             p.drawText(QRectF(2,0,52,17),Qt::AlignRight,unit);
@@ -355,14 +372,14 @@ protected:
             for(int lane=0;lane<lanes;++lane){const double laneTop=plot.top()+lane*plot.height()/lanes,laneBottom=laneTop+plot.height()/lanes;
                 for(double hz:frequencyTicks(plot.height()/lanes,28.)){
                     const double y=laneBottom-ratio(hz)*plot.height()/lanes;
-                    p.setPen( ::soundcurrent::theme::current().muted);
+                    p.setPen(::soundcurrent::theme::current().muted);
                     p.drawText(QRectF(0,y-9,plot.left()-8,18),Qt::AlignRight,formatFrequency(hz));
                     p.drawText(QRectF(plot.right()+5,y-9,width()-plot.right()-7,18),Qt::AlignLeft,formatFrequency(hz));
-                    if(s.grid){p.setPen( ::soundcurrent::theme::current().gridStrong);p.drawLine(QPointF(plot.left(),y),QPointF(plot.right(),y));}
+                    if(s.grid){p.setPen(::soundcurrent::theme::current().gridStrong);p.drawLine(QPointF(plot.left(),y),QPointF(plot.right(),y));}
                 }
                 if(lanes==2)p.drawText(QPointF(plot.left()+5,laneTop+15),lane==0?SC_TR("L"):SC_TR("R"));
             }
-            p.setPen( ::soundcurrent::theme::current().muted);
+            p.setPen(::soundcurrent::theme::current().muted);
             for(double r:{0.,.25,.5,.75,1.})p.drawText(QRectF(plot.left()+r*plot.width()-45,plot.bottom()+3,90,18),Qt::AlignCenter,displayNumber(timeAt(r))+" s");
             p.drawText(QRectF(plot.left(),plot.bottom()+20,plot.width(),18),Qt::AlignLeft,displayNumber(displayCeiling-s.sensitivity)+" … "+displayNumber(displayCeiling)+" dBFS");
         } else if(mode!=View::Tuner && mode!=View::Vectorscope){
@@ -370,19 +387,19 @@ protected:
                 const double y=plot.bottom()-r*plot.height();
                 const double value=mode==View::Waveform?(2*r-1)*waveLimit_:(s.amplitude && !comparison)?r:top-span*(1-r);
                 p.drawText(QRectF(0,y-9,plot.left()-8,18),Qt::AlignRight,displayNumber(value));
-                if(s.grid){p.setPen( ::soundcurrent::theme::current().grid);p.drawLine(QPointF(plot.left(),y),QPointF(plot.right(),y));p.setPen( ::soundcurrent::theme::current().muted);}
+                if(s.grid){p.setPen(::soundcurrent::theme::current().grid);p.drawLine(QPointF(plot.left(),y),QPointF(plot.right(),y));p.setPen(::soundcurrent::theme::current().muted);}
                 if(mode==View::Waveform){
                     const double x=plot.left()+r*plot.width();
                     p.drawText(QRectF(x-45,plot.bottom()+3,90,18),Qt::AlignCenter,displayNumber(timeAt(r))+" s");
-                    if(s.grid){p.setPen( ::soundcurrent::theme::current().grid);p.drawLine(QPointF(x,plot.top()),QPointF(x,plot.bottom()));p.setPen( ::soundcurrent::theme::current().muted);}
+                    if(s.grid){p.setPen(::soundcurrent::theme::current().grid);p.drawLine(QPointF(x,plot.top()),QPointF(x,plot.bottom()));p.setPen(::soundcurrent::theme::current().muted);}
                 }
             }
             if(mode!=View::Waveform)for(double hz:frequencyTicks(plot.width(),92.)){
                 const double x=plot.left()+ratio(hz)*plot.width();
-                p.setPen( ::soundcurrent::theme::current().muted);p.drawText(QRectF(x-45,plot.bottom()+3,90,18),Qt::AlignCenter,formatFrequency(hz));
-                if(s.grid){p.setPen( ::soundcurrent::theme::current().grid);p.drawLine(QPointF(x,plot.top()),QPointF(x,plot.bottom()));}
+                p.setPen(::soundcurrent::theme::current().muted);p.drawText(QRectF(x-45,plot.bottom()+3,90,18),Qt::AlignCenter,formatFrequency(hz));
+                if(s.grid){p.setPen(::soundcurrent::theme::current().grid);p.drawLine(QPointF(x,plot.top()),QPointF(x,plot.bottom()));}
             }
-            p.setPen( ::soundcurrent::theme::current().muted);
+            p.setPen(::soundcurrent::theme::current().muted);
             p.drawText(QRectF(plot.left(),plot.bottom()+20,plot.width(),18),Qt::AlignCenter,QString());
         }
         p.save();p.setClipRect(plot.adjusted(-1,-1,1,1));
@@ -394,11 +411,11 @@ protected:
                 p.setPen(QPen(color,std::max(1.,columnWidth),Qt::SolidLine,Qt::FlatCap));
                 for(int j=firstColumn;j<n;++j){const auto &column=waveCols_[std::size_t(j)];const double x=plot.right()-(n-1-j+.5)*columnWidth;
                     const double y1=center-column.hi[channel]*scale,y2=center-column.lo[channel]*scale;p.drawLine(QPointF(x,y1),QPointF(x,std::max(y2,y1+1.)));}};
-            if(s.layout==1)envelope(s.channel==1?0:s.channel==2?1:2, ::soundcurrent::theme::current().accent);
-            else {envelope(0, ::soundcurrent::theme::current().accent);envelope(1, ::soundcurrent::theme::current().warning);}
+            if(s.layout==1)envelope(s.channel==1?0:s.channel==2?1:2,::soundcurrent::theme::current().accent);
+            else {envelope(0,::soundcurrent::theme::current().accent);envelope(1,::soundcurrent::theme::current().warning);}
         } else if(mode==View::Vectorscope){
-            const double radius=std::min(plot.width(),plot.height())*.45;const QPointF c=plot.center();p.setPen( ::soundcurrent::theme::current().gridStrong);p.drawEllipse(c,radius,radius);p.drawLine(QPointF(c.x()-radius,c.y()),QPointF(c.x()+radius,c.y()));p.drawLine(QPointF(c.x(),c.y()-radius),QPointF(c.x(),c.y()+radius));
-            p.setPen(QPen( ::soundcurrent::theme::current().accent,1));QPainterPath path;for(std::size_t i=0;i<data->left.size();++i){QPointF point(c.x()+(data->left[i]-data->right[i])*.5*radius/waveLimit_,c.y()-(data->left[i]+data->right[i])*.5*radius/waveLimit_);if(i==0)path.moveTo(point);else path.lineTo(point);}p.drawPath(path);
+            const double radius=std::min(plot.width(),plot.height())*.45;const QPointF c=plot.center();p.setPen(::soundcurrent::theme::current().gridStrong);p.drawEllipse(c,radius,radius);p.drawLine(QPointF(c.x()-radius,c.y()),QPointF(c.x()+radius,c.y()));p.drawLine(QPointF(c.x(),c.y()-radius),QPointF(c.x(),c.y()+radius));
+            p.setPen(QPen(::soundcurrent::theme::current().accent,1));QPainterPath path;for(std::size_t i=0;i<data->left.size();++i){QPointF point(c.x()+(data->left[i]-data->right[i])*.5*radius/waveLimit_,c.y()-(data->left[i]+data->right[i])*.5*radius/waveLimit_);if(i==0)path.moveTo(point);else path.lineTo(point);}p.drawPath(path);
             p.drawText(plot.adjusted(0,0,0,-4),Qt::AlignBottom|Qt::AlignHCenter,QString::fromUtf8("ρ ")+QLocale().toString(data->correlation,'f',2));
         } else if(mode==View::Tuner){
             // Scrolling note display on top (time runs left to right, newest at the right), then the chord (optional),
@@ -421,9 +438,9 @@ protected:
             const int lowMidi=std::clamp(rollLowNow(),24,85-rows);const double rowHeight=roll.height()/rows;
             if(rollBar)QMetaObject::invokeMethod(rollBar,[bar=rollBar,rows,lowMidi]{if(!bar->isVisible())return;const QSignalBlocker block(bar);const int range=std::max(0,61-rows);bar->setRange(0,range);bar->setPageStep(rows);bar->setValue(std::clamp(85-rows-lowMidi,0,range));},Qt::QueuedConnection);
             static const bool black[12]={false,true,false,true,false,false,true,false,true,false,true,false};
-            p.fillRect(roll, ::soundcurrent::theme::current().plotDeep);
-            for(int m=lowMidi;m<lowMidi+rows;++m){const double y=roll.bottom()-(m-lowMidi+1)*rowHeight;if(black[m%12])p.fillRect(QRectF(roll.left(),y,roll.width(),rowHeight), ::soundcurrent::theme::current().plotAlt);
-                if(m%12==0){p.setPen( ::soundcurrent::theme::current().grid);p.drawLine(QPointF(roll.left(),y+rowHeight),QPointF(roll.right(),y+rowHeight));}
+            p.fillRect(roll,::soundcurrent::theme::current().plotDeep);
+            for(int m=lowMidi;m<lowMidi+rows;++m){const double y=roll.bottom()-(m-lowMidi+1)*rowHeight;if(black[m%12])p.fillRect(QRectF(roll.left(),y,roll.width(),rowHeight),::soundcurrent::theme::current().plotAlt);
+                if(m%12==0){p.setPen(::soundcurrent::theme::current().grid);p.drawLine(QPointF(roll.left(),y+rowHeight),QPointF(roll.right(),y+rowHeight));}
                 if(m%12==0 || rowHeight>=11){p.setPen((m%12==0? ::soundcurrent::theme::current().reference: ::soundcurrent::theme::current().muted));p.drawText(QRectF(area.left(),y+rowHeight/2-8,keysWidth-4,16),Qt::AlignRight|Qt::AlignVCenter,noteName(m));}}
             const double seconds=std::clamp(s.history,5.,10.);const double now=data->noteClock;
             double previous=-1;
@@ -433,28 +450,28 @@ protected:
                 for(const auto &n:frame.notes){if(n.midi<lowMidi || n.midi>=lowMidi+rows)continue;QColor color=n.side==0? ::soundcurrent::theme::current().accent:n.side<0? ::soundcurrent::theme::current().left: ::soundcurrent::theme::current().warning;color.setAlpha(int((90+165*n.level)*(n.side==0?1.:.8)));   // centre teal (lead), left blue, right amber (backing), as in the spectrum view
 const double y=roll.bottom()-(n.midi-lowMidi+1)*rowHeight;p.fillRect(QRectF(x-width,y+1,width,std::max(2.,rowHeight-2)),color);}
             }
-            p.setPen( ::soundcurrent::theme::current().grid);p.drawRect(roll);
+            p.setPen(::soundcurrent::theme::current().grid);p.drawRect(roll);
             if(!data->noteHistory.empty()){   // names of the notes sounding now, beside the newest column
                 for(const auto &n:data->noteHistory.back().notes){if(n.midi<lowMidi || n.midi>=lowMidi+rows)continue;p.setPen((n.side==0? ::soundcurrent::theme::current().strong:n.side<0? ::soundcurrent::theme::current().left: ::soundcurrent::theme::current().warning));const double y=roll.bottom()-(n.midi-lowMidi+1)*rowHeight;p.drawText(QRectF(roll.right()+4,y+rowHeight/2-8,gutterWidth-4,16),Qt::AlignLeft|Qt::AlignVCenter,noteName(n.midi));}
             }
             auto font=p.font();font.setPointSizeF(15);p.setFont(font);
             const QRectF chordRow(area.left(),roll.bottom()+2,area.width(),24);
-            if(showChords && chord.root>=0){static const char *names[]={"C","C♯","D","D♯","E","F","F♯","G","G♯","A","A♯","B"};p.setPen( ::soundcurrent::theme::current().warning);p.drawText(chordRow,Qt::AlignCenter,QString::fromUtf8(names[chord.root])+QString::fromUtf8(chordQualitySuffix(chord.quality))+(chord.bass>=0 && chord.bass!=chord.root?QString::fromUtf8("/")+QString::fromUtf8(names[chord.bass]):QString()));}
+            if(showChords && chord.root>=0){static const char *names[]={"C","C♯","D","D♯","E","F","F♯","G","G♯","A","A♯","B"};p.setPen(::soundcurrent::theme::current().warning);p.drawText(chordRow,Qt::AlignCenter,QString::fromUtf8(names[chord.root])+QString::fromUtf8(chordQualitySuffix(chord.quality))+(chord.bass>=0 && chord.bass!=chord.root?QString::fromUtf8("/")+QString::fromUtf8(names[chord.bass]):QString()));}
             const QRectF noteArea(area.left(),chordRow.bottom(),area.width(),std::max(24.,area.bottom()-chordRow.bottom()-56));
             font.setPointSizeF(18);p.setFont(font);
             const QColor noteColor=data->held? ::soundcurrent::theme::current().disabledText: ::soundcurrent::theme::current().accent;   // dimmed while the last reading is being held
             if(hasPitch){p.setPen(noteColor);p.drawText(noteArea,Qt::AlignCenter,noteName(pitch.midi));}
-            else{p.setPen( ::soundcurrent::theme::current().disabledText);p.drawText(noteArea,Qt::AlignCenter,QString::fromUtf8("—"));}
+            else{p.setPen(::soundcurrent::theme::current().disabledText);p.drawText(noteArea,Qt::AlignCenter,QString::fromUtf8("—"));}
             font.setPointSizeF(11);p.setFont(font);p.setPen(noteColor);
             const double gaugeY=area.bottom()-42;   // the gauge line is always drawn so the layout never jumps
-            p.setPen( ::soundcurrent::theme::current().grid);p.drawLine(QPointF(area.center().x()-area.width()*.4,gaugeY),QPointF(area.center().x()+area.width()*.4,gaugeY));p.drawLine(QPointF(area.center().x(),gaugeY-8),QPointF(area.center().x(),gaugeY+8));p.setPen(noteColor);
+            p.setPen(::soundcurrent::theme::current().grid);p.drawLine(QPointF(area.center().x()-area.width()*.4,gaugeY),QPointF(area.center().x()+area.width()*.4,gaugeY));p.drawLine(QPointF(area.center().x(),gaugeY-8),QPointF(area.center().x(),gaugeY+8));p.setPen(noteColor);
             if(hasPitch){
                 p.drawText(area.adjusted(0,0,0,-2),Qt::AlignBottom|Qt::AlignHCenter,formatFrequency(pitch.hz)+" / "+QLocale().toString(pitch.cents,'f',1)+" ¢");
                 const double x=area.center().x()+std::clamp(pitch.cents,-50.,50.)/50.*area.width()*.4;
                 p.setPen(QPen(noteColor,2));p.drawLine(QPointF(x,gaugeY-14),QPointF(x,gaugeY+14));p.setPen(noteColor);
             }
             static const QStringList tunings={"", "E2 A2 D3 G3 B3 E4","E1 A1 D2 G2","G4 C4 E4 A4","G3 D4 A4 E5","C3 G3 D4 A4","C2 G2 D3 A3","G3 D4 A4 E5",""};
-            p.setPen( ::soundcurrent::theme::current().disabledText);p.drawText(area.adjusted(0,0,0,-22),Qt::AlignBottom|Qt::AlignHCenter,tunings[s.instrument]);
+            p.setPen(::soundcurrent::theme::current().disabledText);p.drawText(area.adjusted(0,0,0,-22),Qt::AlignBottom|Qt::AlignHCenter,tunings[s.instrument]);
         } else if(mode!=View::Waterfall){
             auto trace=[&](const std::vector<double> &values,const QColor &color,Qt::PenStyle style=Qt::SolidLine){if(values.empty())return;QPainterPath path;bool connected=false;
                 for(int x=0;x<=int(plot.width());++x){const double hz=frequency(double(x)/plot.width());const double bin=hz*s.fft/s.rate;const int i=std::clamp(int(bin),0,int(values.size())-1),j=std::min(i+1,int(values.size())-1);const double db=values[i]+(values[j]-values[i])*(bin-i);
@@ -463,17 +480,17 @@ const double y=roll.bottom()-(n.midi-lowMidi+1)*rowHeight;p.fillRect(QRectF(x-wi
                     if(!connected){path.moveTo(plot.left()+x,y);connected=true;}else path.lineTo(plot.left()+x,y);}
                 p.setPen(QPen(color,1.8,style));p.drawPath(path);};
             const auto &main=comparison?relative:(mode==View::Average || mode==View::Microphone)?data->averaged:data->db;
-            trace(main, ::soundcurrent::theme::current().accent);
-            if(mode==View::Spectrum && s.layout!=1 && s.channel==0){trace(data->dbLeft, ::soundcurrent::theme::current().left);trace(data->dbRight, ::soundcurrent::theme::current().warning);}
-            if(s.average && mode==View::Spectrum)trace(data->averaged, ::soundcurrent::theme::current().warning);
-            if(s.peaks && !comparison)trace(data->peak, ::soundcurrent::theme::current().peak,Qt::DashLine);
-            if(comparison)trace(std::vector<double>(relative.size(),0), ::soundcurrent::theme::current().reference,Qt::DotLine);
-            else if(data->hasReference())trace(data->reference, ::soundcurrent::theme::current().reference,Qt::DotLine);
-            if(s.notes){for(int midi=12;midi<=127;++midi){double hz=440*std::pow(2.,(midi-69)/12.);if(hz<s.low || hz>s.upper())continue;double r=ratio(hz);p.setPen( ::soundcurrent::theme::current().grid);p.drawLine(QPointF(plot.left()+r*plot.width(),plot.top()),QPointF(plot.left()+r*plot.width(),plot.bottom()));if(midi%12==0)p.drawText(QPointF(plot.left()+r*plot.width()+2,plot.top()+14),noteName(midi));}}
+            trace(main,::soundcurrent::theme::current().accent);
+            if(mode==View::Spectrum && s.layout!=1 && s.channel==0){trace(data->dbLeft,::soundcurrent::theme::current().left);trace(data->dbRight,::soundcurrent::theme::current().warning);}
+            if(s.average && mode==View::Spectrum)trace(data->averaged,::soundcurrent::theme::current().warning);
+            if(s.peaks && !comparison)trace(data->peak,::soundcurrent::theme::current().peak,Qt::DashLine);
+            if(comparison)trace(std::vector<double>(relative.size(),0),::soundcurrent::theme::current().reference,Qt::DotLine);
+            else if(data->hasReference())trace(data->reference,::soundcurrent::theme::current().reference,Qt::DotLine);
+            if(s.notes){for(int midi=12;midi<=127;++midi){double hz=440*std::pow(2.,(midi-69)/12.);if(hz<s.low || hz>s.upper())continue;double r=ratio(hz);p.setPen(::soundcurrent::theme::current().grid);p.drawLine(QPointF(plot.left()+r*plot.width(),plot.top()),QPointF(plot.left()+r*plot.width(),plot.bottom()));if(midi%12==0)p.drawText(QPointF(plot.left()+r*plot.width()+2,plot.top()+14),noteName(midi));}}
         }
         p.restore();
-        if(s.transients && data->transient){p.setPen(QPen( ::soundcurrent::theme::current().peak,3));p.drawLine(plot.topLeft(),plot.topRight());}
-        if(s.music && mode!=View::Tuner){p.setPen( ::soundcurrent::theme::current().warning);p.drawText(plot.adjusted(6,3,-6,-3),Qt::AlignTop|Qt::AlignRight,noteName(data->pitch.midi));}
+        if(s.transients && data->transient){p.setPen(QPen(::soundcurrent::theme::current().peak,3));p.drawLine(plot.topLeft(),plot.topRight());}
+        if(s.music && mode!=View::Tuner){p.setPen(::soundcurrent::theme::current().warning);p.drawText(plot.adjusted(6,3,-6,-3),Qt::AlignTop|Qt::AlignRight,noteName(data->pitch.midi));}
     }
 private:
     gram::Image image;
@@ -496,6 +513,8 @@ private:
     QByteArray latest_;qint64 latestEnd_=0;double nextEnd_=0;bool started_=false;QElapsedTimer sinceFrame_,sinceArrival_,silenceClock_;
     static constexpr qint64 kStallMs=250; // no audio for this long = silence: the spectrogram keeps scrolling (black) in real time
     static constexpr double kTickSlackMs=4.;
+    static constexpr qint64 kSpectrumLagFrames=1440; // 30 ms at 48 kHz: covers typical gaps between audio chunks
+    double zoomSteps_=0; // Ctrl+wheel movement not yet worth a whole zoom step
     std::deque<WaveColumn> waveCols_;int waveCap_=0;
     // Auto range grows at once (so nothing clips) but only shrinks after the signal has stayed lower for a while, so it cannot bounce.
     static double holdRange(double current,double target,QElapsedTimer &lowerSince){
@@ -655,6 +674,23 @@ void Panel::toggleSettings(){settingsButton_->setChecked(!settingsButton_->isChe
 bool Panel::settingsVisible() const{return settingsPanel_ && settingsPanel_->isVisibleTo(const_cast<Panel *>(this));}
 // Everyday controls sit in a row on the tab; the rest live in a collapsible, scrollable panel. Every control applies live
 // (debounced), so the effect is visible without closing anything. Invalid combinations are reported and not applied.
+namespace {
+// Keeps a scroll area no taller than its contents need at the current width, so a short
+// settings panel leaves the rest of the height to the graph instead of reserving blank space.
+class FitScrollHeight final : public QObject {
+    QScrollArea *area_;
+public:
+    explicit FitScrollHeight(QScrollArea *area):QObject(area),area_(area){area->widget()->installEventFilter(this);area->viewport()->installEventFilter(this);}
+    bool eventFilter(QObject *,QEvent *event) override {
+        if(event->type()==QEvent::LayoutRequest||event->type()==QEvent::Resize){
+            auto *body=area_->widget();auto *layout=body->layout();
+            const int needed=layout && layout->hasHeightForWidth()?layout->totalHeightForWidth(area_->viewport()->width()):body->sizeHint().height();
+            if(needed>0 && area_->maximumHeight()!=needed)area_->setMaximumHeight(needed);
+        }
+        return false;
+    }
+};
+}
 void Panel::buildSettings(QVBoxLayout *root){
     const Settings current=canvas_?canvas_->data->settings:Settings();
     auto *quick=new soundcurrent::ui::ResponsiveRow;
@@ -673,8 +709,15 @@ void Panel::buildSettings(QVBoxLayout *root){
     root->addWidget(quick);
 
     settingsPanel_=new QWidget;settingsPanel_->setObjectName("analysisSettingsPanel");auto *outer=new QVBoxLayout(settingsPanel_);outer->setContentsMargins(0,0,0,0);
-    auto *scroll=new QScrollArea;scroll->setWidgetResizable(true);scroll->setFrameShape(QFrame::NoFrame);auto *body=new QWidget;auto *form=new QFormLayout(body);scroll->setWidget(body);outer->addWidget(scroll,1);
-    auto combo=[&](const QString &label,const QString &name,const QStringList &items,int selected){auto *c=new QComboBox;c->setObjectName(name);c->setAccessibleName(label);c->addItems(items);c->setCurrentIndex(selected);form->addRow(label,c);return c;};
+    auto *scroll=new QScrollArea;scroll->setObjectName("analysisSettingsScroll");scroll->setWidgetResizable(true);scroll->setFrameShape(QFrame::NoFrame);auto *body=new QWidget;scroll->setWidget(body);outer->addWidget(scroll,1);
+    // Compact layout: the check boxes share a wrapping row at the top, the sliders sit two to a row beneath them,
+    // and the drop-downs (sample rate and FFT size last) share a wrapping row at the bottom.
+    auto *bodyLayout=new QVBoxLayout(body);bodyLayout->setContentsMargins(0,0,0,0);bodyLayout->setSpacing(6);
+    auto *checksRow=new QWidget;checksRow->setObjectName("analysisSettingsChecks");auto *checksFlow=new ui::FlowLayout(checksRow);bodyLayout->addWidget(checksRow);
+    auto *sliderGrid=new QGridLayout;sliderGrid->setHorizontalSpacing(10);sliderGrid->setVerticalSpacing(4);sliderGrid->setColumnStretch(1,1);sliderGrid->setColumnStretch(3,1);bodyLayout->addLayout(sliderGrid);
+    auto *combosRow=new QWidget;combosRow->setObjectName("analysisSettingsChoices");auto *combosFlow=new ui::FlowLayout(combosRow);bodyLayout->addWidget(combosRow);
+    QList<QPair<QString,QComboBox *>> pendingCombos;
+    auto combo=[&](const QString &label,const QString &name,const QStringList &items,int selected){auto *c=new QComboBox;c->setObjectName(name);c->setAccessibleName(label);c->addItems(items);c->setCurrentIndex(selected);c->setSizeAdjustPolicy(QComboBox::AdjustToContents);c->setSizePolicy(QSizePolicy::Fixed,QSizePolicy::Fixed);pendingCombos.append({label,c});return c;};
     const QList<int> rates={16000,22050,24000,32000,44100,48000,88200,96000},sizes={512,1024,2048,4096,8192};QStringList rateText,fftText;for(int x:rates)rateText<<formatFrequency(x);for(int x:sizes)fftText<<QLocale().toString(x);
     auto *rate=combo(SC_TR("Analysis sample rate"),"analysisRate",rateText,rates.indexOf(current.rate));auto *fft=combo(SC_TR("FFT size"),"analysisFft",fftText,sizes.indexOf(current.fft));
     auto *layout=combo(SC_TR("Channels"),"analysisLayout",{SC_TR("Automatic"),SC_TR("Mono"),SC_TR("Stereo")},current.layout);
@@ -682,18 +725,32 @@ void Panel::buildSettings(QVBoxLayout *root){
     auto *instrument=combo(SC_TR("Instrument"),"analysisInstrument",instrumentNames,current.instrument);
     connect(instrumentQuick,&QComboBox::currentIndexChanged,instrument,&QComboBox::setCurrentIndex);   // the Settings combo applies the change
     connect(instrument,&QComboBox::currentIndexChanged,instrumentQuick,[instrumentQuick](int index){QSignalBlocker block(instrumentQuick);instrumentQuick->setCurrentIndex(index);});
-    auto spin=[&](const QString &label,const QString &name,double value,double min,double max,const QString &unit){auto *w=new soundcurrent::AcceleratingDoubleSpinBox;w->setObjectName(name);w->setAccessibleName(label);w->setRange(min,max);w->setDecimals(1);w->setValue(value);w->setSuffix(unit);form->addRow(label,w);return w;};
-    auto *low=spin(SC_TR("Minimum frequency"),"analysisLow",current.low,0,23999," Hz");auto *high=spin(SC_TR("Maximum frequency"),"analysisHigh",current.high,0,24000," Hz");
-    high->setSpecialValueText(SC_TR("Automatic"));
-    auto *ceiling=spin(SC_TR("Display ceiling"),"analysisCeiling",current.ceiling,-120,24," dBFS");
-    auto *sensitivity=spin(SC_TR("Display sensitivity"),"analysisSensitivity",current.sensitivity,24,180," dB");auto *history=spin(SC_TR("History length"),"analysisHistory",current.history,5,60," s");auto *speed=spin(SC_TR("Scroll speed"),"analysisSpeed",current.speed,.5,4," ×");
-    auto check=[&](const QString &label,const QString &name,bool selected){auto *c=new QCheckBox(label);c->setObjectName(name);c->setChecked(selected);form->addRow(c);return c;};
+    // Sliders with stops. A value set by zooming or a preset is kept exactly; dragging moves between the stops.
+    using Stops=std::vector<double>;
+    auto stepped=[](double low,double high,double step){Stops stops;for(double v=low;v<=high+step/2;v+=step)stops.push_back(std::round(v*100)/100);return stops;};
+    auto slider=[&](const QString &label,const QString &name,double value,Stops stops,std::function<QString(double)> format){auto *w=new soundcurrent::ui::DetentSlider(std::move(stops),std::move(format));w->slider()->setMinimumWidth(96);w->setObjectName(name);w->setAccessibleName(label);w->setValue(value);const int n=sliderGrid->count()/2;auto *caption=new QLabel(label);caption->setWordWrap(true);caption->setBuddy(w->slider());sliderGrid->addWidget(caption,n/2,(n%2)*2);sliderGrid->addWidget(w,n/2,(n%2)*2+1);return w;};
+    const Stops thirdOctaves={20,25,31.5,40,50,63,80,100,125,160,200,250,315,400,500,630,800,1000,1250,1600,2000,2500,3150,4000,5000,6300,8000,10000,12500,16000,20000};
+    Stops lowStops{0,10};lowStops.insert(lowStops.end(),thirdOctaves.begin(),thirdOctaves.end());
+    Stops highStops{0};highStops.insert(highStops.end(),thirdOctaves.begin()+std::ptrdiff_t(7),thirdOctaves.end());highStops.push_back(22050);highStops.push_back(24000);
+    auto hertz=[](double v){return formatFrequency(v);};
+    auto decibels=[](const QString &unit){return [unit](double v){return QLocale().toString(v,'f',0)+QStringLiteral(" ")+unit;};};
+    auto *low=slider(SC_TR("Minimum frequency"),"analysisLow",current.low,lowStops,hertz);
+    auto *high=slider(SC_TR("Maximum frequency"),"analysisHigh",current.high,highStops,[hertz](double v){return v<=0?SC_TR("Automatic"):hertz(v);});
+    auto *ceiling=slider(SC_TR("Display ceiling"),"analysisCeiling",current.ceiling,stepped(-120,24,6),decibels(QStringLiteral("dBFS")));
+    auto *sensitivity=slider(SC_TR("Display sensitivity"),"analysisSensitivity",current.sensitivity,stepped(24,180,6),decibels(QStringLiteral("dB")));
+    auto *history=slider(SC_TR("History length"),"analysisHistory",current.history,{5,10,15,20,30,45,60},[](double v){return QLocale().toString(v,'f',0)+QStringLiteral(" s");});
+    auto *speed=slider(SC_TR("Scroll speed"),"analysisSpeed",current.speed,stepped(.5,4,.5),[](double v){return QLocale().toString(v,'f',1)+QStringLiteral(" ×");});
+    sensitivity->slider()->setToolTip(SC_TR("How many decibels the graph shows below its top. Raise it to see the noise floor. Ctrl+wheel on the graph changes it too."));
+    auto check=[&](const QString &label,const QString &name,bool selected){auto *c=new QCheckBox(label);c->setObjectName(name);c->setChecked(selected);checksFlow->addWidget(c);return c;};
     auto *grid=check(SC_TR("Grid"),"analysisGrid",current.grid);auto *peaks=check(SC_TR("Peak hold"),"analysisPeaks",current.peaks);auto *average=check(SC_TR("Average"),"analysisAverage",current.average);auto *notes=check(SC_TR("Note grid"),"analysisNotes",current.notes);auto *transients=check(SC_TR("Transient markers"),"analysisTransients",current.transients);auto *music=check(SC_TR("Music mode"),"analysisMusic",current.music);
     auto *nowPlayingCheck=check(SC_TR("Show now playing"),"analysisShowNowPlaying",showNowPlaying_);
     connect(nowPlayingCheck,&QCheckBox::toggled,this,[this](bool on){showNowPlaying_=on;QSettings().setValue("analysis/nowPlaying",on);if(on && canvas_->isVisible()){updateNowPlaying();nowPlayingTimer_->start();}else{nowPlayingTimer_->stop();updateNowPlaying();}});
+    // Rate and FFT size were created first; they go last, after the everyday choices.
+    std::rotate(pendingCombos.begin(),pendingCombos.begin()+2,pendingCombos.end());
+    for(const auto &[label,c]:pendingCombos){auto *pair=new QWidget;auto *pairLayout=new QHBoxLayout(pair);pairLayout->setContentsMargins(0,0,0,0);pairLayout->setSpacing(4);auto *caption=new QLabel(label);caption->setBuddy(c);pairLayout->addWidget(caption);pairLayout->addWidget(c);combosFlow->addWidget(pair);}
+    new FitScrollHeight(scroll);
     ceiling->setEnabled(!current.autoRange);connect(automatic,&QCheckBox::toggled,ceiling,&QWidget::setDisabled);
     palette->setVisible(current.view==int(View::Waterfall));
-    speed->setSingleStep(.5);
     feedback_=new QLabel;feedback_->setObjectName("analysisFeedback");feedback_->setWordWrap(true);outer->addWidget(feedback_);
     auto *buttons=new soundcurrent::ui::ResponsiveRow;auto *save=new QPushButton(SC_TR("Save preset"));auto *load=new QPushButton(SC_TR("Load preset"));save->setObjectName("analysisSavePreset");load->setObjectName("analysisLoadPreset");buttons->addWidget(save);buttons->addWidget(load);outer->addWidget(buttons);
     ui::protectScrollControls(scroll);ui::describeButton(save);ui::describeButton(load);
@@ -705,7 +762,7 @@ void Panel::buildSettings(QVBoxLayout *root){
     connect(commit_,&QTimer::timeout,this,[this]{if(loading_)return;const auto s=readControls_();if(applySettings(s))feedback_->clear();else feedback_->setText(SC_TR("Invalid analysis settings. Keep the FFT window at or below 250 ms and frequencies within the captured bandwidth."));});
     auto schedule=[this]{if(!loading_)commit_->start();};
     for(auto *w:{rate,fft,palette,scale,layout,channel,amplitude,instrument})connect(w,&QComboBox::currentIndexChanged,this,schedule);
-    for(auto *w:{low,high,ceiling,sensitivity,history,speed})connect(w,&QDoubleSpinBox::valueChanged,this,schedule);
+    for(auto *w:{low,high,ceiling,sensitivity,history,speed})w->onChanged=[schedule](double){schedule();};
     for(auto *w:{grid,peaks,average,automatic,notes,transients,music})connect(w,&QCheckBox::toggled,this,schedule);
     connect(view_,&QComboBox::currentIndexChanged,this,[this]{if(writeControls_)writeControls_(readControls_());});
     connect(save,&QPushButton::clicked,this,[=]{const auto s=readControls_();if(!s.valid()){feedback_->setText(SC_TR("Invalid analysis settings. Keep the FFT window at or below 250 ms and frequencies within the captured bandwidth."));return;}const auto path=i18n::FileDialogs::getSaveFileName(this,SC_TR("Save preset"),{},"JSON (*.json)");if(path.isEmpty())return;QSaveFile file(path);if(!file.open(QIODevice::WriteOnly)){feedback_->setText(SC_TR("Could not save preset."));return;}file.setPermissions(QFileDevice::ReadOwner|QFileDevice::WriteOwner);file.write(QJsonDocument(s.json()).toJson());if(!file.commit())feedback_->setText(SC_TR("Could not finish saving preset."));});

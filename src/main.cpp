@@ -1,4 +1,8 @@
 #include "responsive_ui.h"
+#include "label_fit_check.h"
+#include "readable_peak.h"
+#include "system_volume_control.h"
+#include <QFontDatabase>
 #include "linux_child_lifetime.h"
 #ifdef Q_OS_WIN
 #ifndef NOMINMAX
@@ -1792,7 +1796,7 @@ class BandLevelMeter : public QWidget {
 public:
     explicit BandLevelMeter(QWidget *parent = nullptr) : QWidget(parent) {
         setFixedWidth(11);
-        setMinimumHeight(140);
+        setMinimumHeight(100);
     }
 
     void setLevel(double db) {
@@ -2229,8 +2233,8 @@ public:
         // This page is resized to the outer viewport. Wide children provide
         // their own scrolling and must not create a second page-level bar.
         root->setSizeConstraint(QLayout::SetNoConstraint);
-        root->setContentsMargins(14, 22, 14, 24);
-        root->setSpacing(16);
+        root->setContentsMargins(12, 10, 12, 10);  // compact: the page should fit without scrolling
+        root->setSpacing(10);
         scroll_->setWidget(container);
         auto *settingsScroll = new QScrollArea;
         settingsScroll->setWidgetResizable(true);
@@ -2266,9 +2270,19 @@ public:
         auto *deviceLayout = new QVBoxLayout(deviceBox);
         settingsRoot->addWidget(deviceBox);
         settingsRoot->addWidget(soundcurrent::buffering::panel([this] { restartBufferedAudio(); }));
-        auto *outputBox = new QGroupBox(SC_TR("Playback"));
+        // Playback controls form a footer under the tabs, visible on every page (as in Studio).
+        auto *outputBox = new QWidget;
         outputBox->setObjectName("persistentPlaybackControls");
         auto *outputLayout = new QVBoxLayout(outputBox);
+        outputLayout->setContentsMargins(12, 6, 12, 6);
+        auto *playbackScroll = new QScrollArea;
+        playbackScroll->setObjectName("persistentPlaybackScroll");
+        playbackScroll->setWidgetResizable(true);
+        playbackScroll->setFrameShape(QFrame::NoFrame);
+        playbackScroll->setWidget(outputBox);
+        playbackScroll->setSizePolicy(QSizePolicy::Expanding, QSizePolicy::Preferred);
+        shellLayout->addWidget(playbackScroll);
+        shellLayout->setSizeConstraint(QLayout::SetNoConstraint);
         auto *outputRow = new QHBoxLayout;
         outputCombo_ = new QComboBox;
         outputCombo_->setAccessibleName(SC_TR("Output device"));
@@ -2303,7 +2317,8 @@ public:
         outputCombo_->setMinimumContentsLength(14);
         outputCombo_->setSizeAdjustPolicy(QComboBox::AdjustToMinimumContentsLengthWithIcon);
         outputRow->addWidget(outputCombo_, 1);
-        outputRow->addStretch();
+        systemVolume_ = new soundcurrent::SystemVolumeControl(startEnabled);
+        outputRow->addWidget(systemVolume_, 1);
         auto *updateNow = new QPushButton(SC_TR("Update"));
         updateNow->setObjectName("availableUpdate");
         updateNow->setToolTip(SC_TR("Open release downloads"));
@@ -2376,9 +2391,21 @@ public:
         peakStatus_ = new QLabel(SC_TR("Estimated peak: waiting for audio"));
         peakStatus_->setAccessibleName(SC_TR("Estimated output peak and clipping risk"));
         peakStatus_->setObjectName("peakStatus");
+        peakStatus_->setTextFormat(Qt::PlainText);
         peakStatus_->setWordWrap(true);
-        meterRow->addWidget(peakStatus_);
+        peakStatus_->setAlignment(Qt::AlignRight | Qt::AlignVCenter);
+        peakStatus_->setLayoutDirection(Qt::LeftToRight);
+        peakStatus_->setFont(QFontDatabase::systemFont(QFontDatabase::FixedFont));
+        peakClock_.start();
+        // The readout must not negotiate the meter width or its own height as
+        // digits, warning text and font weight change during playback.
+        peakStatus_->setSizePolicy(QSizePolicy::Ignored, QSizePolicy::Fixed);
+        reservePeakStatusSpace();
+        peakStatus_->installEventFilter(this);
         outputLayout->addLayout(meterRow);
+        auto *peakRow = new QHBoxLayout;
+        peakRow->addWidget(peakStatus_, 1);
+        outputLayout->addLayout(peakRow);
         auto *refreshRow = new QHBoxLayout;
         refreshRow->addWidget(new QLabel(SC_TR("Level refresh")));
         levelRefresh_ = new soundcurrent::AcceleratingSpinBox;
@@ -2400,7 +2427,9 @@ public:
         status_ = new QLabel(SC_TR("Equalizer is off. Your audio uses its normal output."));
         status_->setWordWrap(true);
         status_->setObjectName("status");
-        outputLayout->addWidget(status_);
+        // The status shares the peak readout's row (as in Studio), saving a footer row for the page above.
+        status_->setSizePolicy(QSizePolicy::Ignored, QSizePolicy::Preferred);
+        peakRow->insertWidget(0, status_, 1);
 #ifdef Q_OS_WIN
         auto *driverSetup = new QPushButton(SC_TR("Audio driver setup"));
         driverSetup->setObjectName("audioDriverSetup");
@@ -2752,8 +2781,8 @@ public:
         presetCombo_->setView(new QListView(presetCombo_));
         presetCombo_->setMaxVisibleItems(12);
         presetCombo_->view()->setVerticalScrollBarPolicy(Qt::ScrollBarAlwaysOn);
-        presetLayout->addWidget(presetCombo_);
         auto *presetRow = new soundcurrent::ui::ResponsiveRow;
+        presetRow->addWidget(presetCombo_, 1);  // the preset choice shares its buttons' row
         auto *save = new QPushButton(SC_TR("Save preset"));
         presetRow->addWidget(save);
         auto *reset = new QPushButton(SC_TR("Reset to flat"));
@@ -2793,20 +2822,23 @@ public:
         auto *curveHelp = new QLabel(SC_TR("Drag curve points or tune the selected band below."));
         curveHelp->setWordWrap(true);
         toolbar->addWidget(curveHelp, 1);
-        eqLayout->addLayout(toolbar);
+        // Band count, hint, headroom and the graph switch share one row to keep the section short.
         headroom_ = new QLabel;
-        headroom_->setWordWrap(true);
+        headroom_->setWordWrap(false);  // one line; the drag hint wraps instead
+        headroom_->setObjectName("autoHeadroom");
         headroom_->setLayoutDirection(QApplication::layoutDirection());
-        eqLayout->addWidget(headroom_);
+        toolbar->addWidget(headroom_);
+        eqLayout->addLayout(toolbar);
 
         auto *details = new QWidget;
         auto *detailsLayout = new QVBoxLayout(details);
         detailsLayout->setContentsMargins(0, 2, 0, 2);
-        detailsLayout->addWidget(new QLabel(SC_TR("Selected band")));
         auto *detailsRow = new soundcurrent::ui::ResponsiveRow;
         detailsRow->setObjectName("selectedBandEditor");
+        // One row: the title, then each field with its label beside it.
+        detailsRow->addWidget(new QLabel(SC_TR("Selected band")));
         auto *frequencyField = new QWidget;
-        auto *frequencyLayout = new QVBoxLayout(frequencyField);
+        auto *frequencyLayout = new QHBoxLayout(frequencyField);
         frequencyLayout->setContentsMargins(0, 0, 0, 0);
         frequencyLayout->addWidget(new QLabel(SC_TR("Frequency")));
         frequencyBox_ = new soundcurrent::AcceleratingDoubleSpinBox;
@@ -2819,7 +2851,7 @@ public:
         frequencyLayout->addWidget(frequencyBox_);
         detailsRow->addWidget(frequencyField,1);
         auto *gainField = new QWidget;
-        auto *gainLayout = new QVBoxLayout(gainField);
+        auto *gainLayout = new QHBoxLayout(gainField);
         gainLayout->setContentsMargins(0, 0, 0, 0);
         gainLayout->addWidget(new QLabel(SC_TR("Gain")));
         gainBox_ = new soundcurrent::AcceleratingDoubleSpinBox;
@@ -2832,7 +2864,7 @@ public:
         gainLayout->addWidget(gainBox_);
         detailsRow->addWidget(gainField,1);
         auto *qField = new QWidget;
-        auto *qLayout = new QVBoxLayout(qField);
+        auto *qLayout = new QHBoxLayout(qField);
         qLayout->setContentsMargins(0, 0, 0, 0);
         qLayout->addWidget(new QLabel(SC_TR("Filter Q")));
         qBox_ = new soundcurrent::AcceleratingDoubleSpinBox;
@@ -2849,17 +2881,19 @@ public:
         auto *showCurve = new QCheckBox(SC_TR("Show EQ response graph"));
         showCurve->setObjectName("showResponseGraph");
         showCurve->setChecked(QSettings().value("view/responseGraph", true).toBool());
-        eqLayout->addWidget(showCurve);
+        toolbar->addWidget(showCurve);
         curve_ = new CurveWidget;
         curve_->setObjectName("responseGraph");
         curve_->setVisible(showCurve->isChecked());
         connect(showCurve, &QCheckBox::toggled, curve_, [this](bool visible) {
             curve_->setVisible(visible);
             QSettings().setValue("view/responseGraph", visible);
+            scheduleBandFit();
         });
         eqLayout->addWidget(curve_);
 
         bandScroll_ = new BandScrollArea;
+        bandScroll_->setProperty("scrollsSideways", true); // many bands may scroll; the label-fit check allows it
         bandScroll_->setLayoutDirection(Qt::LeftToRight);
         bandScroll_->setWidgetResizable(false);
         // The fixed-width band strip scrolls inside this viewport.  Do not let
@@ -2878,17 +2912,23 @@ public:
         bandRow->addWidget(bandScale_);
         bandRow->addWidget(bandScroll_, 1);
         eqLayout->addLayout(bandRow);
-        auto *meterHelp = new QLabel(SC_TR("Bars beside the sliders show estimated post-EQ levels. Red peak text warns of possible clipping."));
-        meterHelp->setWordWrap(true);
-        eqLayout->addWidget(meterHelp);
+        // The meter explanation is a tooltip on the band strip rather than a line of text, saving height.
+        const QString meterHelp = SC_TR("Bars beside the sliders show estimated post-EQ levels. Red peak text warns of possible clipping.");
+        bandScroll_->setToolTip(meterHelp);
+        bandScroll_->setAccessibleDescription(meterHelp);
+        bandScale_->setToolTip(meterHelp);
         root->insertWidget(0, eqBox);
-        root->addWidget(outputBox);
         enhancements_=new soundcurrent::EnhancementControls(false);
         soundcurrent::EnhancementSettings savedEffects;
         for(std::size_t i=0;i<5;++i)savedEffects.values[i]=std::clamp(QSettings().value(QString("enhancements/%1").arg(i),0).toDouble(),0.,1.);
         if(!savedEffects.valid())savedEffects={};
         enhancements_->setSettings(savedEffects);audio_.setEnhancements(savedEffects);
-        root->addWidget(enhancements_);
+        {   // Enhancements have their own tab, right after the Equalizer.
+            auto *page=new QScrollArea;page->setObjectName("enhancementsPage");page->setWidgetResizable(true);
+            auto *pageBody=new QWidget;auto *pageLayout=new QVBoxLayout(pageBody);pageLayout->setContentsMargins(14,22,14,24);
+            pageLayout->addWidget(enhancements_);pageLayout->addStretch();page->setWidget(pageBody);
+            tabs_->insertTab(1,page,SC_TR("Enhancements"));
+        }
         enhancements_->onEdited=[this]{recordChange(enhancements_);markCustom();saveEnhancements();applyChanges();commitChange();};
 
         root->addStretch();
@@ -3131,6 +3171,7 @@ public:
 
 protected:
     bool eventFilter(QObject *watched, QEvent *event) override {
+        if (watched == peakStatus_ && event->type() == QEvent::FontChange) reservePeakStatusSpace();
         if (event->type() == QEvent::Resize && scroll_ && watched == scroll_->viewport()) scheduleBandFit();
         if (event->type() == QEvent::Wheel && scroll_) {
             auto *wheel = static_cast<QWheelEvent *>(event);
@@ -3199,21 +3240,73 @@ protected:
 
 
 public:
+    // The playback footer (with the system volume) stays in view on every tab, the peak text keeps its size,
+    // enhancements have their own tab, and the Equalizer page fits a typical window without scrolling.
+    void selfTestPlaybackFooter() {
+        auto *bar = findChild<QWidget *>("persistentPlaybackControls");
+        if (!bar || !bar->isAncestorOf(outputGain_) || !bar->isAncestorOf(power_) || !bar->isAncestorOf(systemVolume_->slider())) qFatal("System volume is not in the playback footer");
+        if (scroll_->widget()->isAncestorOf(bar)) qFatal("Playback controls are still inside the Equalizer page");
+        systemVolume_->applyRead(71,false);
+        if(systemVolume_->slider()->value()!=71)qFatal("System volume read synchronization failed");
+        if(!(peakStatus_->alignment() & Qt::AlignRight))qFatal("Peak readout not right aligned");
+        auto *enhancementsPage=findChild<QScrollArea *>("enhancementsPage");
+        if(!enhancementsPage || tabs_->indexOf(enhancementsPage)!=1 || !enhancementsPage->widget()->isAncestorOf(enhancements_))qFatal("Enhancements are not on their own tab");
+        {   auto *form=qobject_cast<QFormLayout *>(enhancements_->layout());
+            if(!form || !qobject_cast<QSlider *>(form->itemAt(0,QFormLayout::FieldRole)->layout()->itemAt(0)->widget()))qFatal("Enhancement sliders are not at the top of their panel");
+            if(form->labelForField(form->itemAt(0,QFormLayout::FieldRole)->layout())==nullptr)qFatal("First enhancement slider has no label");}
+        const auto oldSize = size();
+        const int oldTab = tabs_->currentIndex();
+        const QSignalBlocker blockPower(power_);
+        const bool oldPower = power_->isChecked();
+        power_->setChecked(true); // Blocked: exercise metering, never start audio.
+        resize(1050, 900);fitToDisplay();tabs_->setCurrentIndex(0);
+        for(int i=0;i<4;++i){fitBandControls();QCoreApplication::sendPostedEvents(nullptr,QEvent::LayoutRequest);QCoreApplication::processEvents();}
+        qInfo("Equalizer page fit: window %dx%d, page overflow %d px",width(),height(),scroll_->verticalScrollBar()->maximum());
+        if(height()>=880 && scroll_->verticalScrollBar()->maximum()>0){qWarning()<<"Equalizer page overflow"<<scroll_->verticalScrollBar()->maximum()<<size();qFatal("The Equalizer page needs scrolling in a 1050x900 window");}
+        for (const auto &trial : {QSize(1050, 640), QSize(800, 600)}) {
+            resize(trial);fitToDisplay();
+            for (int page = 0; page < tabs_->count(); ++page) {
+                tabs_->setCurrentIndex(page);
+                QCoreApplication::processEvents();
+                showLevels({},0.0);
+                QCoreApplication::sendPostedEvents(nullptr,QEvent::LayoutRequest);
+                QCoreApplication::processEvents();
+                const QRect volumeRect(systemVolume_->slider()->mapTo(this, QPoint()), systemVolume_->slider()->size());
+                if (!systemVolume_->slider()->isVisible() || !rect().contains(volumeRect)) qFatal("System volume is not visible on every tab");
+                const auto meterGeometry = overallLevel_->geometry();
+                const auto textGeometry = peakStatus_->geometry();
+                for (double peak : {0.0, 0.01, 0.5, 1.2, 0.0}) {
+                    showLevels({}, peak);
+                    QCoreApplication::processEvents();
+                    if (overallLevel_->geometry() != meterGeometry || peakStatus_->geometry() != textGeometry) qFatal("Peak text reflow moved the meter");
+                }
+            }
+        }
+        power_->setChecked(oldPower);
+        showLevels({}, 0.0);
+        tabs_->setCurrentIndex(oldTab);
+        resize(oldSize);
+        QCoreApplication::processEvents();
+    }
+
     void selfTestBandScaling() {
         const int original=countBox_->value();
+        for(int round=0;round<2;++round){fitBandControls();QCoreApplication::sendPostedEvents(nullptr,QEvent::LayoutRequest);QCoreApplication::processEvents();}
         const QRect curveGeometry=curve_->geometry();
         const QRect outputGeometry=outputGain_->geometry();
-        countBox_->setValue(15);QCoreApplication::processEvents();
+        countBox_->setValue(15);
+        for(int round=0;round<2;++round){fitBandControls();QCoreApplication::sendPostedEvents(nullptr,QEvent::LayoutRequest);QCoreApplication::processEvents();}
         if(sliders_.size()!=15 || frequencyButtons_.size()!=15)qFatal("Fifteen-band controls are incomplete");
         const int width15=bandScroll_->widget()->width();
         const QSize slider15=sliders_.front()->size();
         for(int i=0;i<sliders_.size();++i){
-            if(sliders_[i]->size()!=slider15 || sliders_[i]->height()<140)qFatal("Fifteen-band sliders scaled unevenly");
+            if(sliders_[i]->size()!=slider15 || sliders_[i]->height()<90)qFatal("Fifteen-band sliders scaled unevenly");
             if(i && sliders_[i-1]->geometry().right()>=sliders_[i]->geometry().left())qFatal("Fifteen-band sliders overlap");
         }
         countBox_->setValue(16);QCoreApplication::processEvents();
         if(sliders_.size()!=16 || frequencyButtons_.size()!=16)qFatal("Sixteenth band was not added");
-        fitBandControls();QCoreApplication::processEvents();
+        // Fitting can show or hide the page's scroll bar, which changes the width; settle twice.
+        for(int round=0;round<2;++round){fitBandControls();QCoreApplication::sendPostedEvents(nullptr,QEvent::LayoutRequest);QCoreApplication::processEvents();}
         {   const int visible=bandScroll_->width()-2*bandScroll_->frameWidth();
             int column=kMinBandColumn;auto *row=bandScroll_->widget()->layout();for(int i=0;i<row->count();++i)column=std::max(column,row->itemAt(i)->minimumSize().width()+row->spacing());for(auto *caption:frequencyButtons_)column=std::max(column,caption->fontMetrics().horizontalAdvance(caption->text())+kBandCaptionPadding);
             const int expected=std::max(16*column,visible);
@@ -3238,7 +3331,7 @@ public:
         auto *bar=bandScroll_->horizontalScrollBar();bar->setValue(bar->maximum());QCoreApplication::processEvents();
         const QRect last(frequencyButtons_.back()->mapTo(bandScroll_->viewport(),QPoint()),frequencyButtons_.back()->size());
         if(!bandScroll_->viewport()->rect().intersects(last))qFatal("Band 16 cannot be reached by scrolling");
-        if(curve_->geometry()!=curveGeometry || outputGain_->geometry()!=outputGeometry)qFatal("Band-count change moved unrelated controls");
+        if(curve_->geometry()!=curveGeometry || outputGain_->geometry()!=outputGeometry){qWarning()<<"Curve"<<curveGeometry<<curve_->geometry()<<"output gain"<<outputGeometry<<outputGain_->geometry();qFatal("Band-count change moved unrelated controls");}
         bar->setValue(0);countBox_->setValue(31);QCoreApplication::processEvents();fitBandControls();QCoreApplication::processEvents();
         {   int column=kMinBandColumn;auto *row=bandScroll_->widget()->layout();for(int i=0;i<row->count();++i)column=std::max(column,row->itemAt(i)->minimumSize().width()+row->spacing());for(auto *caption:frequencyButtons_)column=std::max(column,caption->fontMetrics().horizontalAdvance(caption->text())+kBandCaptionPadding);
             const int visible=bandScroll_->width()-2*bandScroll_->frameWidth();
@@ -3846,7 +3939,7 @@ private:
             slider->setRange(-12 * kBandSliderSteps, 12 * kBandSliderSteps);
             slider->setSingleStep(1);
             slider->setPageStep(kBandSliderSteps);
-            slider->setMinimumHeight(140);
+            slider->setMinimumHeight(100);
             slider->setAccessibleName(QString(SC_TR("Band %1 gain")).arg(QLocale().toString(i + 1)));
             slider->installEventFilter(this);
             sliders_.append(slider);
@@ -3896,26 +3989,43 @@ private:
             levelBars_[i]->setToolTip(soundcurrent::i18n::estimatedBandLevelText(frequencyLabel(bands_[i].frequency),db));
         }
         if (!power_->isChecked()) {
+            peakReadout_.reset();
             overallLevel_->reset();
             peakStatus_->setText(SC_TR("Estimated peak: EQ off"));
             setPeakTone("muted");
-        } else if (peak <= 0.000001) {
-            overallLevel_->setLevel(-60.0);
-            peakStatus_->setText(SC_TR("Estimated peak: waiting for audio"));
-            setPeakTone("muted");
         } else {
-            const double db = 20.0 * std::log10(peak);
+            const double db = 20.0 * std::log10(std::max(peak, 0.000001));
             overallLevel_->setLevel(db);
             overallLevel_->setToolTip(soundcurrent::i18n::numberWithUnit(
                 SC_TR("Estimated overall output peak: %1 dBFS"),
                 QLocale().toString(db, 'f', 1), QStringLiteral("dBFS")));
-            peakStatus_->setText(db >= -1.0
+            // The meter moves at the refresh rate; the text changes at most five times a second so it can be read.
+            const auto now = peakClock_.elapsed();
+            if (!peakReadout_.update(peak, now)) return;
+            const double readableDb = peakReadout_.db();
+            const bool clipping = peakReadout_.clipping(now);
+            if (readableDb <= -119) {
+                peakStatus_->setText(SC_TR("Estimated peak: waiting for audio"));
+                setPeakTone("muted");
+                peakStatus_->setToolTip(peakStatus_->text());
+                return;
+            }
+            peakStatus_->setText(clipping
                                      ? soundcurrent::i18n::numberWithUnit(SC_TR("Clipping risk · estimated peak %1 dBFS"),
-                                           QLocale().toString(db, 'f', 1), QStringLiteral("dBFS"))
+                                           QLocale().toString(readableDb, 'f', 1), QStringLiteral("dBFS"))
                                      : soundcurrent::i18n::numberWithUnit(SC_TR("Estimated peak %1 dBFS"),
-                                           QLocale().toString(db, 'f', 1), QStringLiteral("dBFS")));
-            setPeakTone(db >= -1.0 ? "danger" : db >= -6.0 ? "warning" : "ok");
+                                           QLocale().toString(readableDb, 'f', 1), QStringLiteral("dBFS")));
+            setPeakTone(clipping ? "danger" : readableDb >= -6.0 ? "warning" : "ok");
         }
+        peakStatus_->setToolTip(peakStatus_->text());
+    }
+
+    void reservePeakStatusSpace() {
+        auto normalFont = peakStatus_->font();
+        normalFont.setBold(false);
+        const int height = 2 * QFontMetrics(normalFont).lineSpacing() + 4;
+        if (peakStatus_->minimumHeight() != height || peakStatus_->maximumHeight() != height)
+            peakStatus_->setFixedHeight(height);
     }
 
     void showSettings() {
@@ -3952,16 +4062,16 @@ private:
         for(auto *caption:frequencyButtons_)column=std::max(column,caption->fontMetrics().horizontalAdvance(caption->text())+kBandCaptionPadding);
         const int visible=std::max(0,bandScroll_->width()-frame);
         const int width=std::max(int(bands_.size())*column,visible);
-        // Taller windows give taller sliders: take the page's spare height, and at
-        // least 40% of the page, within limits. The strip's own height is measured
-        // from what is shown now (bandStripHeight_), not from a freshly rebuilt body.
+        // Taller windows give taller sliders, using only the page's spare height
+        // (the response graph keeps its size for fine dragging), within limits.
+        // The strip's own height is measured from what is shown now (bandStripHeight_).
         int height=bandStripHeight_>0?bandStripHeight_:kMinBandStrip;
         if(scroll_ && scroll_->widget() && scroll_->viewport()->height()>0){
             auto *content=scroll_->widget();
             const int page=scroll_->viewport()->height();
             const int needed=content->layout() && content->layout()->hasHeightForWidth()
                 ? content->layout()->totalHeightForWidth(scroll_->viewport()->width()) : content->sizeHint().height();
-            height=std::max(height+page-needed,page*2/5);
+            height=height+page-needed;
         }
         height=std::max(std::min(height,kMaxBandStrip),std::max(kMinBandStrip,body->minimumSizeHint().height()));
         // Ignore one- or two-pixel differences from rounding so the strip settles.
@@ -4838,6 +4948,9 @@ private:
     QSpinBox *levelRefresh_ = nullptr;
     QCheckBox *peakMarkers_ = nullptr;
     QLabel *peakStatus_ = nullptr;
+    soundcurrent::SystemVolumeControl *systemVolume_ = nullptr;
+    QElapsedTimer peakClock_;
+    soundcurrent::ReadablePeak peakReadout_;
     QLabel *status_ = nullptr;
     QLabel *headroom_ = nullptr;
     QSpinBox *countBox_ = nullptr;
@@ -4857,7 +4970,7 @@ private:
     int bandStripHeight_ = 0;
     static constexpr int kBandSliderSteps = 10; // slider steps per dB
     static constexpr int kMinBandColumn = 44;   // narrowest band column before the strip scrolls
-    static constexpr int kMinBandStrip = 210;
+    static constexpr int kMinBandStrip = 170;  // low enough that a 1050x900 window needs no page scrolling
     static constexpr int kMaxBandStrip = 520;
     static constexpr int kBandCaptionPadding = 14; // caption button side padding, border and column spacing
     QVector<BandLevelMeter *> levelBars_;
@@ -5477,6 +5590,7 @@ int main(int argc, char **argv) {
         testWindow.show();
         app.processEvents();
         testWindow.selfTestBandScaling();
+        testWindow.selfTestPlaybackFooter();
         testWindow.selfTestAnalysisIdle();
         if (auto *display = testWindow.screen()) {
             const auto available = display->availableGeometry();
@@ -5722,9 +5836,9 @@ int main(int argc, char **argv) {
         testWindow.show();
         app.processEvents();
         auto *tabs = testWindow.findChild<QTabWidget *>();
-        if (!tabs || tabs->count() != 2 || tabs->currentIndex() != 0 || tabs->tabText(0) != "Equalizer" ||
-            tabs->tabText(2-1) != "Analysis && calibration")
-            qFatal("Expected Equalizer first and selected, and Analysis && calibration last");
+        if (!tabs || tabs->count() != 3 || tabs->currentIndex() != 0 || tabs->tabText(0) != "Equalizer" ||
+            tabs->tabText(1) != "Enhancements" || tabs->tabText(2) != "Analysis && calibration")
+            qFatal("Expected Equalizer first and selected, then Enhancements, and Analysis && calibration last");
         auto *updateShortcut=testWindow.findChild<QPushButton *>("availableUpdate");
         if(!updateShortcut || !updateShortcut->isHidden())qFatal("Update shortcut is visible without an available update");
         updateShortcut->show();app.processEvents();
@@ -5739,7 +5853,8 @@ int main(int argc, char **argv) {
         if(!equipmentSetup || !calibrationSetup || !microphoneSetup)qFatal("Setup sections are missing their dialogs");
 
         if (!outer || !settingsPage || !outer->isAncestorOf(firstBandSlider()) ||
-            !outer->isAncestorOf(presets) || !outer->isAncestorOf(outputGain) ||
+            !outer->isAncestorOf(presets) || outer->isAncestorOf(outputGain) ||
+            !testWindow.findChild<QWidget *>("persistentPlaybackControls")->isAncestorOf(outputGain) ||
             !equipmentSetup->isAncestorOf(speakers))
             qFatal("Equalizer and configuration controls are on the wrong tabs");
         auto *firstGroup = qobject_cast<QGroupBox *>(outer->widget()->layout()->itemAt(0)->widget());
@@ -5775,7 +5890,7 @@ int main(int argc, char **argv) {
                 !testWindow.grab().save(QDir(screenshotDirectory).filePath("equalizer.png")))
                 qFatal("Cannot save equalizer UI test screenshot");
         }
-        tabs->setCurrentIndex(1);
+        tabs->setCurrentIndex(2);
         settleUi();
         if (!screenshotDirectory.isEmpty() &&
             !testWindow.grab().save(QDir(screenshotDirectory).filePath("analysis.png")))
@@ -5834,7 +5949,7 @@ int main(int argc, char **argv) {
         QCoreApplication::sendEvent(band, &wheel);
         if (band->value() != beforeWheel || outer->verticalScrollBar()->value() <= 0)
             qFatal("Mouse wheel changed an EQ band instead of scrolling the window");
-        tabs->setCurrentIndex(1);
+        tabs->setCurrentIndex(2);
         app.processEvents();
         calibrationSetup->show();
         auto *calibrationScroll=calibrationSetup->findChild<QScrollArea *>("calibrationSetupScroll");
@@ -5873,6 +5988,22 @@ int main(int argc, char **argv) {
     if (app.arguments().contains("--localization-ui-test")) {
         auto ownedWindow=std::make_unique<MainWindow>(false);
         auto &window=*ownedWindow;
+        {   // "Apply changes" restarts in a new language; it is available only after a change.
+            auto *apply=window.findChild<QPushButton *>("applyLanguage");auto *languageChoice=window.findChild<QComboBox *>("uiLanguage");
+            if(!apply || !languageChoice || apply->isEnabled())qFatal("Language Apply changes button missing or enabled without a change");
+            const int was=languageChoice->currentIndex();languageChoice->setCurrentIndex(was==0?1:0);
+            if(!apply->isEnabled())qFatal("Changing the language did not enable Apply changes");
+            languageChoice->setCurrentIndex(was);
+            if(apply->isEnabled())qFatal("Restoring the language left Apply changes enabled");
+        }
+        // With --check-label-fit, every visible label, button and content-sized drop-down
+        // must show its whole text at a typical window size in this language.
+        if(app.arguments().contains("--check-label-fit")) {
+            const auto problems=soundcurrent::ui::unfittedTextInApplication(&window);
+            for(const auto &problem:problems)qWarning().noquote()<<problem;
+            if(!problems.isEmpty())qFatal("%lld text controls are too narrow for their text",static_cast<long long>(problems.size()));
+            qInfo("Label fit check passed");
+        }
         if(QCoreApplication::instance()->property("soundcurrentInterfaceLanguage").toString()!=localization.loaded())
             qFatal("Audio helper language does not follow the loaded interface catalog");
         for(const auto &reason:QStringList{"Unsupported Studio profile schema","Studio profile has an invalid numeric field","Studio profile has an invalid boolean field","Invalid Studio channel count","Invalid Studio profile channel count","Invalid Studio channel name or filters","Too many Studio channel filters","Invalid Studio route","Duplicate Studio route","Invalid route indexes or weight","Invalid route number","Too many Studio routes","Invalid filter type","Shared and channel EQ exceed 96 filters; remove some channel filters","Invalid enhancement parameter count","Invalid enhancement parameter type","Enhancements outside supported ranges"})
@@ -6108,8 +6239,11 @@ int main(int argc, char **argv) {
 #endif
     QLockFile instanceLock(QDir(runtime).filePath(previewInstance ? "soundcurrent-eq-preview.lock" : "soundcurrent-eq.lock"));
     instanceLock.setStaleLockTime(0);
-    if (!instanceLock.tryLock(200)) {
-        if (instanceLock.error() == QLockFile::LockFailedError) {
+    // A copy started by "Apply changes" waits for the previous copy to finish closing.
+    // It never hands off to the closing copy, which would leave nothing running.
+    const bool restartedCopy = soundcurrent::i18n::restarted();
+    if (!instanceLock.tryLock(restartedCopy ? 60000 : 200)) {
+        if (!restartedCopy && instanceLock.error() == QLockFile::LockFailedError) {
             QElapsedTimer timer;
             timer.start();
             while (timer.elapsed() < 2000) {
@@ -6201,5 +6335,7 @@ int main(int argc, char **argv) {
     });
     if (!app.arguments().contains("--background") || !QSystemTrayIcon::isSystemTrayAvailable())
         window.show();
-    return app.exec();
+    const int exitCode = app.exec();
+    soundcurrent::i18n::restartIfRequested();
+    return exitCode;
 }

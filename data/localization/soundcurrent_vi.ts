@@ -244,18 +244,6 @@ Bạn vẫn muốn xóa không?</translation>
       <translation>Hổ phách</translation>
     </message>
     <message>
-      <source>Ambience</source>
-      <translation>Âm vang không gian</translation>
-    </message>
-    <message>
-      <source>Ambience damping</source>
-      <translation>Độ giảm chấn âm vang không gian</translation>
-    </message>
-    <message>
-      <source>Ambience decay</source>
-      <translation>Thời gian suy giảm âm vang không gian</translation>
-    </message>
-    <message>
       <source>Amp details</source>
       <translation>Chi tiết ampli</translation>
     </message>
@@ -339,6 +327,10 @@ Bạn vẫn muốn xóa không?</translation>
       <source>Apply amplifier correction?</source>
       <translation>Áp dụng hiệu chỉnh bộ khuếch đại?</translation>
       <extracomment>Confirmation title before applying a measured amplifier frequency-response correction. Correction changes EQ, not hardware gain or firmware.</extracomment>
+    </message>
+    <message>
+      <source>Apply changes</source>
+      <translation>Áp dụng thay đổi</translation>
     </message>
     <message>
       <source>Apply only if these conditions match your system.</source>
@@ -499,8 +491,12 @@ Bạn vẫn muốn xóa không?</translation>
       <translation>Giảm âm trầm</translation>
     </message>
     <message>
-      <source>Bass adds low-frequency weight; Clarity adds high-frequency detail; Ambience adds room reflections; Surround widens stereo; Dynamic Boost compresses and raises quieter material with a peak ceiling. Boosting can increase output level.</source>
-      <translation>Âm trầm tăng độ đầy ở tần số thấp; Độ rõ tăng chi tiết ở tần số cao; Âm vang không gian thêm phản xạ phòng; Surround mở rộng stereo. Tăng cường động nén và nâng âm nhỏ với giới hạn đỉnh. Tăng cường có thể làm tăng mức đầu ra.</translation>
+      <source>Bass enhancement</source>
+      <translation>Tăng cường âm trầm</translation>
+    </message>
+    <message>
+      <source>Bass enhancement adds low-frequency weight; Presence adds upper-frequency detail; Stereo width widens the stereo image; Room reverb adds room reflections; Compression evens out levels and raises quieter passages under a peak ceiling. These can raise the output level.</source>
+      <translation>Tăng cường âm trầm thêm độ dày cho dải tần thấp; độ hiện diện thêm chi tiết cho dải tần cao; độ rộng stereo mở rộng hình ảnh stereo; vang phòng thêm phản xạ của căn phòng; nén làm đều mức âm và nâng các đoạn nhỏ hơn dưới một mức trần đỉnh. Các hiệu ứng này có thể làm tăng mức đầu ra.</translation>
     </message>
     <message>
       <source>Bass frequency</source>
@@ -747,10 +743,6 @@ Bạn vẫn muốn xóa không?</translation>
       <translation>Độ rõ</translation>
     </message>
     <message>
-      <source>Clarity frequency</source>
-      <translation>Tần số tăng độ rõ</translation>
-    </message>
-    <message>
       <source>Classical</source>
       <translation>Nhạc cổ điển</translation>
     </message>
@@ -787,6 +779,26 @@ Bạn vẫn muốn xóa không?</translation>
       <source>Combined speaker/amplifier/microphone/room response; not an isolated equipment measurement. %1 / %2</source>
       <translation>Đáp tuyến tổng hợp của loa/bộ khuếch đại/micrô/phòng; không phải phép đo riêng một thiết bị. %1 / %2</translation>
       <extracomment>New authored measurement condition note. %1 and %2 preserve input/output device captions. Does not claim independent speaker or microphone calibration.</extracomment>
+    </message>
+    <message>
+      <source>Compression</source>
+      <translation>Nén</translation>
+    </message>
+    <message>
+      <source>Compressor attack</source>
+      <translation>Thời gian tấn công của bộ nén</translation>
+    </message>
+    <message>
+      <source>Compressor ratio</source>
+      <translation>Tỷ lệ của bộ nén</translation>
+    </message>
+    <message>
+      <source>Compressor release</source>
+      <translation>Thời gian nhả của bộ nén</translation>
+    </message>
+    <message>
+      <source>Compressor threshold</source>
+      <translation>Ngưỡng của bộ nén</translation>
     </message>
     <message>
       <source>Conditions</source>
@@ -1120,34 +1132,6 @@ Bạn vẫn muốn xóa không?</translation>
       <translation>Hoàng hôn</translation>
     </message>
     <message>
-      <source>Dynamic Boost</source>
-      <translation>Tăng cường động</translation>
-    </message>
-    <message>
-      <source>Dynamics attack</source>
-      <translation>Thời gian attack của xử lý động</translation>
-    </message>
-    <message>
-      <source>Dynamics ceiling</source>
-      <translation>Giới hạn đỉnh của xử lý động</translation>
-    </message>
-    <message>
-      <source>Dynamics makeup</source>
-      <translation>Gain bù của xử lý động</translation>
-    </message>
-    <message>
-      <source>Dynamics ratio</source>
-      <translation>Tỷ lệ nén của xử lý động</translation>
-    </message>
-    <message>
-      <source>Dynamics release</source>
-      <translation>Thời gian release của xử lý động</translation>
-    </message>
-    <message>
-      <source>Dynamics threshold</source>
-      <translation>Ngưỡng của xử lý động</translation>
-    </message>
-    <message>
       <source>Edit / save copy</source>
       <translation>Chỉnh sửa / lưu bản sao</translation>
     </message>
@@ -1162,6 +1146,10 @@ Bạn vẫn muốn xóa không?</translation>
     <message>
       <source>Electronic</source>
       <translation>Nhạc điện tử</translation>
+    </message>
+    <message>
+      <source>Enhancements</source>
+      <translation>Cải thiện âm thanh</translation>
     </message>
     <message>
       <source>Enhancements outside supported ranges</source>
@@ -1342,6 +1330,10 @@ Bạn vẫn muốn xóa không?</translation>
     <message>
       <source>Expanded test language</source>
       <translation>Ngôn ngữ thử với chuỗi mở rộng</translation>
+    </message>
+    <message>
+      <source>Expansion / compression</source>
+      <translation>Mở rộng / nén</translation>
     </message>
     <message>
       <source>Expected a JSON equipment profile. Import response text using the response import button.</source>
@@ -1554,6 +1546,10 @@ Bạn vẫn muốn xóa không?</translation>
     <message>
       <source>History length</source>
       <translation>Độ dài lịch sử</translation>
+    </message>
+    <message>
+      <source>How many decibels the graph shows below its top. Raise it to see the noise floor. Ctrl+wheel on the graph changes it too.</source>
+      <translation>Số decibel mà biểu đồ hiển thị bên dưới mép trên. Tăng giá trị để thấy mức nhiễu nền. Ctrl+con lăn chuột trên biểu đồ cũng thay đổi giá trị này.</translation>
     </message>
     <message>
       <source>I understand that unknown room, microphone, clothing and placement effects remain in this estimate.</source>
@@ -1853,6 +1849,10 @@ Bạn vẫn muốn xóa không?</translation>
       <translation>Sáng</translation>
     </message>
     <message>
+      <source>Limiter</source>
+      <translation>Bộ giới hạn</translation>
+    </message>
+    <message>
       <source>Linear</source>
       <translation>Tuyến tính</translation>
     </message>
@@ -1913,6 +1913,10 @@ Bạn vẫn muốn xóa không?</translation>
       <source>Low-shelf filter</source>
       <translation>Bộ lọc shelving tần số thấp</translation>
       <extracomment>Shelving EQ: raise/lower the low-frequency region. Do not translate as low-pass; it is not a cutoff filter.</extracomment>
+    </message>
+    <message>
+      <source>Makeup gain</source>
+      <translation>Độ lợi bù</translation>
     </message>
     <message>
       <source>Manage profiles</source>
@@ -2128,6 +2132,10 @@ Bạn vẫn muốn xóa không?</translation>
     <message>
       <source>Music mode</source>
       <translation>Chế độ âm nhạc</translation>
+    </message>
+    <message>
+      <source>Mute</source>
+      <translation>Tắt tiếng</translation>
     </message>
     <message>
       <source>My equipment</source>
@@ -2385,6 +2393,10 @@ Bạn vẫn muốn xóa không?</translation>
       <translation>Tạm dừng xử lý và mở thiết lập âm thanh. Ứng dụng vẫn mở và báo kết quả. Khởi động lại Windows sau khi cài driver.</translation>
     </message>
     <message>
+      <source>Peak ceiling</source>
+      <translation>Mức trần đỉnh</translation>
+    </message>
+    <message>
       <source>Peak hold</source>
       <translation>Giữ đỉnh</translation>
     </message>
@@ -2487,6 +2499,14 @@ Bạn vẫn muốn xóa không?</translation>
     <message>
       <source>Post gain value in decibels</source>
       <translation>Giá trị gain sau EQ theo decibel</translation>
+    </message>
+    <message>
+      <source>Presence</source>
+      <translation>Độ hiện diện</translation>
+    </message>
+    <message>
+      <source>Presence frequency</source>
+      <translation>Tần số hiện diện</translation>
     </message>
     <message>
       <source>Preset name:</source>
@@ -2846,6 +2866,10 @@ Bạn vẫn muốn xóa không?</translation>
       <translation>Khởi động lại Windows trước khi sử dụng bộ cân bằng âm hoặc cài đặt VB-CABLE. Thay đổi trình điều khiển âm thanh cần khởi động lại hệ thống.</translation>
     </message>
     <message>
+      <source>Restart now in the selected language and formats. Audio pauses briefly while the app restarts.</source>
+      <translation>Khởi động lại ngay với ngôn ngữ và định dạng đã chọn. Âm thanh tạm ngắt trong lúc ứng dụng khởi động lại.</translation>
+    </message>
+    <message>
       <source>Restore Defaults</source>
       <translation>Khôi phục mặc định</translation>
     </message>
@@ -2862,6 +2886,14 @@ Bạn vẫn muốn xóa không?</translation>
       <translation>Thử lại</translation>
     </message>
     <message>
+      <source>Reverb damping</source>
+      <translation>Giảm chấn tiếng vang</translation>
+    </message>
+    <message>
+      <source>Reverb decay</source>
+      <translation>Thời gian tắt dần tiếng vang</translation>
+    </message>
+    <message>
       <source>Review estimated profile</source>
       <translation>Xem lại cấu hình ước tính</translation>
     </message>
@@ -2876,6 +2908,10 @@ Bạn vẫn muốn xóa không?</translation>
     <message>
       <source>Rock</source>
       <translation>Rock</translation>
+    </message>
+    <message>
+      <source>Room reverb</source>
+      <translation>Vang phòng</translation>
     </message>
     <message>
       <source>Rose</source>
@@ -3302,6 +3338,10 @@ Bạn vẫn muốn xóa không?</translation>
       <translation>Âm thanh nổi</translation>
     </message>
     <message>
+      <source>Stereo width</source>
+      <translation>Độ rộng stereo</translation>
+    </message>
+    <message>
       <source>Stone</source>
       <translation>Đá</translation>
     </message>
@@ -3336,10 +3376,6 @@ Bạn vẫn muốn xóa không?</translation>
       <translation>Các thay đổi đề xuất cho EQ phát âm thanh</translation>
     </message>
     <message>
-      <source>Surround Sound</source>
-      <translation>Âm thanh vòm</translation>
-    </message>
-    <message>
       <source>Surround speaker</source>
       <translation>Loa vòm</translation>
       <extracomment>Speaker used for surround audio channels; not an app surround-mode toggle.</extracomment>
@@ -3351,6 +3387,10 @@ Bạn vẫn muốn xóa không?</translation>
     <message>
       <source>System response profile editor opened. Saved profiles are available in the equipment library.</source>
       <translation>Đã mở trình sửa cấu hình đáp tuyến hệ thống. Các cấu hình đã lưu có trong thư viện thiết bị.</translation>
+    </message>
+    <message>
+      <source>System volume</source>
+      <translation>Âm lượng hệ thống</translation>
     </message>
     <message>
       <source>TV Dialogue</source>

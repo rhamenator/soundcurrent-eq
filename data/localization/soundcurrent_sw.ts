@@ -244,18 +244,6 @@ Unataka kuifuta hata hivyo?</translation>
       <translation>Kaharabu</translation>
     </message>
     <message>
-      <source>Ambience</source>
-      <translation>Mwangwi wa mazingira</translation>
-    </message>
-    <message>
-      <source>Ambience damping</source>
-      <translation>Upunguzaji wa mwangwi wa mazingira</translation>
-    </message>
-    <message>
-      <source>Ambience decay</source>
-      <translation>Muda wa kufifia kwa mwangwi wa mazingira</translation>
-    </message>
-    <message>
       <source>Amp details</source>
       <translation>Maelezo ya amplifaya</translation>
     </message>
@@ -339,6 +327,10 @@ Unataka kuifuta hata hivyo?</translation>
       <source>Apply amplifier correction?</source>
       <translation>Utumie marekebisho ya amplifaya?</translation>
       <extracomment>Confirmation title before applying a measured amplifier frequency-response correction. Correction changes EQ, not hardware gain or firmware.</extracomment>
+    </message>
+    <message>
+      <source>Apply changes</source>
+      <translation>Tumia mabadiliko</translation>
     </message>
     <message>
       <source>Apply only if these conditions match your system.</source>
@@ -499,8 +491,12 @@ Unataka kuifuta hata hivyo?</translation>
       <translation>Punguza besi</translation>
     </message>
     <message>
-      <source>Bass adds low-frequency weight; Clarity adds high-frequency detail; Ambience adds room reflections; Surround widens stereo; Dynamic Boost compresses and raises quieter material with a peak ceiling. Boosting can increase output level.</source>
-      <translation>Besi huongeza uzito wa masafa ya chini; Uwazi huongeza maelezo ya masafa ya juu; Mwangwi wa mazingira huongeza sauti zinazorudi kutoka chumbani; Surround hupanua stereo; Dynamic Boost hubana na kuongeza sauti hafifu huku ikiweka kikomo cha kilele. Kuongeza sauti kunaweza kuongeza kiwango cha tokeo.</translation>
+      <source>Bass enhancement</source>
+      <translation>Uimarishaji wa besi</translation>
+    </message>
+    <message>
+      <source>Bass enhancement adds low-frequency weight; Presence adds upper-frequency detail; Stereo width widens the stereo image; Room reverb adds room reflections; Compression evens out levels and raises quieter passages under a peak ceiling. These can raise the output level.</source>
+      <translation>Uimarishaji wa besi huongeza uzito kwa masafa ya chini; uwepo huongeza undani kwa masafa ya juu; upana wa stereo hupanua picha ya stereo; mwangwi wa chumba huongeza miakisi ya chumba; ukandamizaji husawazisha viwango na kuinua sehemu tulivu chini ya kikomo cha kilele. Vinaweza kuongeza kiwango cha sauti inayotoka.</translation>
     </message>
     <message>
       <source>Bass frequency</source>
@@ -747,10 +743,6 @@ Unataka kuifuta hata hivyo?</translation>
       <translation>Uwazi</translation>
     </message>
     <message>
-      <source>Clarity frequency</source>
-      <translation>Masafa ya uwazi</translation>
-    </message>
-    <message>
       <source>Classical</source>
       <translation>Muziki wa klasiki</translation>
     </message>
@@ -787,6 +779,26 @@ Unataka kuifuta hata hivyo?</translation>
       <source>Combined speaker/amplifier/microphone/room response; not an isolated equipment measurement. %1 / %2</source>
       <translation>Mwitikio wa pamoja wa spika/amplifaya/maikrofoni/chumba; si kipimo cha kifaa kimoja pekee. %1 / %2</translation>
       <extracomment>New authored measurement condition note. %1 and %2 preserve input/output device captions. Does not claim independent speaker or microphone calibration.</extracomment>
+    </message>
+    <message>
+      <source>Compression</source>
+      <translation>Ukandamizaji</translation>
+    </message>
+    <message>
+      <source>Compressor attack</source>
+      <translation>Muda wa kuanza kwa kikandamizaji</translation>
+    </message>
+    <message>
+      <source>Compressor ratio</source>
+      <translation>Uwiano wa kikandamizaji</translation>
+    </message>
+    <message>
+      <source>Compressor release</source>
+      <translation>Muda wa kuachilia wa kikandamizaji</translation>
+    </message>
+    <message>
+      <source>Compressor threshold</source>
+      <translation>Kizingiti cha kikandamizaji</translation>
     </message>
     <message>
       <source>Conditions</source>
@@ -1120,34 +1132,6 @@ Unataka kuifuta hata hivyo?</translation>
       <translation>Machweo</translation>
     </message>
     <message>
-      <source>Dynamic Boost</source>
-      <translation>Ongezeko la sauti kwa mgandamizo</translation>
-    </message>
-    <message>
-      <source>Dynamics attack</source>
-      <translation>Muda wa kuanza mgandamizo</translation>
-    </message>
-    <message>
-      <source>Dynamics ceiling</source>
-      <translation>Kikomo cha kilele cha mgandamizo</translation>
-    </message>
-    <message>
-      <source>Dynamics makeup</source>
-      <translation>Gain ya kufidia mgandamizo</translation>
-    </message>
-    <message>
-      <source>Dynamics ratio</source>
-      <translation>Uwiano wa mgandamizo</translation>
-    </message>
-    <message>
-      <source>Dynamics release</source>
-      <translation>Muda wa kuachia mgandamizo</translation>
-    </message>
-    <message>
-      <source>Dynamics threshold</source>
-      <translation>Kiwango cha kuanza mgandamizo</translation>
-    </message>
-    <message>
       <source>Edit / save copy</source>
       <translation>Hariri / hifadhi nakala</translation>
     </message>
@@ -1162,6 +1146,10 @@ Unataka kuifuta hata hivyo?</translation>
     <message>
       <source>Electronic</source>
       <translation>Muziki wa elektroniki</translation>
+    </message>
+    <message>
+      <source>Enhancements</source>
+      <translation>Uboreshaji wa sauti</translation>
     </message>
     <message>
       <source>Enhancements outside supported ranges</source>
@@ -1342,6 +1330,10 @@ Unataka kuifuta hata hivyo?</translation>
     <message>
       <source>Expanded test language</source>
       <translation>Lugha ya majaribio yenye maandishi yaliyopanuliwa</translation>
+    </message>
+    <message>
+      <source>Expansion / compression</source>
+      <translation>Upanuzi / mgandamizo</translation>
     </message>
     <message>
       <source>Expected a JSON equipment profile. Import response text using the response import button.</source>
@@ -1554,6 +1546,10 @@ Unataka kuifuta hata hivyo?</translation>
     <message>
       <source>History length</source>
       <translation>Urefu wa historia</translation>
+    </message>
+    <message>
+      <source>How many decibels the graph shows below its top. Raise it to see the noise floor. Ctrl+wheel on the graph changes it too.</source>
+      <translation>Ni desibeli ngapi grafu inaonyesha chini ya ukingo wake wa juu. Iongeze ili kuona kiwango cha kelele ya msingi. Ctrl+gurudumu la kipanya kwenye grafu pia huibadilisha.</translation>
     </message>
     <message>
       <source>I understand that unknown room, microphone, clothing and placement effects remain in this estimate.</source>
@@ -1853,6 +1849,10 @@ Unataka kuifuta hata hivyo?</translation>
       <translation>Mwanga</translation>
     </message>
     <message>
+      <source>Limiter</source>
+      <translation>Kidhibiti cha kilele</translation>
+    </message>
+    <message>
       <source>Linear</source>
       <translation>Mstari</translation>
     </message>
@@ -1913,6 +1913,10 @@ Unataka kuifuta hata hivyo?</translation>
       <source>Low-shelf filter</source>
       <translation>Kichujio cha shelving kwa masafa ya chini</translation>
       <extracomment>Shelving EQ: raise/lower the low-frequency region. Do not translate as low-pass; it is not a cutoff filter.</extracomment>
+    </message>
+    <message>
+      <source>Makeup gain</source>
+      <translation>Faida ya kufidia</translation>
     </message>
     <message>
       <source>Manage profiles</source>
@@ -2128,6 +2132,10 @@ Unataka kuifuta hata hivyo?</translation>
     <message>
       <source>Music mode</source>
       <translation>Hali ya muziki</translation>
+    </message>
+    <message>
+      <source>Mute</source>
+      <translation>Nyamazisha</translation>
     </message>
     <message>
       <source>My equipment</source>
@@ -2385,6 +2393,10 @@ Unataka kuifuta hata hivyo?</translation>
       <translation>Sitisha uchakataji kwa muda na ufungue usanidi wa sauti. Programu hubaki wazi na kuripoti matokeo. Anzisha Windows upya baada ya kusakinisha kiendeshi.</translation>
     </message>
     <message>
+      <source>Peak ceiling</source>
+      <translation>Kikomo cha kilele</translation>
+    </message>
+    <message>
       <source>Peak hold</source>
       <translation>Shikilia kilele</translation>
     </message>
@@ -2487,6 +2499,14 @@ Unataka kuifuta hata hivyo?</translation>
     <message>
       <source>Post gain value in decibels</source>
       <translation>Thamani ya gain ya baada ya EQ katika desibeli</translation>
+    </message>
+    <message>
+      <source>Presence</source>
+      <translation>Uwepo</translation>
+    </message>
+    <message>
+      <source>Presence frequency</source>
+      <translation>Masafa ya uwepo</translation>
     </message>
     <message>
       <source>Preset name:</source>
@@ -2846,6 +2866,10 @@ Unataka kuifuta hata hivyo?</translation>
       <translation>Anzisha Windows upya kabla ya kutumia kisawazishi au mipangilio ya VB-CABLE. Mabadiliko ya kiendeshi cha sauti yanahitaji mfumo kuanza upya.</translation>
     </message>
     <message>
+      <source>Restart now in the selected language and formats. Audio pauses briefly while the app restarts.</source>
+      <translation>Anzisha upya sasa kwa lugha na miundo uliyochagua. Sauti hukatika kwa muda mfupi programu inapoanza upya.</translation>
+    </message>
+    <message>
       <source>Restore Defaults</source>
       <translation>Rejesha mipangilio ya awali</translation>
     </message>
@@ -2862,6 +2886,14 @@ Unataka kuifuta hata hivyo?</translation>
       <translation>Jaribu tena</translation>
     </message>
     <message>
+      <source>Reverb damping</source>
+      <translation>Upunguzaji wa mwangwi</translation>
+    </message>
+    <message>
+      <source>Reverb decay</source>
+      <translation>Kufifia kwa mwangwi</translation>
+    </message>
+    <message>
       <source>Review estimated profile</source>
       <translation>Kagua wasifu uliokadiriwa</translation>
     </message>
@@ -2876,6 +2908,10 @@ Unataka kuifuta hata hivyo?</translation>
     <message>
       <source>Rock</source>
       <translation>Rock</translation>
+    </message>
+    <message>
+      <source>Room reverb</source>
+      <translation>Mwangwi wa chumba</translation>
     </message>
     <message>
       <source>Rose</source>
@@ -3302,6 +3338,10 @@ Unataka kuifuta hata hivyo?</translation>
       <translation>Stereo</translation>
     </message>
     <message>
+      <source>Stereo width</source>
+      <translation>Upana wa stereo</translation>
+    </message>
+    <message>
       <source>Stone</source>
       <translation>Jiwe</translation>
     </message>
@@ -3336,10 +3376,6 @@ Unataka kuifuta hata hivyo?</translation>
       <translation>Mabadiliko yaliyopendekezwa kwenye EQ ya uchezaji</translation>
     </message>
     <message>
-      <source>Surround Sound</source>
-      <translation>Sauti ya kuzunguka</translation>
-    </message>
-    <message>
       <source>Surround speaker</source>
       <translation>Spika ya sauti inayozunguka</translation>
       <extracomment>Speaker used for surround audio channels; not an app surround-mode toggle.</extracomment>
@@ -3351,6 +3387,10 @@ Unataka kuifuta hata hivyo?</translation>
     <message>
       <source>System response profile editor opened. Saved profiles are available in the equipment library.</source>
       <translation>Kihariri cha wasifu wa mwitikio wa mfumo kimefunguliwa. Wasifu uliohifadhiwa unapatikana katika maktaba ya vifaa.</translation>
+    </message>
+    <message>
+      <source>System volume</source>
+      <translation>Sauti ya mfumo</translation>
     </message>
     <message>
       <source>TV Dialogue</source>

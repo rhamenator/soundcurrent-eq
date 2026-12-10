@@ -244,18 +244,6 @@ Voulez-vous quand même le supprimer ?</translation>
       <translation>Ambre</translation>
     </message>
     <message>
-      <source>Ambience</source>
-      <translation>Ambiance</translation>
-    </message>
-    <message>
-      <source>Ambience damping</source>
-      <translation>Amortissement de l’ambiance</translation>
-    </message>
-    <message>
-      <source>Ambience decay</source>
-      <translation>Durée de décroissance de l’ambiance</translation>
-    </message>
-    <message>
       <source>Amp details</source>
       <translation>Détails de l’amplificateur</translation>
     </message>
@@ -339,6 +327,10 @@ Voulez-vous quand même le supprimer ?</translation>
       <source>Apply amplifier correction?</source>
       <translation>Appliquer la correction de l’amplificateur ?</translation>
       <extracomment>Confirmation title before applying a measured amplifier frequency-response correction. Correction changes EQ, not hardware gain or firmware.</extracomment>
+    </message>
+    <message>
+      <source>Apply changes</source>
+      <translation>Appliquer les modifications</translation>
     </message>
     <message>
       <source>Apply only if these conditions match your system.</source>
@@ -499,8 +491,12 @@ Voulez-vous quand même le supprimer ?</translation>
       <translation>Atténuation des basses</translation>
     </message>
     <message>
-      <source>Bass adds low-frequency weight; Clarity adds high-frequency detail; Ambience adds room reflections; Surround widens stereo; Dynamic Boost compresses and raises quieter material with a peak ceiling. Boosting can increase output level.</source>
-      <translation>Basses renforce les basses fréquences ; Clarté détaille les hautes fréquences ; Ambiance ajoute des réflexions de pièce ; Surround élargit la stéréo ; Renforcement dynamique compresse et rehausse les passages faibles avec un plafond de crête. Ces renforcements peuvent augmenter le niveau de sortie.</translation>
+      <source>Bass enhancement</source>
+      <translation>Renforcement des basses</translation>
+    </message>
+    <message>
+      <source>Bass enhancement adds low-frequency weight; Presence adds upper-frequency detail; Stereo width widens the stereo image; Room reverb adds room reflections; Compression evens out levels and raises quieter passages under a peak ceiling. These can raise the output level.</source>
+      <translation>Le renforcement des basses ajoute du poids dans les graves ; la présence ajoute du détail dans les fréquences hautes ; la largeur stéréo élargit l’image stéréo ; la réverbération de pièce ajoute des réflexions de pièce ; la compression égalise les niveaux et remonte les passages plus faibles sous un plafond de crête. Ces effets peuvent augmenter le niveau de sortie.</translation>
     </message>
     <message>
       <source>Bass frequency</source>
@@ -747,10 +743,6 @@ Voulez-vous quand même le supprimer ?</translation>
       <translation>Clarté</translation>
     </message>
     <message>
-      <source>Clarity frequency</source>
-      <translation>Fréquence de clarté</translation>
-    </message>
-    <message>
       <source>Classical</source>
       <translation>Classique</translation>
     </message>
@@ -787,6 +779,26 @@ Voulez-vous quand même le supprimer ?</translation>
       <source>Combined speaker/amplifier/microphone/room response; not an isolated equipment measurement. %1 / %2</source>
       <translation>Réponse combinée des enceintes, de l’amplificateur, du microphone et de la pièce ; ce n’est pas une mesure isolée d’un équipement. %1 / %2</translation>
       <extracomment>New authored measurement condition note. %1 and %2 preserve input/output device captions. Does not claim independent speaker or microphone calibration.</extracomment>
+    </message>
+    <message>
+      <source>Compression</source>
+      <translation>Compression</translation>
+    </message>
+    <message>
+      <source>Compressor attack</source>
+      <translation>Attaque du compresseur</translation>
+    </message>
+    <message>
+      <source>Compressor ratio</source>
+      <translation>Taux du compresseur</translation>
+    </message>
+    <message>
+      <source>Compressor release</source>
+      <translation>Relâchement du compresseur</translation>
+    </message>
+    <message>
+      <source>Compressor threshold</source>
+      <translation>Seuil du compresseur</translation>
     </message>
     <message>
       <source>Conditions</source>
@@ -1120,34 +1132,6 @@ Voulez-vous quand même le supprimer ?</translation>
       <translation>Crépuscule</translation>
     </message>
     <message>
-      <source>Dynamic Boost</source>
-      <translation>Renforcement dynamique</translation>
-    </message>
-    <message>
-      <source>Dynamics attack</source>
-      <translation>Temps d’attaque de la compression</translation>
-    </message>
-    <message>
-      <source>Dynamics ceiling</source>
-      <translation>Plafond de la compression</translation>
-    </message>
-    <message>
-      <source>Dynamics makeup</source>
-      <translation>Gain de compensation de la compression</translation>
-    </message>
-    <message>
-      <source>Dynamics ratio</source>
-      <translation>Taux de compression</translation>
-    </message>
-    <message>
-      <source>Dynamics release</source>
-      <translation>Temps de relâchement de la compression</translation>
-    </message>
-    <message>
-      <source>Dynamics threshold</source>
-      <translation>Seuil de compression</translation>
-    </message>
-    <message>
       <source>Edit / save copy</source>
       <translation>Modifier / enregistrer une copie</translation>
     </message>
@@ -1162,6 +1146,10 @@ Voulez-vous quand même le supprimer ?</translation>
     <message>
       <source>Electronic</source>
       <translation>Électronique</translation>
+    </message>
+    <message>
+      <source>Enhancements</source>
+      <translation>Améliorations sonores</translation>
     </message>
     <message>
       <source>Enhancements outside supported ranges</source>
@@ -1342,6 +1330,10 @@ Voulez-vous quand même le supprimer ?</translation>
     <message>
       <source>Expanded test language</source>
       <translation>Langue de test avec texte étendu</translation>
+    </message>
+    <message>
+      <source>Expansion / compression</source>
+      <translation>Expansion / compression</translation>
     </message>
     <message>
       <source>Expected a JSON equipment profile. Import response text using the response import button.</source>
@@ -1554,6 +1546,10 @@ Voulez-vous quand même le supprimer ?</translation>
     <message>
       <source>History length</source>
       <translation>Durée de l’historique</translation>
+    </message>
+    <message>
+      <source>How many decibels the graph shows below its top. Raise it to see the noise floor. Ctrl+wheel on the graph changes it too.</source>
+      <translation>Nombre de décibels affichés sous le haut du graphique. Augmentez-le pour voir le bruit de fond. Ctrl+molette sur le graphique le modifie aussi.</translation>
     </message>
     <message>
       <source>I understand that unknown room, microphone, clothing and placement effects remain in this estimate.</source>
@@ -1853,6 +1849,10 @@ Voulez-vous quand même le supprimer ?</translation>
       <translation>Clair</translation>
     </message>
     <message>
+      <source>Limiter</source>
+      <translation>Limiteur</translation>
+    </message>
+    <message>
       <source>Linear</source>
       <translation>Linéaire</translation>
     </message>
@@ -1913,6 +1913,10 @@ Voulez-vous quand même le supprimer ?</translation>
       <source>Low-shelf filter</source>
       <translation>Filtre en plateau grave</translation>
       <extracomment>Shelving EQ: raise/lower the low-frequency region. Do not translate as low-pass; it is not a cutoff filter.</extracomment>
+    </message>
+    <message>
+      <source>Makeup gain</source>
+      <translation>Gain de compensation</translation>
     </message>
     <message>
       <source>Manage profiles</source>
@@ -2128,6 +2132,10 @@ Voulez-vous quand même le supprimer ?</translation>
     <message>
       <source>Music mode</source>
       <translation>Mode musical</translation>
+    </message>
+    <message>
+      <source>Mute</source>
+      <translation>Couper le son</translation>
     </message>
     <message>
       <source>My equipment</source>
@@ -2385,6 +2393,10 @@ Voulez-vous quand même le supprimer ?</translation>
       <translation>Suspend le traitement et ouvre la configuration audio. L’application reste ouverte et affiche le résultat. Redémarrez Windows après l’installation du pilote.</translation>
     </message>
     <message>
+      <source>Peak ceiling</source>
+      <translation>Plafond de crête</translation>
+    </message>
+    <message>
       <source>Peak hold</source>
       <translation>Maintien des crêtes</translation>
     </message>
@@ -2487,6 +2499,14 @@ Voulez-vous quand même le supprimer ?</translation>
     <message>
       <source>Post gain value in decibels</source>
       <translation>Valeur du gain de sortie en décibels</translation>
+    </message>
+    <message>
+      <source>Presence</source>
+      <translation>Présence</translation>
+    </message>
+    <message>
+      <source>Presence frequency</source>
+      <translation>Fréquence de présence</translation>
     </message>
     <message>
       <source>Preset name:</source>
@@ -2846,6 +2866,10 @@ Voulez-vous quand même le supprimer ?</translation>
       <translation>Redémarrez Windows avant d’utiliser l’égaliseur ou les réglages de VB-CABLE. Les modifications du pilote audio nécessitent un redémarrage du système.</translation>
     </message>
     <message>
+      <source>Restart now in the selected language and formats. Audio pauses briefly while the app restarts.</source>
+      <translation>Redémarrer maintenant avec la langue et les formats sélectionnés. Le son s’interrompt brièvement pendant le redémarrage de l’application.</translation>
+    </message>
+    <message>
       <source>Restore Defaults</source>
       <translation>Rétablir les valeurs par défaut</translation>
     </message>
@@ -2862,6 +2886,14 @@ Voulez-vous quand même le supprimer ?</translation>
       <translation>Réessayer</translation>
     </message>
     <message>
+      <source>Reverb damping</source>
+      <translation>Amortissement de la réverbération</translation>
+    </message>
+    <message>
+      <source>Reverb decay</source>
+      <translation>Déclin de la réverbération</translation>
+    </message>
+    <message>
       <source>Review estimated profile</source>
       <translation>Examiner le profil estimé</translation>
     </message>
@@ -2876,6 +2908,10 @@ Voulez-vous quand même le supprimer ?</translation>
     <message>
       <source>Rock</source>
       <translation>Rock</translation>
+    </message>
+    <message>
+      <source>Room reverb</source>
+      <translation>Réverbération de pièce</translation>
     </message>
     <message>
       <source>Rose</source>
@@ -3302,6 +3338,10 @@ Voulez-vous quand même le supprimer ?</translation>
       <translation>Stéréo</translation>
     </message>
     <message>
+      <source>Stereo width</source>
+      <translation>Largeur stéréo</translation>
+    </message>
+    <message>
       <source>Stone</source>
       <translation>Pierre</translation>
     </message>
@@ -3336,10 +3376,6 @@ Voulez-vous quand même le supprimer ?</translation>
       <translation>Modifications proposées pour l’égalisation d’écoute</translation>
     </message>
     <message>
-      <source>Surround Sound</source>
-      <translation>Son surround</translation>
-    </message>
-    <message>
       <source>Surround speaker</source>
       <translation>Enceinte surround</translation>
       <extracomment>Speaker used for surround audio channels; not an app surround-mode toggle.</extracomment>
@@ -3351,6 +3387,10 @@ Voulez-vous quand même le supprimer ?</translation>
     <message>
       <source>System response profile editor opened. Saved profiles are available in the equipment library.</source>
       <translation>Éditeur de profil de réponse du système ouvert. Les profils enregistrés sont disponibles dans la bibliothèque d’équipement.</translation>
+    </message>
+    <message>
+      <source>System volume</source>
+      <translation>Volume du système</translation>
     </message>
     <message>
       <source>TV Dialogue</source>

@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.20)
-project(soundcurrent-eq VERSION 1.3.15 LANGUAGES CXX)
+project(soundcurrent-eq VERSION 1.3.16 LANGUAGES CXX)
 
 # Short source commit shown beside the version. Packaging that builds without a
 # Git checkout passes it in the SOUNDCURRENT_COMMIT environment variable.
@@ -192,6 +192,21 @@ target_link_libraries(soundcurrent-enhancement-test PRIVATE soundcurrent-dsp)
 add_test(NAME sound-enhancements COMMAND soundcurrent-enhancement-test)
 set_tests_properties(sound-enhancements PROPERTIES TIMEOUT 45)
 
+# Shared with Studio: the throttled peak readout and the system volume control.
+add_executable(soundcurrent-readable-peak-test tests/readable_peak.cpp)
+target_include_directories(soundcurrent-readable-peak-test PRIVATE src)
+add_test(NAME readable-peak COMMAND soundcurrent-readable-peak-test)
+if(MSVC)
+  target_compile_options(soundcurrent-readable-peak-test PRIVATE /utf-8)
+endif()
+if(TARGET soundcurrent-eq AND NOT WIN32)
+  add_executable(soundcurrent-system-volume-test tests/system_volume_control.cpp)
+  target_include_directories(soundcurrent-system-volume-test PRIVATE src)
+  target_link_libraries(soundcurrent-system-volume-test PRIVATE Qt6::Widgets)
+  add_test(NAME system-volume-sync COMMAND soundcurrent-system-volume-test)
+  set_tests_properties(system-volume-sync PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen" TIMEOUT 30)
+endif()
+
 if(TARGET soundcurrent-eq)
   target_compile_definitions(soundcurrent-eq PRIVATE SOUNDCURRENT_VERSION="${PROJECT_VERSION}" SOUNDCURRENT_COMMIT="${soundcurrent_commit}")
 endif()
@@ -255,6 +270,11 @@ if(TARGET soundcurrent-eq)
   set_tests_properties(localization PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen" TIMEOUT 120)
   add_test(NAME localized-number-format-de COMMAND soundcurrent-eq --localization-ui-test --language ar)
   set_tests_properties(localized-number-format-de PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen;SOUNDCURRENT_TEST_FORMAT_LOCALE=de-DE" TIMEOUT 30)
+  # Long labels must fit: English, plus French (the longest labels overall) and German (the longest words).
+  foreach(locale en fr de)
+    add_test(NAME label-fit-${locale} COMMAND soundcurrent-eq --localization-ui-test --check-label-fit --language ${locale})
+    set_tests_properties(label-fit-${locale} PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen" TIMEOUT 60)
+  endforeach()
   foreach(locale de fr es it pt-PT pt-BR nl pl cs sk uk ru el tr sv da nb fi ro hu nn ar he fa zh-Hans zh-Hant ja ko hi id vi th sw qps-ploc qps-rtl)
     add_test(NAME localized-ui-${locale} COMMAND soundcurrent-eq --localization-ui-test --language ${locale})
     set_tests_properties(localized-ui-${locale} PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen" TIMEOUT 30)
