@@ -2381,13 +2381,17 @@ public:
         balanceValue_->setText(soundcurrent::i18n::balancePositionText(balance_->value()));
         gainRow->addWidget(balanceValue_);
         outputLayout->addLayout(gainRow);
-        auto *meterRow = new QHBoxLayout;
+        // The meter and the level-refresh controls share a row that splits in two when narrow.
+        auto *meterLine = new soundcurrent::ui::ResponsiveRow;
+        meterLine->setObjectName("overallOutputRow");
+        auto *meterPart = new QWidget;
+        auto *meterRow = new QHBoxLayout(meterPart);
+        meterRow->setContentsMargins(0, 0, 0, 0);
         meterRow->addWidget(new QLabel(SC_TR("Overall output")));
         overallLevel_ = new OverallLevelMeter;
         overallLevel_->setAccessibleName(SC_TR("Estimated overall output level"));
         overallLevel_->setToolTip(SC_TR("Estimated post-EQ output peak, including post gain and balance"));
         meterRow->addWidget(overallLevel_, 1);
-        meterRow->addSpacing(8);
         peakStatus_ = new QLabel(SC_TR("Estimated peak: waiting for audio"));
         peakStatus_->setAccessibleName(SC_TR("Estimated output peak and clipping risk"));
         peakStatus_->setObjectName("peakStatus");
@@ -2402,11 +2406,16 @@ public:
         peakStatus_->setSizePolicy(QSizePolicy::Ignored, QSizePolicy::Fixed);
         reservePeakStatusSpace();
         peakStatus_->installEventFilter(this);
-        outputLayout->addLayout(meterRow);
+        meterLine->addWidget(meterPart, 1);
+        outputLayout->addWidget(meterLine);
         auto *peakRow = new QHBoxLayout;
         peakRow->addWidget(peakStatus_, 1);
         outputLayout->addLayout(peakRow);
-        auto *refreshRow = new QHBoxLayout;
+        // Level refresh and peak markers sit at the end of the meter row, saving a footer row
+        // (with taller fonts such as Noto Sans the Equalizer page otherwise needs scrolling).
+        auto *refreshPart = new QWidget;
+        auto *refreshRow = new QHBoxLayout(refreshPart);
+        refreshRow->setContentsMargins(8, 0, 0, 0);
         refreshRow->addWidget(new QLabel(SC_TR("Level refresh")));
         levelRefresh_ = new soundcurrent::AcceleratingSpinBox;
         levelRefresh_->setRange(1, 100);
@@ -2423,7 +2432,7 @@ public:
         refreshRow->addWidget(peakMarkers_);
         overallLevel_->setPeakMarkersEnabled(peakMarkers_->isChecked());
         refreshRow->addStretch();
-        outputLayout->addLayout(refreshRow);
+        meterLine->addWidget(refreshPart);
         status_ = new QLabel(SC_TR("Equalizer is off. Your audio uses its normal output."));
         status_->setWordWrap(true);
         status_->setObjectName("status");
@@ -2819,9 +2828,9 @@ public:
         countBox_->setAccessibleName(SC_TR("Number of equalizer bands"));
         toolbar->addWidget(countBox_);
         toolbar->addSpacing(14);
-        auto *curveHelp = new QLabel(SC_TR("Drag curve points or tune the selected band below."));
-        curveHelp->setWordWrap(true);
-        toolbar->addWidget(curveHelp, 1);
+        // The drag hint is the graph's tooltip; as a label it squeezed into a tall column in narrow windows.
+        const QString curveHelp = SC_TR("Drag curve points or tune the selected band below.");
+        toolbar->addStretch(1);
         // Band count, hint, headroom and the graph switch share one row to keep the section short.
         headroom_ = new QLabel;
         headroom_->setWordWrap(false);  // one line; the drag hint wraps instead
@@ -2884,6 +2893,8 @@ public:
         toolbar->addWidget(showCurve);
         curve_ = new CurveWidget;
         curve_->setObjectName("responseGraph");
+        curve_->setToolTip(curveHelp);
+        curve_->setAccessibleDescription(curveHelp);
         curve_->setVisible(showCurve->isChecked());
         connect(showCurve, &QCheckBox::toggled, curve_, [this](bool visible) {
             curve_->setVisible(visible);
@@ -3273,6 +3284,15 @@ public:
                 QCoreApplication::processEvents();
                 const QRect volumeRect(systemVolume_->slider()->mapTo(this, QPoint()), systemVolume_->slider()->size());
                 if (!systemVolume_->slider()->isVisible() || !rect().contains(volumeRect)) qFatal("System volume is not visible on every tab");
+                {   // Let any deferred layout pass finish before taking the baseline; under load it can land late.
+                    QRect a,b,c;
+                    for(int pass=0;pass<20;++pass){
+                        QCoreApplication::sendPostedEvents(nullptr,QEvent::LayoutRequest);QCoreApplication::processEvents();
+                        const QRect m=overallLevel_->geometry(),t=peakStatus_->geometry(),g=systemVolume_->slider()->geometry();
+                        if(pass && m==a && t==b && g==c)break;
+                        a=m;b=t;c=g;
+                    }
+                }
                 const auto meterGeometry = overallLevel_->geometry();
                 const auto textGeometry = peakStatus_->geometry();
                 for (double peak : {0.0, 0.01, 0.5, 1.2, 0.0}) {
@@ -3317,7 +3337,9 @@ public:
         if(sliders_.front()->maximum()!=12*kBandSliderSteps || sliders_.front()->singleStep()!=1)qFatal("Band sliders do not move in 0.1 dB steps");
         if(!bandScale_ || !bandScale_->isVisible() || bandScale_->width()<=0)qFatal("The dB scale beside the band sliders is missing");
         {   // Fitting settles: a second fit changes nothing, and resizing narrow, wide, short or tall does not make the strip creep.
-            const auto settle=[this]{fitBandControls();QCoreApplication::processEvents();fitBandControls();QCoreApplication::processEvents();};
+            // Run pending layout passes and refits until the strip holds its size on two passes (capped):
+            // right after a resize the page's viewport can still report its old height.
+            const auto settle=[this]{QSize last;for(int pass=0;pass<10;++pass){QCoreApplication::sendPostedEvents(nullptr,QEvent::LayoutRequest);QCoreApplication::processEvents();fitBandControls();QCoreApplication::sendPostedEvents(nullptr,QEvent::LayoutRequest);QCoreApplication::processEvents();const QSize now=bandScroll_->widget()->size();if(pass && now==last)break;last=now;}};
             settle();const QSize fitted=bandScroll_->widget()->size();fitBandControls();QCoreApplication::processEvents();
             if(bandScroll_->widget()->size()!=fitted)qFatal("The band strip keeps resizing after it was fitted");
             const QSize was=size();
@@ -4023,9 +4045,17 @@ private:
     void reservePeakStatusSpace() {
         auto normalFont = peakStatus_->font();
         normalFont.setBold(false);
-        const int height = 2 * QFontMetrics(normalFont).lineSpacing() + 4;
+        const QFontMetrics metrics(normalFont);
+        const int height = 2 * metrics.lineSpacing() + 4;
         if (peakStatus_->minimumHeight() != height || peakStatus_->maximumHeight() != height)
             peakStatus_->setFixedHeight(height);
+        // Wide enough that the longest readout (in this language) fits on its two reserved lines.
+        int widest = 0;
+        for (const QString &text : {SC_TR("Estimated peak: waiting for audio"), SC_TR("Estimated peak: EQ off"),
+                                    soundcurrent::i18n::numberWithUnit(SC_TR("Clipping risk · estimated peak %1 dBFS"), QLocale().toString(-60.0, 'f', 1), QStringLiteral("dBFS"))})
+            widest = std::max(widest, QFontMetrics(peakStatus_->font()).horizontalAdvance(text));
+        const int width = widest / 2 + 4 * metrics.averageCharWidth();
+        if (peakStatus_->minimumWidth() != width) peakStatus_->setMinimumWidth(width);
     }
 
     void showSettings() {
@@ -4069,8 +4099,12 @@ private:
         if(scroll_ && scroll_->widget() && scroll_->viewport()->height()>0){
             auto *content=scroll_->widget();
             const int page=scroll_->viewport()->height();
+            // Measure at the width the page has without its vertical scroll bar: the aim is a page
+            // that fits, which hides the bar. Measuring at the current width made the strip flip
+            // between two sizes as the bar came and went.
+            const int fullWidth=std::max(1,scroll_->width()-2*scroll_->frameWidth());
             const int needed=content->layout() && content->layout()->hasHeightForWidth()
-                ? content->layout()->totalHeightForWidth(scroll_->viewport()->width()) : content->sizeHint().height();
+                ? content->layout()->totalHeightForWidth(fullWidth) : content->sizeHint().height();
             height=height+page-needed;
         }
         height=std::max(std::min(height,kMaxBandStrip),std::max(kMinBandStrip,body->minimumSizeHint().height()));
