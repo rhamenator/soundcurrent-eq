@@ -244,18 +244,6 @@ Vill du ta bort den ändå?</translation>
       <translation>Bärnsten</translation>
     </message>
     <message>
-      <source>Ambience</source>
-      <translation>Rumskänsla</translation>
-    </message>
-    <message>
-      <source>Ambience damping</source>
-      <translation>Dämpning av rumsreflexernas höga frekvenser</translation>
-    </message>
-    <message>
-      <source>Ambience decay</source>
-      <translation>Rumsreflexernas avklingningstid</translation>
-    </message>
-    <message>
       <source>Amp details</source>
       <translation>Förstärkardetaljer</translation>
     </message>
@@ -499,8 +487,12 @@ Vill du ta bort den ändå?</translation>
       <translation>Bassänkning</translation>
     </message>
     <message>
-      <source>Bass adds low-frequency weight; Clarity adds high-frequency detail; Ambience adds room reflections; Surround widens stereo; Dynamic Boost compresses and raises quieter material with a peak ceiling. Boosting can increase output level.</source>
-      <translation>Bas ger tyngd åt låga frekvenser; Klarhet ger detaljer i höga frekvenser; Rumskänsla ger rumsreflexer; Surround breddar stereon; Dynamisk förstärkning komprimerar och höjer tystare material med en toppgräns. Förstärkning kan höja utgångsnivån.</translation>
+      <source>Bass enhancement</source>
+      <translation>Basförstärkning</translation>
+    </message>
+    <message>
+      <source>Bass enhancement adds low-frequency weight; Presence adds upper-frequency detail; Stereo width widens the stereo image; Room reverb adds room reflections; Compression evens out levels and raises quieter passages under a peak ceiling. These can raise the output level.</source>
+      <translation>Basförstärkning ger tyngd i basen; närvaro ger detaljer i diskanten; stereobredd breddar stereobilden; rumsklang lägger till reflexer från rummet; kompression jämnar ut nivåer och lyfter tystare partier under ett topptak. De kan höja utnivån.</translation>
     </message>
     <message>
       <source>Bass frequency</source>
@@ -747,10 +739,6 @@ Vill du ta bort den ändå?</translation>
       <translation>Klarhet</translation>
     </message>
     <message>
-      <source>Clarity frequency</source>
-      <translation>Klarhetsfrekvens</translation>
-    </message>
-    <message>
       <source>Classical</source>
       <translation>Klassisk musik</translation>
     </message>
@@ -787,6 +775,26 @@ Vill du ta bort den ändå?</translation>
       <source>Combined speaker/amplifier/microphone/room response; not an isolated equipment measurement. %1 / %2</source>
       <translation>Samlad respons från högtalare/förstärkare/mikrofon/rum; ingen separat mätning av en enhet. %1 / %2</translation>
       <extracomment>New authored measurement condition note. %1 and %2 preserve input/output device captions. Does not claim independent speaker or microphone calibration.</extracomment>
+    </message>
+    <message>
+      <source>Compression</source>
+      <translation>Kompression</translation>
+    </message>
+    <message>
+      <source>Compressor attack</source>
+      <translation>Kompressorattack</translation>
+    </message>
+    <message>
+      <source>Compressor ratio</source>
+      <translation>Kompressorratio</translation>
+    </message>
+    <message>
+      <source>Compressor release</source>
+      <translation>Kompressorrelease</translation>
+    </message>
+    <message>
+      <source>Compressor threshold</source>
+      <translation>Kompressortröskel</translation>
     </message>
     <message>
       <source>Conditions</source>
@@ -1120,34 +1128,6 @@ Vill du ta bort den ändå?</translation>
       <translation>Skymning</translation>
     </message>
     <message>
-      <source>Dynamic Boost</source>
-      <translation>Dynamisk förstärkning</translation>
-    </message>
-    <message>
-      <source>Dynamics attack</source>
-      <translation>Kompressorns attacktid</translation>
-    </message>
-    <message>
-      <source>Dynamics ceiling</source>
-      <translation>Kompressorns toppgräns</translation>
-    </message>
-    <message>
-      <source>Dynamics makeup</source>
-      <translation>Kompressorns kompensationsförstärkning</translation>
-    </message>
-    <message>
-      <source>Dynamics ratio</source>
-      <translation>Kompressionsförhållande</translation>
-    </message>
-    <message>
-      <source>Dynamics release</source>
-      <translation>Kompressorns återgångstid</translation>
-    </message>
-    <message>
-      <source>Dynamics threshold</source>
-      <translation>Kompressorns tröskel</translation>
-    </message>
-    <message>
       <source>Edit / save copy</source>
       <translation>Redigera / spara kopia</translation>
     </message>
@@ -1162,6 +1142,10 @@ Vill du ta bort den ändå?</translation>
     <message>
       <source>Electronic</source>
       <translation>Elektronisk musik</translation>
+    </message>
+    <message>
+      <source>Enhancements</source>
+      <translation>Ljudförbättringar</translation>
     </message>
     <message>
       <source>Enhancements outside supported ranges</source>
@@ -1342,6 +1326,10 @@ Vill du ta bort den ändå?</translation>
     <message>
       <source>Expanded test language</source>
       <translation>Utökad testspråkvariant</translation>
+    </message>
+    <message>
+      <source>Expansion / compression</source>
+      <translation>Expansion / kompression</translation>
     </message>
     <message>
       <source>Expected a JSON equipment profile. Import response text using the response import button.</source>
@@ -1554,6 +1542,10 @@ Vill du ta bort den ändå?</translation>
     <message>
       <source>History length</source>
       <translation>Historiklängd</translation>
+    </message>
+    <message>
+      <source>How many decibels the graph shows below its top. Raise it to see the noise floor. Ctrl+wheel on the graph changes it too.</source>
+      <translation>Hur många decibel diagrammet visar under sin överkant. Öka värdet för att se brusgolvet. Ctrl+mushjul på diagrammet ändrar det också.</translation>
     </message>
     <message>
       <source>I understand that unknown room, microphone, clothing and placement effects remain in this estimate.</source>
@@ -1853,6 +1845,10 @@ Vill du ta bort den ändå?</translation>
       <translation>Ljust</translation>
     </message>
     <message>
+      <source>Limiter</source>
+      <translation>Limiter</translation>
+    </message>
+    <message>
       <source>Linear</source>
       <translation>Linjär</translation>
     </message>
@@ -1913,6 +1909,10 @@ Vill du ta bort den ändå?</translation>
       <source>Low-shelf filter</source>
       <translation>Shelvingfilter för bas</translation>
       <extracomment>Shelving EQ: raise/lower the low-frequency region. Do not translate as low-pass; it is not a cutoff filter.</extracomment>
+    </message>
+    <message>
+      <source>Makeup gain</source>
+      <translation>Makeup-förstärkning</translation>
     </message>
     <message>
       <source>Manage profiles</source>
@@ -2128,6 +2128,10 @@ Vill du ta bort den ändå?</translation>
     <message>
       <source>Music mode</source>
       <translation>Musikläge</translation>
+    </message>
+    <message>
+      <source>Mute</source>
+      <translation>Tysta</translation>
     </message>
     <message>
       <source>My equipment</source>
@@ -2385,6 +2389,10 @@ Vill du ta bort den ändå?</translation>
       <translation>Pausa bearbetningen och öppna ljudinställningen. Appen förblir öppen och visar resultatet. Starta om Windows efter installation av drivrutinen.</translation>
     </message>
     <message>
+      <source>Peak ceiling</source>
+      <translation>Topptak</translation>
+    </message>
+    <message>
       <source>Peak hold</source>
       <translation>Håll toppvärde</translation>
     </message>
@@ -2487,6 +2495,14 @@ Vill du ta bort den ändå?</translation>
     <message>
       <source>Post gain value in decibels</source>
       <translation>Utgångsförstärkningens värde i decibel</translation>
+    </message>
+    <message>
+      <source>Presence</source>
+      <translation>Närvaro</translation>
+    </message>
+    <message>
+      <source>Presence frequency</source>
+      <translation>Närvarofrekvens</translation>
     </message>
     <message>
       <source>Preset name:</source>
@@ -2862,6 +2878,14 @@ Vill du ta bort den ändå?</translation>
       <translation>Försök igen</translation>
     </message>
     <message>
+      <source>Reverb damping</source>
+      <translation>Efterklangsdämpning</translation>
+    </message>
+    <message>
+      <source>Reverb decay</source>
+      <translation>Efterklangstid</translation>
+    </message>
+    <message>
       <source>Review estimated profile</source>
       <translation>Granska uppskattad profil</translation>
     </message>
@@ -2876,6 +2900,10 @@ Vill du ta bort den ändå?</translation>
     <message>
       <source>Rock</source>
       <translation>Rock</translation>
+    </message>
+    <message>
+      <source>Room reverb</source>
+      <translation>Rumsklang</translation>
     </message>
     <message>
       <source>Rose</source>
@@ -3302,6 +3330,10 @@ Vill du ta bort den ändå?</translation>
       <translation>Stereo</translation>
     </message>
     <message>
+      <source>Stereo width</source>
+      <translation>Stereobredd</translation>
+    </message>
+    <message>
       <source>Stone</source>
       <translation>Sten</translation>
     </message>
@@ -3336,10 +3368,6 @@ Vill du ta bort den ändå?</translation>
       <translation>Föreslagna ändringar av uppspelnings-EQ</translation>
     </message>
     <message>
-      <source>Surround Sound</source>
-      <translation>Surroundljud</translation>
-    </message>
-    <message>
       <source>Surround speaker</source>
       <translation>Surroundhögtalare</translation>
       <extracomment>Speaker used for surround audio channels; not an app surround-mode toggle.</extracomment>
@@ -3351,6 +3379,10 @@ Vill du ta bort den ändå?</translation>
     <message>
       <source>System response profile editor opened. Saved profiles are available in the equipment library.</source>
       <translation>Profilredigeraren för systemets frekvensgång har öppnats. Sparade profiler finns i utrustningsbiblioteket.</translation>
+    </message>
+    <message>
+      <source>System volume</source>
+      <translation>Systemvolym</translation>
     </message>
     <message>
       <source>TV Dialogue</source>

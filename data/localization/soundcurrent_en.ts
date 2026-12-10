@@ -244,18 +244,6 @@ Do you want to delete it anyway?</translation>
       <translation>Amber</translation>
     </message>
     <message>
-      <source>Ambience</source>
-      <translation>Ambience</translation>
-    </message>
-    <message>
-      <source>Ambience damping</source>
-      <translation>Ambience damping</translation>
-    </message>
-    <message>
-      <source>Ambience decay</source>
-      <translation>Ambience decay</translation>
-    </message>
-    <message>
       <source>Amp details</source>
       <translation>Amp details</translation>
     </message>
@@ -499,8 +487,12 @@ Do you want to delete it anyway?</translation>
       <translation>Bass Cut</translation>
     </message>
     <message>
-      <source>Bass adds low-frequency weight; Clarity adds high-frequency detail; Ambience adds room reflections; Surround widens stereo; Dynamic Boost compresses and raises quieter material with a peak ceiling. Boosting can increase output level.</source>
-      <translation>Bass adds low-frequency weight; Clarity adds high-frequency detail; Ambience adds room reflections; Surround widens stereo; Dynamic Boost compresses and raises quieter material with a peak ceiling. Boosting can increase output level.</translation>
+      <source>Bass enhancement</source>
+      <translation>Bass enhancement</translation>
+    </message>
+    <message>
+      <source>Bass enhancement adds low-frequency weight; Presence adds upper-frequency detail; Stereo width widens the stereo image; Room reverb adds room reflections; Compression evens out levels and raises quieter passages under a peak ceiling. These can raise the output level.</source>
+      <translation>Bass enhancement adds low-frequency weight; Presence adds upper-frequency detail; Stereo width widens the stereo image; Room reverb adds room reflections; Compression evens out levels and raises quieter passages under a peak ceiling. These can raise the output level.</translation>
     </message>
     <message>
       <source>Bass frequency</source>
@@ -747,10 +739,6 @@ Do you want to delete it anyway?</translation>
       <translation>Clarity</translation>
     </message>
     <message>
-      <source>Clarity frequency</source>
-      <translation>Clarity frequency</translation>
-    </message>
-    <message>
       <source>Classical</source>
       <translation>Classical</translation>
     </message>
@@ -787,6 +775,26 @@ Do you want to delete it anyway?</translation>
       <source>Combined speaker/amplifier/microphone/room response; not an isolated equipment measurement. %1 / %2</source>
       <translation>Combined speaker/amplifier/microphone/room response; not an isolated equipment measurement. %1 / %2</translation>
       <extracomment>New authored measurement condition note. %1 and %2 preserve input/output device captions. Does not claim independent speaker or microphone calibration.</extracomment>
+    </message>
+    <message>
+      <source>Compression</source>
+      <translation>Compression</translation>
+    </message>
+    <message>
+      <source>Compressor attack</source>
+      <translation>Compressor attack</translation>
+    </message>
+    <message>
+      <source>Compressor ratio</source>
+      <translation>Compressor ratio</translation>
+    </message>
+    <message>
+      <source>Compressor release</source>
+      <translation>Compressor release</translation>
+    </message>
+    <message>
+      <source>Compressor threshold</source>
+      <translation>Compressor threshold</translation>
     </message>
     <message>
       <source>Conditions</source>
@@ -1120,34 +1128,6 @@ Do you want to delete it anyway?</translation>
       <translation>Dusk</translation>
     </message>
     <message>
-      <source>Dynamic Boost</source>
-      <translation>Dynamic Boost</translation>
-    </message>
-    <message>
-      <source>Dynamics attack</source>
-      <translation>Dynamics attack</translation>
-    </message>
-    <message>
-      <source>Dynamics ceiling</source>
-      <translation>Dynamics ceiling</translation>
-    </message>
-    <message>
-      <source>Dynamics makeup</source>
-      <translation>Dynamics makeup</translation>
-    </message>
-    <message>
-      <source>Dynamics ratio</source>
-      <translation>Dynamics ratio</translation>
-    </message>
-    <message>
-      <source>Dynamics release</source>
-      <translation>Dynamics release</translation>
-    </message>
-    <message>
-      <source>Dynamics threshold</source>
-      <translation>Dynamics threshold</translation>
-    </message>
-    <message>
       <source>Edit / save copy</source>
       <translation>Edit / save copy</translation>
     </message>
@@ -1162,6 +1142,10 @@ Do you want to delete it anyway?</translation>
     <message>
       <source>Electronic</source>
       <translation>Electronic</translation>
+    </message>
+    <message>
+      <source>Enhancements</source>
+      <translation>Enhancements</translation>
     </message>
     <message>
       <source>Enhancements outside supported ranges</source>
@@ -1342,6 +1326,10 @@ Do you want to delete it anyway?</translation>
     <message>
       <source>Expanded test language</source>
       <translation>Expanded test language</translation>
+    </message>
+    <message>
+      <source>Expansion / compression</source>
+      <translation>Expansion / compression</translation>
     </message>
     <message>
       <source>Expected a JSON equipment profile. Import response text using the response import button.</source>
@@ -1554,6 +1542,10 @@ Do you want to delete it anyway?</translation>
     <message>
       <source>History length</source>
       <translation>History length</translation>
+    </message>
+    <message>
+      <source>How many decibels the graph shows below its top. Raise it to see the noise floor. Ctrl+wheel on the graph changes it too.</source>
+      <translation>How many decibels the graph shows below its top. Raise it to see the noise floor. Ctrl+wheel on the graph changes it too.</translation>
     </message>
     <message>
       <source>I understand that unknown room, microphone, clothing and placement effects remain in this estimate.</source>
@@ -1853,6 +1845,10 @@ Do you want to delete it anyway?</translation>
       <translation>Light</translation>
     </message>
     <message>
+      <source>Limiter</source>
+      <translation>Limiter</translation>
+    </message>
+    <message>
       <source>Linear</source>
       <translation>Linear</translation>
     </message>
@@ -1913,6 +1909,10 @@ Do you want to delete it anyway?</translation>
       <source>Low-shelf filter</source>
       <translation>Low-shelf filter</translation>
       <extracomment>Shelving EQ: raise/lower the low-frequency region. Do not translate as low-pass; it is not a cutoff filter.</extracomment>
+    </message>
+    <message>
+      <source>Makeup gain</source>
+      <translation>Makeup gain</translation>
     </message>
     <message>
       <source>Manage profiles</source>
@@ -2128,6 +2128,10 @@ Do you want to delete it anyway?</translation>
     <message>
       <source>Music mode</source>
       <translation>Music mode</translation>
+    </message>
+    <message>
+      <source>Mute</source>
+      <translation>Mute</translation>
     </message>
     <message>
       <source>My equipment</source>
@@ -2385,6 +2389,10 @@ Do you want to delete it anyway?</translation>
       <translation>Pause processing and open audio setup. The app stays open and reports the result. Restart Windows after installing the driver.</translation>
     </message>
     <message>
+      <source>Peak ceiling</source>
+      <translation>Peak ceiling</translation>
+    </message>
+    <message>
       <source>Peak hold</source>
       <translation>Peak hold</translation>
     </message>
@@ -2487,6 +2495,14 @@ Do you want to delete it anyway?</translation>
     <message>
       <source>Post gain value in decibels</source>
       <translation>Post gain value in decibels</translation>
+    </message>
+    <message>
+      <source>Presence</source>
+      <translation>Presence</translation>
+    </message>
+    <message>
+      <source>Presence frequency</source>
+      <translation>Presence frequency</translation>
     </message>
     <message>
       <source>Preset name:</source>
@@ -2862,6 +2878,14 @@ Do you want to delete it anyway?</translation>
       <translation>Retry</translation>
     </message>
     <message>
+      <source>Reverb damping</source>
+      <translation>Reverb damping</translation>
+    </message>
+    <message>
+      <source>Reverb decay</source>
+      <translation>Reverb decay</translation>
+    </message>
+    <message>
       <source>Review estimated profile</source>
       <translation>Review estimated profile</translation>
     </message>
@@ -2876,6 +2900,10 @@ Do you want to delete it anyway?</translation>
     <message>
       <source>Rock</source>
       <translation>Rock</translation>
+    </message>
+    <message>
+      <source>Room reverb</source>
+      <translation>Room reverb</translation>
     </message>
     <message>
       <source>Rose</source>
@@ -3302,6 +3330,10 @@ Do you want to delete it anyway?</translation>
       <translation>Stereo</translation>
     </message>
     <message>
+      <source>Stereo width</source>
+      <translation>Stereo width</translation>
+    </message>
+    <message>
       <source>Stone</source>
       <translation>Stone</translation>
     </message>
@@ -3336,10 +3368,6 @@ Do you want to delete it anyway?</translation>
       <translation>Suggested changes to the playback EQ</translation>
     </message>
     <message>
-      <source>Surround Sound</source>
-      <translation>Surround Sound</translation>
-    </message>
-    <message>
       <source>Surround speaker</source>
       <translation>Surround speaker</translation>
       <extracomment>Speaker used for surround audio channels; not an app surround-mode toggle.</extracomment>
@@ -3351,6 +3379,10 @@ Do you want to delete it anyway?</translation>
     <message>
       <source>System response profile editor opened. Saved profiles are available in the equipment library.</source>
       <translation>System response profile editor opened. Saved profiles are available in the equipment library.</translation>
+    </message>
+    <message>
+      <source>System volume</source>
+      <translation>System volume</translation>
     </message>
     <message>
       <source>TV Dialogue</source>

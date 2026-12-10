@@ -244,18 +244,6 @@ Přesto chcete soubor smazat?</translation>
       <translation>Jantarový</translation>
     </message>
     <message>
-      <source>Ambience</source>
-      <translation>Prostorový dozvuk</translation>
-    </message>
-    <message>
-      <source>Ambience damping</source>
-      <translation>Tlumení prostorového dozvuku</translation>
-    </message>
-    <message>
-      <source>Ambience decay</source>
-      <translation>Doba prostorového dozvuku</translation>
-    </message>
-    <message>
       <source>Amp details</source>
       <translation>Podrobnosti zesilovače</translation>
     </message>
@@ -499,8 +487,12 @@ Přesto chcete soubor smazat?</translation>
       <translation>Potlačení basů</translation>
     </message>
     <message>
-      <source>Bass adds low-frequency weight; Clarity adds high-frequency detail; Ambience adds room reflections; Surround widens stereo; Dynamic Boost compresses and raises quieter material with a peak ceiling. Boosting can increase output level.</source>
-      <translation>Basy dodávají váhu nízkým frekvencím; Zřetelnost přidává detaily ve vysokých frekvencích; Prostorový dozvuk přidává odrazy místnosti; Surround rozšiřuje stereo; Dynamické zesílení komprimuje a zesiluje tišší materiál s omezením špiček. Zesílení může zvýšit výstupní úroveň.</translation>
+      <source>Bass enhancement</source>
+      <translation>Zesílení basů</translation>
+    </message>
+    <message>
+      <source>Bass enhancement adds low-frequency weight; Presence adds upper-frequency detail; Stereo width widens the stereo image; Room reverb adds room reflections; Compression evens out levels and raises quieter passages under a peak ceiling. These can raise the output level.</source>
+      <translation>Zesílení basů dodává váhu nízkým frekvencím; prezence přidává detail vysokým frekvencím; šířka sterea rozšiřuje stereofonní obraz; dozvuk místnosti přidává odrazy místnosti; komprese vyrovnává úrovně a zvedá tišší pasáže pod špičkovým stropem. Mohou zvýšit výstupní úroveň.</translation>
     </message>
     <message>
       <source>Bass frequency</source>
@@ -747,10 +739,6 @@ Přesto chcete soubor smazat?</translation>
       <translation>Zřetelnost</translation>
     </message>
     <message>
-      <source>Clarity frequency</source>
-      <translation>Frekvence zřetelnosti</translation>
-    </message>
-    <message>
       <source>Classical</source>
       <translation>Klasická hudba</translation>
     </message>
@@ -787,6 +775,26 @@ Přesto chcete soubor smazat?</translation>
       <source>Combined speaker/amplifier/microphone/room response; not an isolated equipment measurement. %1 / %2</source>
       <translation>Společná odezva reproduktorů/zesilovače/mikrofonu/místnosti; nejde o samostatné měření zařízení. %1 / %2</translation>
       <extracomment>New authored measurement condition note. %1 and %2 preserve input/output device captions. Does not claim independent speaker or microphone calibration.</extracomment>
+    </message>
+    <message>
+      <source>Compression</source>
+      <translation>Komprese</translation>
+    </message>
+    <message>
+      <source>Compressor attack</source>
+      <translation>Náběh kompresoru</translation>
+    </message>
+    <message>
+      <source>Compressor ratio</source>
+      <translation>Poměr kompresoru</translation>
+    </message>
+    <message>
+      <source>Compressor release</source>
+      <translation>Uvolnění kompresoru</translation>
+    </message>
+    <message>
+      <source>Compressor threshold</source>
+      <translation>Práh kompresoru</translation>
     </message>
     <message>
       <source>Conditions</source>
@@ -1120,34 +1128,6 @@ Přesto chcete soubor smazat?</translation>
       <translation>Soumrak</translation>
     </message>
     <message>
-      <source>Dynamic Boost</source>
-      <translation>Dynamické zesílení</translation>
-    </message>
-    <message>
-      <source>Dynamics attack</source>
-      <translation>Doba náběhu kompresoru</translation>
-    </message>
-    <message>
-      <source>Dynamics ceiling</source>
-      <translation>Limit špiček kompresoru</translation>
-    </message>
-    <message>
-      <source>Dynamics makeup</source>
-      <translation>Výstupní dorovnání kompresoru</translation>
-    </message>
-    <message>
-      <source>Dynamics ratio</source>
-      <translation>Kompresní poměr</translation>
-    </message>
-    <message>
-      <source>Dynamics release</source>
-      <translation>Doba návratu kompresoru</translation>
-    </message>
-    <message>
-      <source>Dynamics threshold</source>
-      <translation>Práh kompresoru</translation>
-    </message>
-    <message>
       <source>Edit / save copy</source>
       <translation>Upravit / uložit kopii</translation>
     </message>
@@ -1162,6 +1142,10 @@ Přesto chcete soubor smazat?</translation>
     <message>
       <source>Electronic</source>
       <translation>Elektronická hudba</translation>
+    </message>
+    <message>
+      <source>Enhancements</source>
+      <translation>Zvukové efekty</translation>
     </message>
     <message>
       <source>Enhancements outside supported ranges</source>
@@ -1342,6 +1326,10 @@ Přesto chcete soubor smazat?</translation>
     <message>
       <source>Expanded test language</source>
       <translation>Rozšířený testovací jazyk</translation>
+    </message>
+    <message>
+      <source>Expansion / compression</source>
+      <translation>Expanze / komprese</translation>
     </message>
     <message>
       <source>Expected a JSON equipment profile. Import response text using the response import button.</source>
@@ -1554,6 +1542,10 @@ Přesto chcete soubor smazat?</translation>
     <message>
       <source>History length</source>
       <translation>Délka historie</translation>
+    </message>
+    <message>
+      <source>How many decibels the graph shows below its top. Raise it to see the noise floor. Ctrl+wheel on the graph changes it too.</source>
+      <translation>Kolik decibelů graf zobrazuje pod svým horním okrajem. Zvyšte hodnotu, abyste viděli šumové pozadí. Mění ji také Ctrl+kolečko myši nad grafem.</translation>
     </message>
     <message>
       <source>I understand that unknown room, microphone, clothing and placement effects remain in this estimate.</source>
@@ -1853,6 +1845,10 @@ Přesto chcete soubor smazat?</translation>
       <translation>Světlý</translation>
     </message>
     <message>
+      <source>Limiter</source>
+      <translation>Limiter</translation>
+    </message>
+    <message>
       <source>Linear</source>
       <translation>Lineární</translation>
     </message>
@@ -1913,6 +1909,10 @@ Přesto chcete soubor smazat?</translation>
       <source>Low-shelf filter</source>
       <translation>Dolní policový filtr</translation>
       <extracomment>Shelving EQ: raise/lower the low-frequency region. Do not translate as low-pass; it is not a cutoff filter.</extracomment>
+    </message>
+    <message>
+      <source>Makeup gain</source>
+      <translation>Vyrovnávací zesílení</translation>
     </message>
     <message>
       <source>Manage profiles</source>
@@ -2128,6 +2128,10 @@ Přesto chcete soubor smazat?</translation>
     <message>
       <source>Music mode</source>
       <translation>Hudební režim</translation>
+    </message>
+    <message>
+      <source>Mute</source>
+      <translation>Ztlumit</translation>
     </message>
     <message>
       <source>My equipment</source>
@@ -2385,6 +2389,10 @@ Přesto chcete soubor smazat?</translation>
       <translation>Pozastavit zpracování a otevřít nastavení zvuku. Aplikace zůstane otevřená a oznámí výsledek. Po instalaci ovladače restartujte Windows.</translation>
     </message>
     <message>
+      <source>Peak ceiling</source>
+      <translation>Špičkový strop</translation>
+    </message>
+    <message>
       <source>Peak hold</source>
       <translation>Podržení špiček</translation>
     </message>
@@ -2487,6 +2495,14 @@ Přesto chcete soubor smazat?</translation>
     <message>
       <source>Post gain value in decibels</source>
       <translation>Hodnota výstupního zesílení v decibelech</translation>
+    </message>
+    <message>
+      <source>Presence</source>
+      <translation>Prezence</translation>
+    </message>
+    <message>
+      <source>Presence frequency</source>
+      <translation>Frekvence prezence</translation>
     </message>
     <message>
       <source>Preset name:</source>
@@ -2862,6 +2878,14 @@ Přesto chcete soubor smazat?</translation>
       <translation>Zkusit znovu</translation>
     </message>
     <message>
+      <source>Reverb damping</source>
+      <translation>Tlumení dozvuku</translation>
+    </message>
+    <message>
+      <source>Reverb decay</source>
+      <translation>Doznívání dozvuku</translation>
+    </message>
+    <message>
       <source>Review estimated profile</source>
       <translation>Zkontrolovat odhadovaný profil</translation>
     </message>
@@ -2876,6 +2900,10 @@ Přesto chcete soubor smazat?</translation>
     <message>
       <source>Rock</source>
       <translation>Rock</translation>
+    </message>
+    <message>
+      <source>Room reverb</source>
+      <translation>Dozvuk místnosti</translation>
     </message>
     <message>
       <source>Rose</source>
@@ -3302,6 +3330,10 @@ Přesto chcete soubor smazat?</translation>
       <translation>Stereo</translation>
     </message>
     <message>
+      <source>Stereo width</source>
+      <translation>Šířka sterea</translation>
+    </message>
+    <message>
       <source>Stone</source>
       <translation>Kamenný</translation>
     </message>
@@ -3336,10 +3368,6 @@ Přesto chcete soubor smazat?</translation>
       <translation>Doporučené změny poslechového EQ</translation>
     </message>
     <message>
-      <source>Surround Sound</source>
-      <translation>Prostorový zvuk</translation>
-    </message>
-    <message>
       <source>Surround speaker</source>
       <translation>Prostorový reproduktor</translation>
       <extracomment>Speaker used for surround audio channels; not an app surround-mode toggle.</extracomment>
@@ -3351,6 +3379,10 @@ Přesto chcete soubor smazat?</translation>
     <message>
       <source>System response profile editor opened. Saved profiles are available in the equipment library.</source>
       <translation>Editor profilu odezvy systému otevřen. Uložené profily jsou dostupné v knihovně zařízení.</translation>
+    </message>
+    <message>
+      <source>System volume</source>
+      <translation>Systémová hlasitost</translation>
     </message>
     <message>
       <source>TV Dialogue</source>

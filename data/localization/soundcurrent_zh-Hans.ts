@@ -244,18 +244,6 @@ Do you want to delete it anyway?</source>
       <translation>琥珀</translation>
     </message>
     <message>
-      <source>Ambience</source>
-      <translation>空间感</translation>
-    </message>
-    <message>
-      <source>Ambience damping</source>
-      <translation>空间感阻尼</translation>
-    </message>
-    <message>
-      <source>Ambience decay</source>
-      <translation>空间感衰减时间</translation>
-    </message>
-    <message>
       <source>Amp details</source>
       <translation>功放详情</translation>
     </message>
@@ -499,8 +487,12 @@ Do you want to delete it anyway?</source>
       <translation>低音衰减</translation>
     </message>
     <message>
-      <source>Bass adds low-frequency weight; Clarity adds high-frequency detail; Ambience adds room reflections; Surround widens stereo; Dynamic Boost compresses and raises quieter material with a peak ceiling. Boosting can increase output level.</source>
-      <translation>低音增加低频厚重感；清晰度增加高频细节；空间感添加房间反射；环绕扩展立体声宽度；动态增强压缩并提升较轻的声音，同时限制峰值上限。增强可能提高输出电平。</translation>
+      <source>Bass enhancement</source>
+      <translation>低音增强</translation>
+    </message>
+    <message>
+      <source>Bass enhancement adds low-frequency weight; Presence adds upper-frequency detail; Stereo width widens the stereo image; Room reverb adds room reflections; Compression evens out levels and raises quieter passages under a peak ceiling. These can raise the output level.</source>
+      <translation>低音增强为低频增加厚度；临场感为高频增加细节；立体声宽度扩展立体声声像；房间混响加入房间反射；压缩在峰值上限之下平衡电平并提升较安静的段落。这些效果可能提高输出电平。</translation>
     </message>
     <message>
       <source>Bass frequency</source>
@@ -747,10 +739,6 @@ Do you want to delete it anyway?</source>
       <translation>清晰度</translation>
     </message>
     <message>
-      <source>Clarity frequency</source>
-      <translation>清晰度频率</translation>
-    </message>
-    <message>
       <source>Classical</source>
       <translation>古典</translation>
     </message>
@@ -787,6 +775,26 @@ Do you want to delete it anyway?</source>
       <source>Combined speaker/amplifier/microphone/room response; not an isolated equipment measurement. %1 / %2</source>
       <translation>扬声器、功放、麦克风和房间的综合响应；不是单个设备的独立测量。%1 / %2</translation>
       <extracomment>New authored measurement condition note. %1 and %2 preserve input/output device captions. Does not claim independent speaker or microphone calibration.</extracomment>
+    </message>
+    <message>
+      <source>Compression</source>
+      <translation>压缩</translation>
+    </message>
+    <message>
+      <source>Compressor attack</source>
+      <translation>压缩器启动时间</translation>
+    </message>
+    <message>
+      <source>Compressor ratio</source>
+      <translation>压缩器比率</translation>
+    </message>
+    <message>
+      <source>Compressor release</source>
+      <translation>压缩器释放时间</translation>
+    </message>
+    <message>
+      <source>Compressor threshold</source>
+      <translation>压缩器阈值</translation>
     </message>
     <message>
       <source>Conditions</source>
@@ -1120,34 +1128,6 @@ Do you want to delete it anyway?</source>
       <translation>黄昏</translation>
     </message>
     <message>
-      <source>Dynamic Boost</source>
-      <translation>动态增强</translation>
-    </message>
-    <message>
-      <source>Dynamics attack</source>
-      <translation>动态处理启动时间</translation>
-    </message>
-    <message>
-      <source>Dynamics ceiling</source>
-      <translation>动态处理电平上限</translation>
-    </message>
-    <message>
-      <source>Dynamics makeup</source>
-      <translation>动态处理补偿增益</translation>
-    </message>
-    <message>
-      <source>Dynamics ratio</source>
-      <translation>动态处理比率</translation>
-    </message>
-    <message>
-      <source>Dynamics release</source>
-      <translation>动态处理释放时间</translation>
-    </message>
-    <message>
-      <source>Dynamics threshold</source>
-      <translation>动态处理阈值</translation>
-    </message>
-    <message>
       <source>Edit / save copy</source>
       <translation>编辑 / 保存副本</translation>
     </message>
@@ -1162,6 +1142,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Electronic</source>
       <translation>电子</translation>
+    </message>
+    <message>
+      <source>Enhancements</source>
+      <translation>声音增强</translation>
     </message>
     <message>
       <source>Enhancements outside supported ranges</source>
@@ -1342,6 +1326,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Expanded test language</source>
       <translation>扩展文本测试语言</translation>
+    </message>
+    <message>
+      <source>Expansion / compression</source>
+      <translation>扩展 / 压缩</translation>
     </message>
     <message>
       <source>Expected a JSON equipment profile. Import response text using the response import button.</source>
@@ -1554,6 +1542,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>History length</source>
       <translation>历史时长</translation>
+    </message>
+    <message>
+      <source>How many decibels the graph shows below its top. Raise it to see the noise floor. Ctrl+wheel on the graph changes it too.</source>
+      <translation>图表在顶部以下显示多少分贝。调高可看到本底噪声。在图表上按住 Ctrl 并滚动鼠标滚轮也可更改。</translation>
     </message>
     <message>
       <source>I understand that unknown room, microphone, clothing and placement effects remain in this estimate.</source>
@@ -1853,6 +1845,10 @@ Do you want to delete it anyway?</source>
       <translation>浅色</translation>
     </message>
     <message>
+      <source>Limiter</source>
+      <translation>限幅器</translation>
+    </message>
+    <message>
       <source>Linear</source>
       <translation>线性</translation>
     </message>
@@ -1913,6 +1909,10 @@ Do you want to delete it anyway?</source>
       <source>Low-shelf filter</source>
       <translation>低频搁架滤波器</translation>
       <extracomment>Shelving EQ: raise/lower the low-frequency region. Do not translate as low-pass; it is not a cutoff filter.</extracomment>
+    </message>
+    <message>
+      <source>Makeup gain</source>
+      <translation>补偿增益</translation>
     </message>
     <message>
       <source>Manage profiles</source>
@@ -2128,6 +2128,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Music mode</source>
       <translation>音乐模式</translation>
+    </message>
+    <message>
+      <source>Mute</source>
+      <translation>静音</translation>
     </message>
     <message>
       <source>My equipment</source>
@@ -2385,6 +2389,10 @@ Do you want to delete it anyway?</source>
       <translation>暂停处理并打开音频设置。应用保持打开并报告结果。安装驱动后请重启 Windows。</translation>
     </message>
     <message>
+      <source>Peak ceiling</source>
+      <translation>峰值上限</translation>
+    </message>
+    <message>
       <source>Peak hold</source>
       <translation>峰值保持</translation>
     </message>
@@ -2487,6 +2495,14 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Post gain value in decibels</source>
       <translation>后级增益值（分贝）</translation>
+    </message>
+    <message>
+      <source>Presence</source>
+      <translation>临场感</translation>
+    </message>
+    <message>
+      <source>Presence frequency</source>
+      <translation>临场感频率</translation>
     </message>
     <message>
       <source>Preset name:</source>
@@ -2862,6 +2878,14 @@ Do you want to delete it anyway?</source>
       <translation>重试</translation>
     </message>
     <message>
+      <source>Reverb damping</source>
+      <translation>混响阻尼</translation>
+    </message>
+    <message>
+      <source>Reverb decay</source>
+      <translation>混响衰减时间</translation>
+    </message>
+    <message>
       <source>Review estimated profile</source>
       <translation>检查估算配置</translation>
     </message>
@@ -2876,6 +2900,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>Rock</source>
       <translation>摇滚</translation>
+    </message>
+    <message>
+      <source>Room reverb</source>
+      <translation>房间混响</translation>
     </message>
     <message>
       <source>Rose</source>
@@ -3302,6 +3330,10 @@ Do you want to delete it anyway?</source>
       <translation>立体声</translation>
     </message>
     <message>
+      <source>Stereo width</source>
+      <translation>立体声宽度</translation>
+    </message>
+    <message>
       <source>Stone</source>
       <translation>石色</translation>
     </message>
@@ -3336,10 +3368,6 @@ Do you want to delete it anyway?</source>
       <translation>建议的播放均衡调整</translation>
     </message>
     <message>
-      <source>Surround Sound</source>
-      <translation>环绕声</translation>
-    </message>
-    <message>
       <source>Surround speaker</source>
       <translation>环绕音箱</translation>
       <extracomment>Speaker used for surround audio channels; not an app surround-mode toggle.</extracomment>
@@ -3351,6 +3379,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>System response profile editor opened. Saved profiles are available in the equipment library.</source>
       <translation>已打开系统响应配置编辑器。保存的配置可在设备资料库中找到。</translation>
+    </message>
+    <message>
+      <source>System volume</source>
+      <translation>系统音量</translation>
     </message>
     <message>
       <source>TV Dialogue</source>

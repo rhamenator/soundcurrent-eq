@@ -244,18 +244,6 @@ Deseja excluí-lo mesmo assim?</translation>
       <translation>Âmbar</translation>
     </message>
     <message>
-      <source>Ambience</source>
-      <translation>Ambiência</translation>
-    </message>
-    <message>
-      <source>Ambience damping</source>
-      <translation>Amortecimento da ambiência</translation>
-    </message>
-    <message>
-      <source>Ambience decay</source>
-      <translation>Decaimento da ambiência</translation>
-    </message>
-    <message>
       <source>Amp details</source>
       <translation>Detalhes do amplificador</translation>
     </message>
@@ -499,8 +487,12 @@ Deseja excluí-lo mesmo assim?</translation>
       <translation>Redução de graves</translation>
     </message>
     <message>
-      <source>Bass adds low-frequency weight; Clarity adds high-frequency detail; Ambience adds room reflections; Surround widens stereo; Dynamic Boost compresses and raises quieter material with a peak ceiling. Boosting can increase output level.</source>
-      <translation>Graves dá peso às baixas frequências; Clareza acrescenta detalhe às altas frequências; Ambiência acrescenta reflexões da sala; Surround alarga a imagem estéreo; Reforço dinâmico comprime e eleva o material mais silencioso com um limite de pico. O reforço pode aumentar o nível de saída.</translation>
+      <source>Bass enhancement</source>
+      <translation>Realce de graves</translation>
+    </message>
+    <message>
+      <source>Bass enhancement adds low-frequency weight; Presence adds upper-frequency detail; Stereo width widens the stereo image; Room reverb adds room reflections; Compression evens out levels and raises quieter passages under a peak ceiling. These can raise the output level.</source>
+      <translation>O realce de graves adiciona peso às frequências baixas; a presença adiciona detalhe às frequências altas; a largura estéreo amplia a imagem estéreo; a reverberação de sala adiciona reflexões da sala; a compressão nivela os volumes e eleva as passagens mais baixas sob um teto de pico. Eles podem aumentar o nível de saída.</translation>
     </message>
     <message>
       <source>Bass frequency</source>
@@ -747,10 +739,6 @@ Deseja excluí-lo mesmo assim?</translation>
       <translation>Clareza</translation>
     </message>
     <message>
-      <source>Clarity frequency</source>
-      <translation>Frequência da clareza</translation>
-    </message>
-    <message>
       <source>Classical</source>
       <translation>Clássica</translation>
     </message>
@@ -787,6 +775,26 @@ Deseja excluí-lo mesmo assim?</translation>
       <source>Combined speaker/amplifier/microphone/room response; not an isolated equipment measurement. %1 / %2</source>
       <translation>Resposta combinada de caixas de som/amplificador/microfone/ambiente; não é uma medição isolada de um equipamento. %1 / %2</translation>
       <extracomment>New authored measurement condition note. %1 and %2 preserve input/output device captions. Does not claim independent speaker or microphone calibration.</extracomment>
+    </message>
+    <message>
+      <source>Compression</source>
+      <translation>Compressão</translation>
+    </message>
+    <message>
+      <source>Compressor attack</source>
+      <translation>Ataque do compressor</translation>
+    </message>
+    <message>
+      <source>Compressor ratio</source>
+      <translation>Razão do compressor</translation>
+    </message>
+    <message>
+      <source>Compressor release</source>
+      <translation>Liberação do compressor</translation>
+    </message>
+    <message>
+      <source>Compressor threshold</source>
+      <translation>Limiar do compressor</translation>
     </message>
     <message>
       <source>Conditions</source>
@@ -1120,34 +1128,6 @@ Deseja excluí-lo mesmo assim?</translation>
       <translation>Crepúsculo</translation>
     </message>
     <message>
-      <source>Dynamic Boost</source>
-      <translation>Reforço dinâmico</translation>
-    </message>
-    <message>
-      <source>Dynamics attack</source>
-      <translation>Ataque do compressor</translation>
-    </message>
-    <message>
-      <source>Dynamics ceiling</source>
-      <translation>Limite de pico do compressor</translation>
-    </message>
-    <message>
-      <source>Dynamics makeup</source>
-      <translation>Ganho de compensação do compressor</translation>
-    </message>
-    <message>
-      <source>Dynamics ratio</source>
-      <translation>Razão de compressão</translation>
-    </message>
-    <message>
-      <source>Dynamics release</source>
-      <translation>Tempo de liberação do compressor</translation>
-    </message>
-    <message>
-      <source>Dynamics threshold</source>
-      <translation>Limiar do compressor</translation>
-    </message>
-    <message>
       <source>Edit / save copy</source>
       <translation>Editar / salvar cópia</translation>
     </message>
@@ -1162,6 +1142,10 @@ Deseja excluí-lo mesmo assim?</translation>
     <message>
       <source>Electronic</source>
       <translation>Eletrônica</translation>
+    </message>
+    <message>
+      <source>Enhancements</source>
+      <translation>Efeitos sonoros</translation>
     </message>
     <message>
       <source>Enhancements outside supported ranges</source>
@@ -1342,6 +1326,10 @@ Deseja excluí-lo mesmo assim?</translation>
     <message>
       <source>Expanded test language</source>
       <translation>Idioma de teste com texto expandido</translation>
+    </message>
+    <message>
+      <source>Expansion / compression</source>
+      <translation>Expansão / compressão</translation>
     </message>
     <message>
       <source>Expected a JSON equipment profile. Import response text using the response import button.</source>
@@ -1554,6 +1542,10 @@ Deseja excluí-lo mesmo assim?</translation>
     <message>
       <source>History length</source>
       <translation>Duração do histórico</translation>
+    </message>
+    <message>
+      <source>How many decibels the graph shows below its top. Raise it to see the noise floor. Ctrl+wheel on the graph changes it too.</source>
+      <translation>Quantos decibéis o gráfico mostra abaixo do topo. Aumente para ver o ruído de fundo. Ctrl+roda do mouse sobre o gráfico também o altera.</translation>
     </message>
     <message>
       <source>I understand that unknown room, microphone, clothing and placement effects remain in this estimate.</source>
@@ -1853,6 +1845,10 @@ Deseja excluí-lo mesmo assim?</translation>
       <translation>Claro</translation>
     </message>
     <message>
+      <source>Limiter</source>
+      <translation>Limitador</translation>
+    </message>
+    <message>
       <source>Linear</source>
       <translation>Linear</translation>
     </message>
@@ -1913,6 +1909,10 @@ Deseja excluí-lo mesmo assim?</translation>
       <source>Low-shelf filter</source>
       <translation>Filtro shelving de graves</translation>
       <extracomment>Shelving EQ: raise/lower the low-frequency region. Do not translate as low-pass; it is not a cutoff filter.</extracomment>
+    </message>
+    <message>
+      <source>Makeup gain</source>
+      <translation>Ganho de compensação</translation>
     </message>
     <message>
       <source>Manage profiles</source>
@@ -2128,6 +2128,10 @@ Deseja excluí-lo mesmo assim?</translation>
     <message>
       <source>Music mode</source>
       <translation>Modo musical</translation>
+    </message>
+    <message>
+      <source>Mute</source>
+      <translation>Silenciar</translation>
     </message>
     <message>
       <source>My equipment</source>
@@ -2385,6 +2389,10 @@ Deseja excluí-lo mesmo assim?</translation>
       <translation>Pausar o processamento e abrir a configuração de áudio. O aplicativo permanece aberto e apresenta o resultado. Reinicie o Windows após instalar o driver.</translation>
     </message>
     <message>
+      <source>Peak ceiling</source>
+      <translation>Teto de pico</translation>
+    </message>
+    <message>
       <source>Peak hold</source>
       <translation>Retenção de picos</translation>
     </message>
@@ -2487,6 +2495,14 @@ Deseja excluí-lo mesmo assim?</translation>
     <message>
       <source>Post gain value in decibels</source>
       <translation>Valor do ganho final em decibéis</translation>
+    </message>
+    <message>
+      <source>Presence</source>
+      <translation>Presença</translation>
+    </message>
+    <message>
+      <source>Presence frequency</source>
+      <translation>Frequência de presença</translation>
     </message>
     <message>
       <source>Preset name:</source>
@@ -2862,6 +2878,14 @@ Deseja excluí-lo mesmo assim?</translation>
       <translation>Tentar novamente</translation>
     </message>
     <message>
+      <source>Reverb damping</source>
+      <translation>Amortecimento da reverberação</translation>
+    </message>
+    <message>
+      <source>Reverb decay</source>
+      <translation>Decaimento da reverberação</translation>
+    </message>
+    <message>
       <source>Review estimated profile</source>
       <translation>Revisar perfil estimado</translation>
     </message>
@@ -2876,6 +2900,10 @@ Deseja excluí-lo mesmo assim?</translation>
     <message>
       <source>Rock</source>
       <translation>Rock</translation>
+    </message>
+    <message>
+      <source>Room reverb</source>
+      <translation>Reverberação de sala</translation>
     </message>
     <message>
       <source>Rose</source>
@@ -3302,6 +3330,10 @@ Deseja excluí-lo mesmo assim?</translation>
       <translation>Estéreo</translation>
     </message>
     <message>
+      <source>Stereo width</source>
+      <translation>Largura estéreo</translation>
+    </message>
+    <message>
       <source>Stone</source>
       <translation>Pedra</translation>
     </message>
@@ -3336,10 +3368,6 @@ Deseja excluí-lo mesmo assim?</translation>
       <translation>Alterações sugeridas à equalização de reprodução</translation>
     </message>
     <message>
-      <source>Surround Sound</source>
-      <translation>Som surround</translation>
-    </message>
-    <message>
       <source>Surround speaker</source>
       <translation>Caixa acústica surround</translation>
       <extracomment>Speaker used for surround audio channels; not an app surround-mode toggle.</extracomment>
@@ -3351,6 +3379,10 @@ Deseja excluí-lo mesmo assim?</translation>
     <message>
       <source>System response profile editor opened. Saved profiles are available in the equipment library.</source>
       <translation>Editor do perfil de resposta do sistema aberto. Os perfis salvos estão disponíveis na biblioteca de equipamentos.</translation>
+    </message>
+    <message>
+      <source>System volume</source>
+      <translation>Volume do sistema</translation>
     </message>
     <message>
       <source>TV Dialogue</source>
