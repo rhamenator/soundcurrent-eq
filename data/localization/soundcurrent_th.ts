@@ -3208,8 +3208,8 @@ Do you want to delete it anyway?</source>
       <translation>SoundCurrent Audio ส่งเสียงที่เล่นผ่านแอป เลือกลำโพงหรือหูฟังจริงของคุณภายในแอป ไดรเวอร์ฮาร์ดแวร์ของอุปกรณ์เหล่านั้นจะยังคงอยู่</translation>
     </message>
     <message>
-      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from the website of its maker, then restart Windows.</source>
-      <translation>SoundCurrent ต้องใช้ไดรเวอร์เสียงเสมือนจากบุคคลที่สามเพื่อกำหนดเส้นทางการเล่นเสียงของคุณ และจะไม่ติดตั้งไดรเวอร์ให้เอง โปรดติดตั้งไดรเวอร์จากเว็บไซต์ของผู้ผลิต แล้วรีสตาร์ท Windows</translation>
+      <source>SoundCurrent needs a virtual audio endpoint to route your playback, and it does not install one. Install a virtual-audio driver from the website of its maker, then restart Windows.</source>
+      <translation>SoundCurrent ต้องใช้เอนด์พอยต์เสียงเสมือนเพื่อกำหนดเส้นทางการเล่นเสียงของคุณ และจะไม่ติดตั้งให้เอง โปรดติดตั้งไดรเวอร์เสียงเสมือนจากเว็บไซต์ของผู้ผลิต แล้วรีสตาร์ท Windows</translation>
     </message>
     <message>
       <source>SoundCurrent sweep or tone measurement; relative to median; microphone EQ bypassed. Playback EQ may be included.</source>

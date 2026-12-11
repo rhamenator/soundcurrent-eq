@@ -3208,8 +3208,8 @@ Vill du ta bort den ändå?</translation>
       <translation>SoundCurrent Audio leder uppspelningen genom appen. Välj dina fysiska högtalare eller hörlurar i appen. Deras hårdvarudrivrutiner bevaras.</translation>
     </message>
     <message>
-      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from the website of its maker, then restart Windows.</source>
-      <translation>SoundCurrent behöver en virtuell ljuddrivrutin från tredje part för att styra din uppspelning och installerar ingen själv. Installera en drivrutin från tillverkarens egen webbplats och starta sedan om Windows.</translation>
+      <source>SoundCurrent needs a virtual audio endpoint to route your playback, and it does not install one. Install a virtual-audio driver from the website of its maker, then restart Windows.</source>
+      <translation>SoundCurrent behöver en virtuell ljudslutpunkt för att styra din uppspelning och installerar ingen själv. Installera en virtuell ljuddrivrutin från tillverkarens webbplats och starta sedan om Windows.</translation>
     </message>
     <message>
       <source>SoundCurrent sweep or tone measurement; relative to median; microphone EQ bypassed. Playback EQ may be included.</source>

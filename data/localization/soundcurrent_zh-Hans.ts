@@ -3208,8 +3208,8 @@ Do you want to delete it anyway?</source>
       <translation>SoundCurrent Audio 将播放的音频经由此应用传送。请在应用内选择实际的扬声器或耳机。它们的硬件驱动程序会被保留。</translation>
     </message>
     <message>
-      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from the website of its maker, then restart Windows.</source>
-      <translation>SoundCurrent 需要第三方虚拟音频驱动程序来路由播放，且自身不会安装。请从其制造商的官方网站安装驱动程序，然后重启 Windows。</translation>
+      <source>SoundCurrent needs a virtual audio endpoint to route your playback, and it does not install one. Install a virtual-audio driver from the website of its maker, then restart Windows.</source>
+      <translation>SoundCurrent 需要一个虚拟音频端点来路由播放，且自身不会安装。请从其制造商的网站安装虚拟音频驱动程序，然后重启 Windows。</translation>
     </message>
     <message>
       <source>SoundCurrent sweep or tone measurement; relative to median; microphone EQ bypassed. Playback EQ may be included.</source>

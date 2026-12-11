@@ -3208,8 +3208,8 @@ Do you want to delete it anyway?</source>
       <translation>SoundCurrent Audio dirige la reproducción a través de la aplicación. Elija sus altavoces o auriculares físicos dentro de la aplicación. Sus controladores de hardware se conservan.</translation>
     </message>
     <message>
-      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from the website of its maker, then restart Windows.</source>
-      <translation>SoundCurrent necesita un controlador de audio virtual de terceros para dirigir su reproducción y no instala ninguno. Instale un controlador desde el sitio de su fabricante y reinicie Windows.</translation>
+      <source>SoundCurrent needs a virtual audio endpoint to route your playback, and it does not install one. Install a virtual-audio driver from the website of its maker, then restart Windows.</source>
+      <translation>SoundCurrent necesita un punto de conexión de audio virtual para dirigir su reproducción y no instala ninguno. Instale un controlador de audio virtual desde el sitio web de su fabricante y reinicie Windows.</translation>
     </message>
     <message>
       <source>SoundCurrent sweep or tone measurement; relative to median; microphone EQ bypassed. Playback EQ may be included.</source>

@@ -3208,8 +3208,8 @@ Doriți să îl ștergeți totuși?</translation>
       <translation>SoundCurrent Audio direcționează redarea prin aplicație. Alegeți boxele sau căștile fizice în aplicație. Driverele lor hardware sunt păstrate.</translation>
     </message>
     <message>
-      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from the website of its maker, then restart Windows.</source>
-      <translation>SoundCurrent are nevoie de un driver audio virtual de la o terță parte pentru a direcționa redarea și nu instalează niciunul. Instalați un driver de pe site-ul producătorului său, apoi reporniți Windows.</translation>
+      <source>SoundCurrent needs a virtual audio endpoint to route your playback, and it does not install one. Install a virtual-audio driver from the website of its maker, then restart Windows.</source>
+      <translation>SoundCurrent are nevoie de un punct final audio virtual pentru a direcționa redarea și nu instalează niciunul. Instalați un driver audio virtual de pe site-ul producătorului său, apoi reporniți Windows.</translation>
     </message>
     <message>
       <source>SoundCurrent sweep or tone measurement; relative to median; microphone EQ bypassed. Playback EQ may be included.</source>
