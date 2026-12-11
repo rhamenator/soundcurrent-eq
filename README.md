@@ -1,4 +1,4 @@
-> **Interim Windows route:** the current Windows release uses VB-CABLE, with an in-app control-panel button and a cable removal option in the last-app uninstaller. Our native driver is preserved for later signing. See [interim setup](docs/windows-cable-interim.md) and [native bookmark](docs/windows-native-driver-bookmark.md).
+> **Windows route:** SoundCurrent needs a third-party virtual-audio driver and does not install one. For people who already use VB-CABLE, the app can open its control panel and the last-app uninstaller offers its removal. Our native driver is preserved for later signing. See [interim setup](docs/windows-cable-interim.md) and [native bookmark](docs/windows-native-driver-bookmark.md).
 
 # SoundCurrent EQ
 
@@ -45,7 +45,7 @@ To uninstall, Quit the app and remove its package with `sudo apt remove soundcur
 - [Windows x64 installer](https://github.com/rhamenator/soundcurrent-eq/releases/download/v1.3.17/SoundCurrent-EQ-1.3.17-windows-x64-setup.exe)
 - [Release notes, checksums and corresponding source](https://github.com/rhamenator/soundcurrent-eq/releases/tag/v1.3.17)
 
-This Windows release uses the signed VB-CABLE route. The SoundCurrent app/installer remain unsigned; Windows security policies may warn or block them. Quit the running app before updating. Our native-driver code remains preserved for later signing.
+This Windows release needs a third-party virtual-audio driver; setup does not install one. The SoundCurrent app/installer remain unsigned; Windows security policies may warn or block them. Quit the running app before updating. Our native-driver code remains preserved for later signing.
 
 ## Manually remove or reinstall VB-CABLE on Windows
 
@@ -140,19 +140,17 @@ install a development environment.
 
 The Windows installer installs the app for your user and adds shortcuts to
 the Start menu and desktop. The first Windows
-release uses WASAPI shared audio and the signed [VB-CABLE virtual audio driver](https://vb-audio.com/Cable/)
-to route system playback through the equalizer. Setup includes the unmodified
-standard driver package and offers to install it if it is missing. The driver
-step requires administrator approval; the equalizer itself runs as your user.
+release uses WASAPI shared audio. To route system playback through the
+equalizer it needs a third-party virtual-audio driver. SoundCurrent does not
+install one, and the app tells you at start-up if none is found.
 
-1. Run `SoundCurrent-EQ-<version>-windows-x64-setup.exe`. Leave **Install the
-   standard VB-CABLE driver** checked if the driver is missing. Approve
-   Windows' administrator prompt, then click **Install Driver** in VB-Audio's
-   setup. An existing standard VB-CABLE installation is detected and skipped.
-2. Restart Windows after installing the driver. If you skipped or cancelled
-   that step, retry using **Audio driver setup** in the SoundCurrent EQ Start
-   menu folder or **Audio driver setup** in the app. Silent app installations
-   do not install or elevate the driver.
+1. Install a virtual-audio driver from its maker's own site and restart
+   Windows. Then run `SoundCurrent-EQ-<version>-windows-x64-setup.exe`. Setup
+   never installs or repairs a driver, and silent app installations never
+   touch one.
+2. If you already use VB-CABLE, setup reuses it and the app can open its
+   control panel. The last-app uninstaller offers to remove it through the
+   vendor's official setup; keep it if another program or user needs it.
 3. Launch SoundCurrent EQ. It routes default playback through the standard
    cable while processing audio to the selected physical speakers or headphones.
    The **Automatic** output choice follows newly connected output devices;
@@ -171,12 +169,9 @@ step requires administrator approval; the equalizer itself runs as your user.
 The equalizer works with stereo playback. The Windows build currently uses
 the Windows shared-mode audio path and adapts to the selected endpoint's mix
 format and sample rate. Select the Windows default output after setup;
-VB-Audio's installer may change playback and recording defaults, so also
-check your preferred microphone. VB-CABLE is separate third-party software,
-with its own [license and donation terms](https://vb-audio.com/Services/licensing.htm).
-If useful, donate/pay for a license; professional deployments may require
-paid licenses. The bundled archive retains the vendor's original readme and
-license. The last-app uninstaller offers shared VB-CABLE removal through the official vendor setup; keep it if another program or user needs it.
+A driver's installer may change playback and recording defaults, so also
+check your preferred microphone. Virtual-audio drivers are separate third-party
+software with their own licenses and terms.
 
 For source builds, use Windows with Visual Studio 2022 C++ tools, CMake,
 7-Zip, and NSIS. In PowerShell 7 (`pwsh`), not Windows PowerShell 5.1, run:
