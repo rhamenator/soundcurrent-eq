@@ -3208,7 +3208,7 @@ Do you want to delete it anyway?</source>
       <translation>SoundCurrent Audio спрямовує відтворення через програму. Виберіть у програмі свої фізичні динаміки або навушники. Їхні апаратні драйвери зберігаються.</translation>
     </message>
     <message>
-      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker’s own site, then restart Windows.</source>
+      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from the website of its maker, then restart Windows.</source>
       <translation>SoundCurrent потрібен віртуальний аудіодрайвер стороннього розробника для перенаправлення відтворення, і він його не встановлює. Установіть драйвер із сайту його виробника, а потім перезавантажте Windows.</translation>
     </message>
     <message>

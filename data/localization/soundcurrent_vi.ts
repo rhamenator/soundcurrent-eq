@@ -3208,7 +3208,7 @@ Bạn vẫn muốn xóa không?</translation>
       <translation>SoundCurrent Audio định tuyến âm thanh phát qua ứng dụng. Chọn loa hoặc tai nghe vật lý của bạn trong ứng dụng. Trình điều khiển phần cứng của chúng được giữ nguyên.</translation>
     </message>
     <message>
-      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker’s own site, then restart Windows.</source>
+      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from the website of its maker, then restart Windows.</source>
       <translation>SoundCurrent cần một trình điều khiển âm thanh ảo của bên thứ ba để định tuyến phát lại và không tự cài đặt trình điều khiển nào. Hãy cài đặt trình điều khiển từ trang web của nhà sản xuất, rồi khởi động lại Windows.</translation>
     </message>
     <message>

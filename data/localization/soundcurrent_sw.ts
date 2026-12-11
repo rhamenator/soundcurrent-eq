@@ -3208,7 +3208,7 @@ Unataka kuifuta hata hivyo?</translation>
       <translation>SoundCurrent Audio huelekeza sauti inayochezwa kupitia programu. Chagua spika au vipokea sauti vyako halisi ndani ya programu. Viendeshi vya vifaa hivyo huhifadhiwa.</translation>
     </message>
     <message>
-      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker’s own site, then restart Windows.</source>
+      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from the website of its maker, then restart Windows.</source>
       <translation>SoundCurrent inahitaji kiendeshi cha sauti pepe cha mtu wa tatu ili kuelekeza uchezaji wako, na haisakinishi kiendeshi chochote. Sakinisha kiendeshi kutoka tovuti ya mtengenezaji wake, kisha anzisha upya Windows.</translation>
     </message>
     <message>

@@ -3208,7 +3208,7 @@ Yine de silmek istiyor musunuz?</translation>
       <translation>SoundCurrent Audio, oynatılan sesi uygulama üzerinden yönlendirir. Uygulama içinde fiziksel hoparlörlerinizi veya kulaklığınızı seçin. Donanım sürücüleri korunur.</translation>
     </message>
     <message>
-      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker’s own site, then restart Windows.</source>
+      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from the website of its maker, then restart Windows.</source>
       <translation>SoundCurrent, oynatmanızı yönlendirmek için üçüncü taraf bir sanal ses sürücüsüne ihtiyaç duyar ve herhangi birini yüklemez. Üreticisinin kendi sitesinden bir sürücü yükleyin, ardından Windows'u yeniden başlatın.</translation>
     </message>
     <message>

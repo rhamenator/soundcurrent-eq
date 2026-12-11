@@ -263,7 +263,7 @@
     "Voice",
     "Show quiet notes",
     "No audio route found",
-    "SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker’s own site, then restart Windows."
+    "SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from the website of its maker, then restart Windows."
   ],
   "languages": {
     "de": [

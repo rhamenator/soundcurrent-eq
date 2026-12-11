@@ -3208,7 +3208,7 @@ Mindenképp törölni szeretné?</translation>
       <translation>A SoundCurrent Audio az alkalmazáson keresztül irányítja a lejátszást. Válassza ki a fizikai hangszóróit vagy fejhallgatóját az alkalmazásban. A hardveres illesztőprogramjaik megmaradnak.</translation>
     </message>
     <message>
-      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker’s own site, then restart Windows.</source>
+      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from the website of its maker, then restart Windows.</source>
       <translation>A SoundCurrentnek harmadik féltől származó virtuális hangeszközillesztőre van szüksége a lejátszás átirányításához, és nem telepít ilyet. Telepítsen egy illesztőprogramot a gyártó saját webhelyéről, majd indítsa újra a Windowst.</translation>
     </message>
     <message>

@@ -3208,7 +3208,7 @@ Do you want to delete it anyway?</source>
       <translation>يوجّه SoundCurrent Audio تشغيل الصوت عبر التطبيق. اختر مكبرات الصوت أو سماعات الرأس الفعلية داخل التطبيق. تبقى برامج تشغيل أجهزتها محفوظة.</translation>
     </message>
     <message>
-      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker’s own site, then restart Windows.</source>
+      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from the website of its maker, then restart Windows.</source>
       <translation>يحتاج SoundCurrent إلى برنامج تشغيل صوت افتراضي من جهة خارجية لتوجيه التشغيل، ولا يقوم بتثبيت أي برنامج منها. ثبّت برنامج تشغيل من موقع الشركة المصنّعة له، ثم أعد تشغيل Windows.</translation>
     </message>
     <message>

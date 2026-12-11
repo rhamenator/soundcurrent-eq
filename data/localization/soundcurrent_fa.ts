@@ -3208,7 +3208,7 @@ Do you want to delete it anyway?</source>
       <translation>SoundCurrent Audio پخش صدا را از طریق برنامه هدایت می‌کند. بلندگوها یا هدفون فیزیکی خود را در برنامه انتخاب کنید. درایورهای سخت‌افزاری آن‌ها حفظ می‌شوند.</translation>
     </message>
     <message>
-      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker’s own site, then restart Windows.</source>
+      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from the website of its maker, then restart Windows.</source>
       <translation>SoundCurrent برای هدایت پخش صدا به یک درایور صوتی مجازی از شخص ثالث نیاز دارد و خودش هیچ درایوری نصب نمی‌کند. درایوری را از وب‌سایت سازنده‌اش نصب کنید و سپس Windows را دوباره راه‌اندازی کنید.</translation>
     </message>
     <message>

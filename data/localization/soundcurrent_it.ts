@@ -3208,7 +3208,7 @@ Vuoi eliminarlo comunque?</translation>
       <translation>SoundCurrent Audio instrada la riproduzione attraverso l’app. Scegli gli altoparlanti o le cuffie fisiche all’interno dell’app. I relativi driver hardware vengono conservati.</translation>
     </message>
     <message>
-      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker’s own site, then restart Windows.</source>
+      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from the website of its maker, then restart Windows.</source>
       <translation>SoundCurrent richiede un driver audio virtuale di terze parti per instradare la riproduzione e non ne installa alcuno. Installa un driver dal sito del suo produttore, quindi riavvia Windows.</translation>
     </message>
     <message>

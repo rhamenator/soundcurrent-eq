@@ -3208,7 +3208,7 @@ Do you want to delete it anyway?</source>
       <translation>SoundCurrent Audio प्लेबैक को ऐप के ज़रिए भेजता है। ऐप में अपने वास्तविक स्पीकर या हेडफ़ोन चुनें। उनके हार्डवेयर ड्राइवर सुरक्षित रखे जाते हैं।</translation>
     </message>
     <message>
-      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker’s own site, then restart Windows.</source>
+      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from the website of its maker, then restart Windows.</source>
       <translation>SoundCurrent को आपके प्लेबैक को रूट करने के लिए किसी तीसरे पक्ष के वर्चुअल ऑडियो ड्राइवर की आवश्यकता होती है, और यह कोई ड्राइवर इंस्टॉल नहीं करता। निर्माता की अपनी साइट से ड्राइवर इंस्टॉल करें, फिर Windows को पुनः प्रारंभ करें।</translation>
     </message>
     <message>

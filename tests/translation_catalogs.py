@@ -261,7 +261,7 @@ class CatalogTests(unittest.TestCase):
 
     def test_cable_routing_notice_and_custom_page_coverage(self):
         root = Path(__file__).resolve().parents[1]
-        source = 'SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker’s own site, then restart Windows.'
+        source = 'SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from the website of its maker, then restart Windows.'
         spec = importlib.util.spec_from_file_location('audio_page_audit', root / 'scripts/nsis_string_audit.py')
         audit = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(audit)

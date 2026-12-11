@@ -3208,7 +3208,7 @@ Haluatko silti poistaa sen?</translation>
       <translation>SoundCurrent Audio reitittää toiston sovelluksen kautta. Valitse fyysiset kaiuttimet tai kuulokkeet sovelluksessa. Niiden laiteajurit säilytetään.</translation>
     </message>
     <message>
-      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker’s own site, then restart Windows.</source>
+      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from the website of its maker, then restart Windows.</source>
       <translation>SoundCurrent tarvitsee kolmannen osapuolen virtuaalisen äänilaiteohjaimen toiston ohjaamiseen, eikä se asenna sellaista. Asenna ohjain valmistajan omalta sivustolta ja käynnistä sitten Windows uudelleen.</translation>
     </message>
     <message>
