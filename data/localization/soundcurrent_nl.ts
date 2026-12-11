@@ -3208,7 +3208,7 @@ Wilt u het toch verwijderen?</translation>
       <translation>SoundCurrent Audio leidt de weergave door de app. Kies uw fysieke luidsprekers of hoofdtelefoon in de app. De bijbehorende hardwarestuurprogramma’s blijven behouden.</translation>
     </message>
     <message>
-      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker's own site, then restart Windows.</source>
+      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker’s own site, then restart Windows.</source>
       <translation>SoundCurrent heeft een virtuele audiodriver van een derde partij nodig om uw weergave om te leiden en installeert er zelf geen. Installeer een driver van de website van de maker en start Windows daarna opnieuw op.</translation>
     </message>
     <message>

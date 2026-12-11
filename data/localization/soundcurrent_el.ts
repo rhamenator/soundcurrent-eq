@@ -3208,7 +3208,7 @@ Do you want to delete it anyway?</source>
       <translation>Το SoundCurrent Audio δρομολογεί την αναπαραγωγή μέσω της εφαρμογής. Επιλέξτε τα φυσικά ηχεία ή ακουστικά σας μέσα στην εφαρμογή. Τα προγράμματα οδήγησης του υλικού τους διατηρούνται.</translation>
     </message>
     <message>
-      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker's own site, then restart Windows.</source>
+      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker’s own site, then restart Windows.</source>
       <translation>Το SoundCurrent χρειάζεται έναν εικονικό οδηγό ήχου τρίτου κατασκευαστή για να δρομολογεί την αναπαραγωγή σας και δεν εγκαθιστά κανέναν. Εγκαταστήστε έναν οδηγό από τον ιστότοπο του κατασκευαστή του και επανεκκινήστε τα Windows.</translation>
     </message>
     <message>

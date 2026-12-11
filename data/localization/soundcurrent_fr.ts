@@ -3208,7 +3208,7 @@ Voulez-vous quand même le supprimer ?</translation>
       <translation>SoundCurrent Audio fait passer la lecture par l’application. Choisissez vos enceintes ou votre casque physiques dans l’application. Leurs pilotes matériels sont conservés.</translation>
     </message>
     <message>
-      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker's own site, then restart Windows.</source>
+      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker’s own site, then restart Windows.</source>
       <translation>SoundCurrent a besoin d’un pilote audio virtuel tiers pour acheminer votre lecture et n’en installe aucun. Installez un pilote depuis le site de son éditeur, puis redémarrez Windows.</translation>
     </message>
     <message>

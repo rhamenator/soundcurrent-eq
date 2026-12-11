@@ -3208,7 +3208,7 @@ Chcete ho aj tak zmazať?</translation>
       <translation>SoundCurrent Audio smeruje prehrávanie cez aplikáciu. V aplikácii vyberte svoje fyzické reproduktory alebo slúchadlá. Ich hardvérové ovládače zostanú zachované.</translation>
     </message>
     <message>
-      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker's own site, then restart Windows.</source>
+      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker’s own site, then restart Windows.</source>
       <translation>SoundCurrent potrebuje na presmerovanie prehrávania virtuálny zvukový ovládač tretej strany a žiadny neinštaluje. Nainštalujte ovládač z webu jeho výrobcu a potom reštartujte Windows.</translation>
     </message>
     <message>

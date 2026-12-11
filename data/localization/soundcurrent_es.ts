@@ -3208,7 +3208,7 @@ Do you want to delete it anyway?</source>
       <translation>SoundCurrent Audio dirige la reproducción a través de la aplicación. Elija sus altavoces o auriculares físicos dentro de la aplicación. Sus controladores de hardware se conservan.</translation>
     </message>
     <message>
-      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker's own site, then restart Windows.</source>
+      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker’s own site, then restart Windows.</source>
       <translation>SoundCurrent necesita un controlador de audio virtual de terceros para dirigir su reproducción y no instala ninguno. Instale un controlador desde el sitio de su fabricante y reinicie Windows.</translation>
     </message>
     <message>

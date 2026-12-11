@@ -3208,7 +3208,7 @@ Apakah Anda tetap ingin menghapusnya?</translation>
       <translation>SoundCurrent Audio mengarahkan pemutaran melalui aplikasi. Pilih speaker atau headphone fisik Anda di dalam aplikasi. Driver perangkat kerasnya dipertahankan.</translation>
     </message>
     <message>
-      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker's own site, then restart Windows.</source>
+      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker’s own site, then restart Windows.</source>
       <translation>SoundCurrent memerlukan driver audio virtual pihak ketiga untuk mengarahkan pemutaran Anda dan tidak memasangnya sendiri. Pasang driver dari situs resmi pembuatnya, lalu mulai ulang Windows.</translation>
     </message>
     <message>

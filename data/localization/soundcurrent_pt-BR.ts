@@ -3208,7 +3208,7 @@ Deseja excluí-lo mesmo assim?</translation>
       <translation>O SoundCurrent Audio encaminha a reprodução pelo aplicativo. Escolha suas caixas de som ou fones de ouvido físicos no aplicativo. Os respectivos drivers de hardware são preservados.</translation>
     </message>
     <message>
-      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker's own site, then restart Windows.</source>
+      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker’s own site, then restart Windows.</source>
       <translation>O SoundCurrent precisa de um driver de áudio virtual de terceiros para encaminhar a sua reprodução e não instala nenhum. Instale um driver pelo site do fabricante e reinicie o Windows.</translation>
     </message>
     <message>

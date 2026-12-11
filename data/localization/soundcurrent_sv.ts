@@ -3208,7 +3208,7 @@ Vill du ta bort den ändå?</translation>
       <translation>SoundCurrent Audio leder uppspelningen genom appen. Välj dina fysiska högtalare eller hörlurar i appen. Deras hårdvarudrivrutiner bevaras.</translation>
     </message>
     <message>
-      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker's own site, then restart Windows.</source>
+      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker’s own site, then restart Windows.</source>
       <translation>SoundCurrent behöver en virtuell ljuddrivrutin från tredje part för att styra din uppspelning och installerar ingen själv. Installera en drivrutin från tillverkarens egen webbplats och starta sedan om Windows.</translation>
     </message>
     <message>

@@ -3208,7 +3208,7 @@ Do you want to delete it anyway?</source>
       <translation>SoundCurrent Audio 會透過此應用程式傳送播放的音訊。請在應用程式內選擇實際的喇叭或耳機。它們的硬體驅動程式會被保留。</translation>
     </message>
     <message>
-      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker's own site, then restart Windows.</source>
+      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker’s own site, then restart Windows.</source>
       <translation>SoundCurrent 需要第三方虛擬音訊驅動程式來路由播放，且本身不會安裝。請從其製造商的官方網站安裝驅動程式，然後重新啟動 Windows。</translation>
     </message>
     <message>

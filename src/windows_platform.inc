@@ -63,7 +63,7 @@ QString standardCable(bool capture) {
         if (name.startsWith(capture ? "CABLE Output (" : "CABLE Input (", Qt::CaseInsensitive))
             return QString::fromStdWString(d.id);
     }
-    throw std::runtime_error(SC_TR("SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker's own site, then restart Windows.").toStdString());
+    throw std::runtime_error(SC_TR("SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker’s own site, then restart Windows.").toStdString());
 }
 QString defaultSink() {
     const auto id = QString::fromStdWString(soundcurrent::windowsDefaultOutputId());

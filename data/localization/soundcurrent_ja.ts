@@ -3208,7 +3208,7 @@ Do you want to delete it anyway?</source>
       <translation>SoundCurrent Audio は再生音声をアプリ経由で送ります。アプリ内で実際のスピーカーまたはヘッドホンを選択してください。それらのハードウェアドライバーは保持されます。</translation>
     </message>
     <message>
-      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker's own site, then restart Windows.</source>
+      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker’s own site, then restart Windows.</source>
       <translation>SoundCurrent は再生を中継するためにサードパーティ製の仮想オーディオドライバーを必要とし、ドライバーのインストールは行いません。ドライバーの提供元の公式サイトからインストールし、Windows を再起動してください。</translation>
     </message>
     <message>
