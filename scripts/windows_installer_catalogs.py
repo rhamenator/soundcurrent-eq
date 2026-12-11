@@ -22,7 +22,7 @@ SOURCES = {
     'SCNativeSetupProgress': 'Setting up the shared %1 driver...',
     'SCQuitBeforeUninstall': 'Quit %1 before uninstalling it.',
     'SCQuitBeforeUpdate': 'Quit %1 before updating. Closing the window keeps it running. No uninstall is needed.',
-    'SCCableRouting': 'VB-CABLE routes playback through the app. Choose speakers inside SoundCurrent. VB-CABLE is VB-Audio donationware: https://vb-cable.com — donations are welcome.',
+    'SCCableRouting': "SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker's own site, then restart Windows.",
     'SCCableSharedNotice': 'Quit any running equalizer before driver setup. When removing the last SoundCurrent app, its uninstaller offers VB-CABLE removal. Other software may also need the cable. Extra A/B cables are not bundled.',
     'SCCableSignedInstaller': 'Setup opens VB-Audio’s signed installer. Click Install Driver, then restart Windows before using the equalizer or VB-CABLE settings.',
     'SCCableRepair': 'VB-CABLE has a driver record but no usable audio endpoints. Setup offers repair: remove the driver, restart, reinstall, and restart again.',

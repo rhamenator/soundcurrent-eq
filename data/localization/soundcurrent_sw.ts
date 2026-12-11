@@ -1651,10 +1651,6 @@ Unataka kuifuta hata hivyo?</translation>
       <translation>Sakinisha au sasisha kiendeshi cha SoundCurrent Audio kinachoshirikiwa</translation>
     </message>
     <message>
-      <source>Install the Windows audio route using Audio driver setup, then reopen the app.</source>
-      <translation>Sakinisha njia ya sauti ya Windows kupitia usanidi wa kiendeshi cha sauti, kisha ufungue programu tena.</translation>
-    </message>
-    <message>
       <source>Install update</source>
       <translation>Sakinisha sasisho</translation>
     </message>
@@ -2183,6 +2179,10 @@ Unataka kuifuta hata hivyo?</translation>
       <translation>Hapana</translation>
     </message>
     <message>
+      <source>No audio route found</source>
+      <translation>Njia ya sauti haijapatikana</translation>
+    </message>
+    <message>
       <source>No imported equipment correction selected.</source>
       <translation>Hakuna usahihishaji wa kifaa ulioingizwa uliochaguliwa.</translation>
     </message>
@@ -2387,10 +2387,6 @@ Unataka kuifuta hata hivyo?</translation>
       <source>Paste</source>
       <translation>Bandika</translation>
       <extracomment>Qt text-editing context-menu action; operates on text selection and clipboard, not files or audio processing.</extracomment>
-    </message>
-    <message>
-      <source>Pause processing and open audio setup. The app stays open and reports the result. Restart Windows after installing the driver.</source>
-      <translation>Sitisha uchakataji kwa muda na ufungue usanidi wa sauti. Programu hubaki wazi na kuripoti matokeo. Anzisha Windows upya baada ya kusakinisha kiendeshi.</translation>
     </message>
     <message>
       <source>Peak ceiling</source>
@@ -3210,6 +3206,10 @@ Unataka kuifuta hata hivyo?</translation>
     <message>
       <source>SoundCurrent Audio routes playback through the app. Choose your physical speakers or headphones inside the app. Their hardware drivers are preserved.</source>
       <translation>SoundCurrent Audio huelekeza sauti inayochezwa kupitia programu. Chagua spika au vipokea sauti vyako halisi ndani ya programu. Viendeshi vya vifaa hivyo huhifadhiwa.</translation>
+    </message>
+    <message>
+      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker's own site, then restart Windows.</source>
+      <translation>SoundCurrent inahitaji kiendeshi cha sauti pepe cha mtu wa tatu ili kuelekeza uchezaji wako, na haisakinishi kiendeshi chochote. Sakinisha kiendeshi kutoka tovuti ya mtengenezaji wake, kisha anzisha upya Windows.</translation>
     </message>
     <message>
       <source>SoundCurrent sweep or tone measurement; relative to median; microphone EQ bypassed. Playback EQ may be included.</source>

@@ -1651,10 +1651,6 @@ Do you want to delete it anyway?</source>
       <translation>安装或更新共享的 SoundCurrent Audio 驱动程序</translation>
     </message>
     <message>
-      <source>Install the Windows audio route using Audio driver setup, then reopen the app.</source>
-      <translation>请通过音频驱动设置安装 Windows 音频路径，然后重新打开应用。</translation>
-    </message>
-    <message>
       <source>Install update</source>
       <translation>安装更新</translation>
     </message>
@@ -2183,6 +2179,10 @@ Do you want to delete it anyway?</source>
       <translation>否</translation>
     </message>
     <message>
+      <source>No audio route found</source>
+      <translation>未找到音频路由</translation>
+    </message>
+    <message>
       <source>No imported equipment correction selected.</source>
       <translation>未选择导入的设备校正。</translation>
     </message>
@@ -2387,10 +2387,6 @@ Do you want to delete it anyway?</source>
       <source>Paste</source>
       <translation>粘贴</translation>
       <extracomment>Qt text-editing context-menu action; operates on text selection and clipboard, not files or audio processing.</extracomment>
-    </message>
-    <message>
-      <source>Pause processing and open audio setup. The app stays open and reports the result. Restart Windows after installing the driver.</source>
-      <translation>暂停处理并打开音频设置。应用保持打开并报告结果。安装驱动后请重启 Windows。</translation>
     </message>
     <message>
       <source>Peak ceiling</source>
@@ -3210,6 +3206,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>SoundCurrent Audio routes playback through the app. Choose your physical speakers or headphones inside the app. Their hardware drivers are preserved.</source>
       <translation>SoundCurrent Audio 将播放的音频经由此应用传送。请在应用内选择实际的扬声器或耳机。它们的硬件驱动程序会被保留。</translation>
+    </message>
+    <message>
+      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker's own site, then restart Windows.</source>
+      <translation>SoundCurrent 需要第三方虚拟音频驱动程序来路由播放，且自身不会安装。请从其制造商的官方网站安装驱动程序，然后重启 Windows。</translation>
     </message>
     <message>
       <source>SoundCurrent sweep or tone measurement; relative to median; microphone EQ bypassed. Playback EQ may be included.</source>

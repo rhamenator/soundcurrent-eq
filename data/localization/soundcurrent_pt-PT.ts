@@ -1651,10 +1651,6 @@ Pretende eliminá-lo mesmo assim?</translation>
       <translation>Instalar ou atualizar o controlador partilhado SoundCurrent Audio</translation>
     </message>
     <message>
-      <source>Install the Windows audio route using Audio driver setup, then reopen the app.</source>
-      <translation>Instale o encaminhamento de áudio do Windows através da configuração do controlador de áudio e reabra a aplicação.</translation>
-    </message>
-    <message>
       <source>Install update</source>
       <translation>Instalar atualização</translation>
     </message>
@@ -2183,6 +2179,10 @@ Pretende eliminá-lo mesmo assim?</translation>
       <translation>Não</translation>
     </message>
     <message>
+      <source>No audio route found</source>
+      <translation>Nenhuma rota de áudio encontrada</translation>
+    </message>
+    <message>
       <source>No imported equipment correction selected.</source>
       <translation>Nenhuma correção de equipamento importada selecionada.</translation>
     </message>
@@ -2387,10 +2387,6 @@ Pretende eliminá-lo mesmo assim?</translation>
       <source>Paste</source>
       <translation>Colar</translation>
       <extracomment>Qt text-editing context-menu action; operates on text selection and clipboard, not files or audio processing.</extracomment>
-    </message>
-    <message>
-      <source>Pause processing and open audio setup. The app stays open and reports the result. Restart Windows after installing the driver.</source>
-      <translation>Pausar o processamento e abrir a configuração de áudio. A aplicação permanece aberta e apresenta o resultado. Reinicie o Windows após instalar o controlador.</translation>
     </message>
     <message>
       <source>Peak ceiling</source>
@@ -3210,6 +3206,10 @@ Pretende eliminá-lo mesmo assim?</translation>
     <message>
       <source>SoundCurrent Audio routes playback through the app. Choose your physical speakers or headphones inside the app. Their hardware drivers are preserved.</source>
       <translation>O SoundCurrent Audio encaminha a reprodução através da aplicação. Escolha as suas colunas ou auscultadores físicos na aplicação. Os respetivos controladores de hardware são mantidos.</translation>
+    </message>
+    <message>
+      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker's own site, then restart Windows.</source>
+      <translation>O SoundCurrent precisa de um controlador de áudio virtual de terceiros para encaminhar a sua reprodução e não instala nenhum. Instale um controlador a partir do site do respetivo fabricante e reinicie o Windows.</translation>
     </message>
     <message>
       <source>SoundCurrent sweep or tone measurement; relative to median; microphone EQ bypassed. Playback EQ may be included.</source>

@@ -1651,10 +1651,6 @@ Vil du slette den likevel?</translation>
       <translation>Installer eller oppdater den delte SoundCurrent Audio-driveren</translation>
     </message>
     <message>
-      <source>Install the Windows audio route using Audio driver setup, then reopen the app.</source>
-      <translation>Installer Windows-lydruten via oppsettet av lyddriveren, og åpne deretter appen på nytt.</translation>
-    </message>
-    <message>
       <source>Install update</source>
       <translation>Installer oppdatering</translation>
     </message>
@@ -2183,6 +2179,10 @@ Vil du slette den likevel?</translation>
       <translation>Nei</translation>
     </message>
     <message>
+      <source>No audio route found</source>
+      <translation>Ingen lydrute funnet</translation>
+    </message>
+    <message>
       <source>No imported equipment correction selected.</source>
       <translation>Ingen importert utstyrskorreksjon er valgt.</translation>
     </message>
@@ -2387,10 +2387,6 @@ Vil du slette den likevel?</translation>
       <source>Paste</source>
       <translation>Lim inn</translation>
       <extracomment>Qt text-editing context-menu action; operates on text selection and clipboard, not files or audio processing.</extracomment>
-    </message>
-    <message>
-      <source>Pause processing and open audio setup. The app stays open and reports the result. Restart Windows after installing the driver.</source>
-      <translation>Sett behandlingen på pause og åpne lydoppsettet. Appen forblir åpen og viser resultatet. Start Windows på nytt etter at driveren er installert.</translation>
     </message>
     <message>
       <source>Peak ceiling</source>
@@ -3210,6 +3206,10 @@ Vil du slette den likevel?</translation>
     <message>
       <source>SoundCurrent Audio routes playback through the app. Choose your physical speakers or headphones inside the app. Their hardware drivers are preserved.</source>
       <translation>SoundCurrent Audio sender avspillingen gjennom appen. Velg de fysiske høyttalerne eller hodetelefonene dine i appen. Maskinvaredriverne deres beholdes.</translation>
+    </message>
+    <message>
+      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker's own site, then restart Windows.</source>
+      <translation>SoundCurrent trenger en virtuell lyddriver fra tredjepart for å styre avspillingen din, og installerer ingen selv. Installer en driver fra produsentens eget nettsted, og start deretter Windows på nytt.</translation>
     </message>
     <message>
       <source>SoundCurrent sweep or tone measurement; relative to median; microphone EQ bypassed. Playback EQ may be included.</source>

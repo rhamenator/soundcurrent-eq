@@ -1651,10 +1651,6 @@ Do you want to delete it anyway?</source>
       <translation>共有の SoundCurrent Audio ドライバーをインストールまたは更新</translation>
     </message>
     <message>
-      <source>Install the Windows audio route using Audio driver setup, then reopen the app.</source>
-      <translation>オーディオドライバーのセットアップから Windows の音声経路をインストールし、アプリを開き直してください。</translation>
-    </message>
-    <message>
       <source>Install update</source>
       <translation>更新をインストール</translation>
     </message>
@@ -2183,6 +2179,10 @@ Do you want to delete it anyway?</source>
       <translation>いいえ</translation>
     </message>
     <message>
+      <source>No audio route found</source>
+      <translation>オーディオルートが見つかりません</translation>
+    </message>
+    <message>
       <source>No imported equipment correction selected.</source>
       <translation>インポートした機器補正が選択されていません。</translation>
     </message>
@@ -2387,10 +2387,6 @@ Do you want to delete it anyway?</source>
       <source>Paste</source>
       <translation>貼り付け</translation>
       <extracomment>Qt text-editing context-menu action; operates on text selection and clipboard, not files or audio processing.</extracomment>
-    </message>
-    <message>
-      <source>Pause processing and open audio setup. The app stays open and reports the result. Restart Windows after installing the driver.</source>
-      <translation>処理を一時停止してオーディオ設定を開きます。アプリは開いたまま、結果を表示します。ドライバーをインストールした後は Windows を再起動してください。</translation>
     </message>
     <message>
       <source>Peak ceiling</source>
@@ -3210,6 +3206,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>SoundCurrent Audio routes playback through the app. Choose your physical speakers or headphones inside the app. Their hardware drivers are preserved.</source>
       <translation>SoundCurrent Audio は再生音声をアプリ経由で送ります。アプリ内で実際のスピーカーまたはヘッドホンを選択してください。それらのハードウェアドライバーは保持されます。</translation>
+    </message>
+    <message>
+      <source>SoundCurrent needs a third-party virtual-audio driver to route your playback, and it does not install one. Install a driver from its maker's own site, then restart Windows.</source>
+      <translation>SoundCurrent は再生を中継するためにサードパーティ製の仮想オーディオドライバーを必要とし、ドライバーのインストールは行いません。ドライバーの提供元の公式サイトからインストールし、Windows を再起動してください。</translation>
     </message>
     <message>
       <source>SoundCurrent sweep or tone measurement; relative to median; microphone EQ bypassed. Playback EQ may be included.</source>
