@@ -754,7 +754,7 @@ int main(int argc,char **argv){
     require(expected.contains(QStringLiteral("0xAbCd1234")),"HRESULT changed during translation");
    }
    require(audioErrorText(QString::fromUtf8("Driver diagnostic 0x80070005 / Ω"))==QString::fromUtf8("Driver diagnostic 0x80070005 / Ω"),"Unknown backend detail changed");
-   for(const char *source:{"Selected speakers are disconnected","Audio bridge did not start","Install the Windows audio route using Audio driver setup, then reopen the app."}) {
+   for(const char *source:{"Selected speakers are disconnected","Audio bridge did not start","SoundCurrent needs a virtual audio endpoint to route your playback, and it does not install one. Install a virtual-audio driver from the website of its maker, then restart Windows."}) {
     const auto translated=text(source);
     require(!translated.isEmpty()&&translated!=QString::fromUtf8(source),"Windows adapter message fell back to English in a populated locale");
     try {throw std::runtime_error(translated.toStdString());}

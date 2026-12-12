@@ -1651,10 +1651,6 @@ Czy na pewno chcesz go usunąć?</translation>
       <translation>Zainstaluj lub zaktualizuj współdzielony sterownik SoundCurrent Audio</translation>
     </message>
     <message>
-      <source>Install the Windows audio route using Audio driver setup, then reopen the app.</source>
-      <translation>Zainstaluj tor audio systemu Windows za pomocą konfiguracji sterownika audio, a następnie ponownie otwórz aplikację.</translation>
-    </message>
-    <message>
       <source>Install update</source>
       <translation>Zainstaluj aktualizację</translation>
     </message>
@@ -2183,6 +2179,10 @@ Czy na pewno chcesz go usunąć?</translation>
       <translation>Nie</translation>
     </message>
     <message>
+      <source>No audio route found</source>
+      <translation>Nie znaleziono trasy audio</translation>
+    </message>
+    <message>
       <source>No imported equipment correction selected.</source>
       <translation>Nie wybrano zaimportowanej korekcji sprzętu.</translation>
     </message>
@@ -2387,10 +2387,6 @@ Czy na pewno chcesz go usunąć?</translation>
       <source>Paste</source>
       <translation>Wklej</translation>
       <extracomment>Qt text-editing context-menu action; operates on text selection and clipboard, not files or audio processing.</extracomment>
-    </message>
-    <message>
-      <source>Pause processing and open audio setup. The app stays open and reports the result. Restart Windows after installing the driver.</source>
-      <translation>Wstrzymaj przetwarzanie i otwórz konfigurację audio. Aplikacja pozostaje otwarta i informuje o wyniku. Uruchom ponownie Windows po zainstalowaniu sterownika.</translation>
     </message>
     <message>
       <source>Peak ceiling</source>
@@ -3210,6 +3206,10 @@ Czy na pewno chcesz go usunąć?</translation>
     <message>
       <source>SoundCurrent Audio routes playback through the app. Choose your physical speakers or headphones inside the app. Their hardware drivers are preserved.</source>
       <translation>SoundCurrent Audio kieruje odtwarzany dźwięk przez aplikację. Wybierz fizyczne głośniki lub słuchawki w aplikacji. Ich sterowniki sprzętowe zostają zachowane.</translation>
+    </message>
+    <message>
+      <source>SoundCurrent needs a virtual audio endpoint to route your playback, and it does not install one. Install a virtual-audio driver from the website of its maker, then restart Windows.</source>
+      <translation>SoundCurrent potrzebuje wirtualnego punktu końcowego audio do kierowania odtwarzania i żadnego nie instaluje. Zainstaluj wirtualny sterownik audio ze strony jego producenta, a następnie uruchom ponownie system Windows.</translation>
     </message>
     <message>
       <source>SoundCurrent sweep or tone measurement; relative to median; microphone EQ bypassed. Playback EQ may be included.</source>

@@ -1651,10 +1651,6 @@ Mindenképp törölni szeretné?</translation>
       <translation>A megosztott SoundCurrent Audio illesztőprogram telepítése vagy frissítése</translation>
     </message>
     <message>
-      <source>Install the Windows audio route using Audio driver setup, then reopen the app.</source>
-      <translation>Telepítse a Windows hangútját a hangillesztőprogram beállításával, majd nyissa meg újra az alkalmazást.</translation>
-    </message>
-    <message>
       <source>Install update</source>
       <translation>Frissítés telepítése</translation>
     </message>
@@ -2183,6 +2179,10 @@ Mindenképp törölni szeretné?</translation>
       <translation>Nem</translation>
     </message>
     <message>
+      <source>No audio route found</source>
+      <translation>Nem található hangútvonal</translation>
+    </message>
+    <message>
       <source>No imported equipment correction selected.</source>
       <translation>Nincs kiválasztott importált eszközkorrekció.</translation>
     </message>
@@ -2387,10 +2387,6 @@ Mindenképp törölni szeretné?</translation>
       <source>Paste</source>
       <translation>Beillesztés</translation>
       <extracomment>Qt text-editing context-menu action; operates on text selection and clipboard, not files or audio processing.</extracomment>
-    </message>
-    <message>
-      <source>Pause processing and open audio setup. The app stays open and reports the result. Restart Windows after installing the driver.</source>
-      <translation>A feldolgozás szüneteltetése és a hangbeállítás megnyitása. Az alkalmazás nyitva marad és jelzi az eredményt. Az illesztőprogram telepítése után indítsa újra a Windowst.</translation>
     </message>
     <message>
       <source>Peak ceiling</source>
@@ -3210,6 +3206,10 @@ Mindenképp törölni szeretné?</translation>
     <message>
       <source>SoundCurrent Audio routes playback through the app. Choose your physical speakers or headphones inside the app. Their hardware drivers are preserved.</source>
       <translation>A SoundCurrent Audio az alkalmazáson keresztül irányítja a lejátszást. Válassza ki a fizikai hangszóróit vagy fejhallgatóját az alkalmazásban. A hardveres illesztőprogramjaik megmaradnak.</translation>
+    </message>
+    <message>
+      <source>SoundCurrent needs a virtual audio endpoint to route your playback, and it does not install one. Install a virtual-audio driver from the website of its maker, then restart Windows.</source>
+      <translation>A SoundCurrentnek virtuális hangvégpontra van szüksége a lejátszás átirányításához, és nem telepít ilyet. Telepítsen virtuális hangillesztőprogramot a gyártó webhelyéről, majd indítsa újra a Windowst.</translation>
     </message>
     <message>
       <source>SoundCurrent sweep or tone measurement; relative to median; microphone EQ bypassed. Playback EQ may be included.</source>

@@ -1651,10 +1651,6 @@ Apakah Anda tetap ingin menghapusnya?</translation>
       <translation>Instal atau perbarui driver SoundCurrent Audio bersama</translation>
     </message>
     <message>
-      <source>Install the Windows audio route using Audio driver setup, then reopen the app.</source>
-      <translation>Instal rute audio Windows melalui pengaturan driver audio, lalu buka kembali aplikasi.</translation>
-    </message>
-    <message>
       <source>Install update</source>
       <translation>Instal pembaruan</translation>
     </message>
@@ -2183,6 +2179,10 @@ Apakah Anda tetap ingin menghapusnya?</translation>
       <translation>Tidak</translation>
     </message>
     <message>
+      <source>No audio route found</source>
+      <translation>Rute audio tidak ditemukan</translation>
+    </message>
+    <message>
       <source>No imported equipment correction selected.</source>
       <translation>Tidak ada koreksi peralatan yang diimpor dipilih.</translation>
     </message>
@@ -2387,10 +2387,6 @@ Apakah Anda tetap ingin menghapusnya?</translation>
       <source>Paste</source>
       <translation>Tempel</translation>
       <extracomment>Qt text-editing context-menu action; operates on text selection and clipboard, not files or audio processing.</extracomment>
-    </message>
-    <message>
-      <source>Pause processing and open audio setup. The app stays open and reports the result. Restart Windows after installing the driver.</source>
-      <translation>Jeda pemrosesan dan buka penyiapan audio. Aplikasi tetap terbuka dan melaporkan hasilnya. Mulai ulang Windows setelah menginstal driver.</translation>
     </message>
     <message>
       <source>Peak ceiling</source>
@@ -3210,6 +3206,10 @@ Apakah Anda tetap ingin menghapusnya?</translation>
     <message>
       <source>SoundCurrent Audio routes playback through the app. Choose your physical speakers or headphones inside the app. Their hardware drivers are preserved.</source>
       <translation>SoundCurrent Audio mengarahkan pemutaran melalui aplikasi. Pilih speaker atau headphone fisik Anda di dalam aplikasi. Driver perangkat kerasnya dipertahankan.</translation>
+    </message>
+    <message>
+      <source>SoundCurrent needs a virtual audio endpoint to route your playback, and it does not install one. Install a virtual-audio driver from the website of its maker, then restart Windows.</source>
+      <translation>SoundCurrent memerlukan titik akhir audio virtual untuk mengarahkan pemutaran Anda dan tidak memasangnya sendiri. Pasang driver audio virtual dari situs web pembuatnya, lalu mulai ulang Windows.</translation>
     </message>
     <message>
       <source>SoundCurrent sweep or tone measurement; relative to median; microphone EQ bypassed. Playback EQ may be included.</source>

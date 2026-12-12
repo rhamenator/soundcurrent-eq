@@ -1651,10 +1651,6 @@ Wilt u het toch verwijderen?</translation>
       <translation>Het gedeelde SoundCurrent Audio-stuurprogramma installeren of bijwerken</translation>
     </message>
     <message>
-      <source>Install the Windows audio route using Audio driver setup, then reopen the app.</source>
-      <translation>Installeer de Windows-audioroute via de installatie van het audiostuurprogramma en open de app opnieuw.</translation>
-    </message>
-    <message>
       <source>Install update</source>
       <translation>Update installeren</translation>
     </message>
@@ -2183,6 +2179,10 @@ Wilt u het toch verwijderen?</translation>
       <translation>Nee</translation>
     </message>
     <message>
+      <source>No audio route found</source>
+      <translation>Geen audioroute gevonden</translation>
+    </message>
+    <message>
       <source>No imported equipment correction selected.</source>
       <translation>Geen geïmporteerde apparatuurcorrectie geselecteerd.</translation>
     </message>
@@ -2387,10 +2387,6 @@ Wilt u het toch verwijderen?</translation>
       <source>Paste</source>
       <translation>Plakken</translation>
       <extracomment>Qt text-editing context-menu action; operates on text selection and clipboard, not files or audio processing.</extracomment>
-    </message>
-    <message>
-      <source>Pause processing and open audio setup. The app stays open and reports the result. Restart Windows after installing the driver.</source>
-      <translation>Pauzeer verwerking en open de audio-instellingen. De app blijft geopend en meldt het resultaat. Start Windows opnieuw na het installeren van de driver.</translation>
     </message>
     <message>
       <source>Peak ceiling</source>
@@ -3210,6 +3206,10 @@ Wilt u het toch verwijderen?</translation>
     <message>
       <source>SoundCurrent Audio routes playback through the app. Choose your physical speakers or headphones inside the app. Their hardware drivers are preserved.</source>
       <translation>SoundCurrent Audio leidt de weergave door de app. Kies uw fysieke luidsprekers of hoofdtelefoon in de app. De bijbehorende hardwarestuurprogramma’s blijven behouden.</translation>
+    </message>
+    <message>
+      <source>SoundCurrent needs a virtual audio endpoint to route your playback, and it does not install one. Install a virtual-audio driver from the website of its maker, then restart Windows.</source>
+      <translation>SoundCurrent heeft een virtueel audio-eindpunt nodig om uw weergave om te leiden en installeert er zelf geen. Installeer een virtuele audiodriver van de website van de maker en start Windows daarna opnieuw op.</translation>
     </message>
     <message>
       <source>SoundCurrent sweep or tone measurement; relative to median; microphone EQ bypassed. Playback EQ may be included.</source>

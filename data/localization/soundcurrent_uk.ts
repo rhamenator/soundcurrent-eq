@@ -1651,10 +1651,6 @@ Do you want to delete it anyway?</source>
       <translation>Установити або оновити спільний драйвер SoundCurrent Audio</translation>
     </message>
     <message>
-      <source>Install the Windows audio route using Audio driver setup, then reopen the app.</source>
-      <translation>Установіть аудіомаршрут Windows через налаштування аудіодрайвера, а потім знову відкрийте застосунок.</translation>
-    </message>
-    <message>
       <source>Install update</source>
       <translation>Установити оновлення</translation>
     </message>
@@ -2183,6 +2179,10 @@ Do you want to delete it anyway?</source>
       <translation>Ні</translation>
     </message>
     <message>
+      <source>No audio route found</source>
+      <translation>Аудіомаршрут не знайдено</translation>
+    </message>
+    <message>
       <source>No imported equipment correction selected.</source>
       <translation>Імпортовану корекцію обладнання не вибрано.</translation>
     </message>
@@ -2387,10 +2387,6 @@ Do you want to delete it anyway?</source>
       <source>Paste</source>
       <translation>Вставити</translation>
       <extracomment>Qt text-editing context-menu action; operates on text selection and clipboard, not files or audio processing.</extracomment>
-    </message>
-    <message>
-      <source>Pause processing and open audio setup. The app stays open and reports the result. Restart Windows after installing the driver.</source>
-      <translation>Призупинити обробку та відкрити налаштування аудіо. Програма залишається відкритою та повідомляє результат. Перезапустіть Windows після встановлення драйвера.</translation>
     </message>
     <message>
       <source>Peak ceiling</source>
@@ -3210,6 +3206,10 @@ Do you want to delete it anyway?</source>
     <message>
       <source>SoundCurrent Audio routes playback through the app. Choose your physical speakers or headphones inside the app. Their hardware drivers are preserved.</source>
       <translation>SoundCurrent Audio спрямовує відтворення через програму. Виберіть у програмі свої фізичні динаміки або навушники. Їхні апаратні драйвери зберігаються.</translation>
+    </message>
+    <message>
+      <source>SoundCurrent needs a virtual audio endpoint to route your playback, and it does not install one. Install a virtual-audio driver from the website of its maker, then restart Windows.</source>
+      <translation>SoundCurrent потрібна віртуальна аудіоточка для перенаправлення відтворення, і він її не встановлює. Установіть віртуальний аудіодрайвер із сайту його виробника, а потім перезавантажте Windows.</translation>
     </message>
     <message>
       <source>SoundCurrent sweep or tone measurement; relative to median; microphone EQ bypassed. Playback EQ may be included.</source>

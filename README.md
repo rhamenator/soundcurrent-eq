@@ -1,4 +1,4 @@
-> **Interim Windows route:** the current Windows release uses VB-CABLE, with an in-app control-panel button and a cable removal option in the last-app uninstaller. Our native driver is preserved for later signing. See [interim setup](docs/windows-cable-interim.md) and [native bookmark](docs/windows-native-driver-bookmark.md).
+> **Windows route:** SoundCurrent needs a third-party virtual-audio driver and does not install one. For people who already use VB-CABLE, the app can open its control panel and the last-app uninstaller offers its removal. Our native driver is preserved for later signing. See [interim setup](docs/windows-cable-interim.md) and [native bookmark](docs/windows-native-driver-bookmark.md).
 
 # SoundCurrent EQ
 
@@ -19,7 +19,7 @@ See [release qualification and remaining gaps](docs/release-readiness.md).
 
 ## Easy Linux installer
 
-[Download the Linux installer](https://github.com/rhamenator/soundcurrent-eq/releases/download/v1.3.17/SoundCurrent-EQ-Linux-Installer.run). Save it, then run:
+[Download the Linux installer](https://github.com/rhamenator/soundcurrent-eq/releases/download/v1.3.18/SoundCurrent-EQ-Linux-Installer.run). Save it, then run:
 
 ```bash
 bash ~/Downloads/SoundCurrent-EQ-Linux-Installer.run
@@ -27,7 +27,7 @@ bash ~/Downloads/SoundCurrent-EQ-Linux-Installer.run
 
 It identifies your distribution, verifies the selected package against a pinned SHA-256, and installs or updates through APT or DNF with administrator approval. Presets and profiles are retained; an application-menu icon is included. Use Quit before updating. GTK/KDE confirmation dialogs are used when Zenity or KDialog is available.
 
-The installer installs EQ 1.3.17, including the current profile library and editor. It supports Debian/Ubuntu derivatives with compatible Qt 6.4+ and glibc, Fedora 44+, and RHEL 10-compatible systems including Rocky/AlmaLinux 10. Dependency availability still depends on enabled distribution repositories. Unsupported distributions or architectures are reported; Arch and openSUSE packages are not provided yet. Use `--dry-run` to see its selection, or `--download-only` to save a verified package.
+The installer installs EQ 1.3.18, including the current profile library and editor. It supports Debian/Ubuntu derivatives with compatible Qt 6.4+ and glibc, Fedora 44+, and RHEL 10-compatible systems including Rocky/AlmaLinux 10. Dependency availability still depends on enabled distribution repositories. Unsupported distributions or architectures are reported; Arch and openSUSE packages are not provided yet. Use `--dry-run` to see its selection, or `--download-only` to save a verified package.
 
 
 For an offline installation, download the matching DEB or RPM from the same release and run:
@@ -40,12 +40,12 @@ The local package must match the same pinned SHA-256 as the online package. Depe
 
 To uninstall, Quit the app and remove its package with `sudo apt remove soundcurrent-eq` or `sudo dnf remove soundcurrent-eq`. Your personal presets and profiles are retained for reinstallation.
 
-## Download for Windows — 1.3.17
+## Download for Windows — 1.3.18
 
-- [Windows x64 installer](https://github.com/rhamenator/soundcurrent-eq/releases/download/v1.3.17/SoundCurrent-EQ-1.3.17-windows-x64-setup.exe)
-- [Release notes, checksums and corresponding source](https://github.com/rhamenator/soundcurrent-eq/releases/tag/v1.3.17)
+- [Windows x64 installer](https://github.com/rhamenator/soundcurrent-eq/releases/download/v1.3.18/SoundCurrent-EQ-1.3.18-windows-x64-setup.exe)
+- [Release notes, checksums and corresponding source](https://github.com/rhamenator/soundcurrent-eq/releases/tag/v1.3.18)
 
-This Windows release uses the signed VB-CABLE route. The SoundCurrent app/installer remain unsigned; Windows security policies may warn or block them. Quit the running app before updating. Our native-driver code remains preserved for later signing.
+This Windows release needs a third-party virtual-audio driver; setup does not install one. The SoundCurrent app/installer remain unsigned; Windows security policies may warn or block them. Quit the running app before updating. Our native-driver code remains preserved for later signing.
 
 ## Manually remove or reinstall VB-CABLE on Windows
 
@@ -61,13 +61,13 @@ If setup says the cable is installed but Windows has no usable cable devices, or
 If the devices are still missing after both restarts, save the vendor setup error and contact [VB-Audio support](https://vb-audio.com/Cable/) rather than repeatedly reinstalling SoundCurrent. The standard cable and optional A/B cables are separate installations. Avoid manually deleting driver files or unrelated audio devices.
 
 
-## Linux packages — 1.3.17
+## Linux packages — 1.3.18
 
-[Release notes and all downloads](https://github.com/rhamenator/soundcurrent-eq/releases/tag/v1.3.17)
+[Release notes and all downloads](https://github.com/rhamenator/soundcurrent-eq/releases/tag/v1.3.18)
 
-- [Ubuntu / Debian package (64-bit)](https://github.com/rhamenator/soundcurrent-eq/releases/download/v1.3.17/soundcurrent-eq_1.3.17_amd64.deb)
-- [Fedora 44 RPM](https://github.com/rhamenator/soundcurrent-eq/releases/download/v1.3.17/soundcurrent-eq-1.3.17-1.fc44.x86_64.rpm)
-- [RHEL 10 compatible RPM](https://github.com/rhamenator/soundcurrent-eq/releases/download/v1.3.17/soundcurrent-eq-1.3.17-1.el10.x86_64.rpm)
+- [Ubuntu / Debian package (64-bit)](https://github.com/rhamenator/soundcurrent-eq/releases/download/v1.3.18/soundcurrent-eq_1.3.18_amd64.deb)
+- [Fedora 44 RPM](https://github.com/rhamenator/soundcurrent-eq/releases/download/v1.3.18/soundcurrent-eq-1.3.18-1.fc44.x86_64.rpm)
+- [RHEL 10 compatible RPM](https://github.com/rhamenator/soundcurrent-eq/releases/download/v1.3.18/soundcurrent-eq-1.3.18-1.el10.x86_64.rpm)
 
 These are testing previews. Use the explicit preview links above.
 
@@ -128,11 +128,11 @@ it and restores the normal output. Linux uses PipeWire filters; Windows uses the
 
 ## Install
 
-Download the package for your system from the [current 1.3.17 release](https://github.com/rhamenator/soundcurrent-eq/releases/tag/v1.3.17).
+Download the package for your system from the [current 1.3.18 release](https://github.com/rhamenator/soundcurrent-eq/releases/tag/v1.3.18).
 
 ### Windows 10 and 11 (64-bit)
 
-Download the [1.3.17 release](https://github.com/rhamenator/soundcurrent-eq/releases/tag/v1.3.17)
+Download the [1.3.18 release](https://github.com/rhamenator/soundcurrent-eq/releases/tag/v1.3.18)
 for the current Windows installer and matching Ubuntu, Fedora and RHEL-compatible packages.
 The Windows build uses the same interface and controls as
 Linux. The installer bundles Qt and the C++ runtime; users do not need to
@@ -140,19 +140,17 @@ install a development environment.
 
 The Windows installer installs the app for your user and adds shortcuts to
 the Start menu and desktop. The first Windows
-release uses WASAPI shared audio and the signed [VB-CABLE virtual audio driver](https://vb-audio.com/Cable/)
-to route system playback through the equalizer. Setup includes the unmodified
-standard driver package and offers to install it if it is missing. The driver
-step requires administrator approval; the equalizer itself runs as your user.
+release uses WASAPI shared audio. To route system playback through the
+equalizer it needs a third-party virtual-audio driver. SoundCurrent does not
+install one, and the app tells you at start-up if none is found.
 
-1. Run `SoundCurrent-EQ-<version>-windows-x64-setup.exe`. Leave **Install the
-   standard VB-CABLE driver** checked if the driver is missing. Approve
-   Windows' administrator prompt, then click **Install Driver** in VB-Audio's
-   setup. An existing standard VB-CABLE installation is detected and skipped.
-2. Restart Windows after installing the driver. If you skipped or cancelled
-   that step, retry using **Audio driver setup** in the SoundCurrent EQ Start
-   menu folder or **Audio driver setup** in the app. Silent app installations
-   do not install or elevate the driver.
+1. Install a virtual-audio driver from its maker's own site and restart
+   Windows. Then run `SoundCurrent-EQ-<version>-windows-x64-setup.exe`. Setup
+   never installs or repairs a driver, and silent app installations never
+   touch one.
+2. If you already use VB-CABLE, setup reuses it and the app can open its
+   control panel. The last-app uninstaller offers to remove it through the
+   vendor's official setup; keep it if another program or user needs it.
 3. Launch SoundCurrent EQ. It routes default playback through the standard
    cable while processing audio to the selected physical speakers or headphones.
    The **Automatic** output choice follows newly connected output devices;
@@ -171,12 +169,9 @@ step requires administrator approval; the equalizer itself runs as your user.
 The equalizer works with stereo playback. The Windows build currently uses
 the Windows shared-mode audio path and adapts to the selected endpoint's mix
 format and sample rate. Select the Windows default output after setup;
-VB-Audio's installer may change playback and recording defaults, so also
-check your preferred microphone. VB-CABLE is separate third-party software,
-with its own [license and donation terms](https://vb-audio.com/Services/licensing.htm).
-If useful, donate/pay for a license; professional deployments may require
-paid licenses. The bundled archive retains the vendor's original readme and
-license. The last-app uninstaller offers shared VB-CABLE removal through the official vendor setup; keep it if another program or user needs it.
+A driver's installer may change playback and recording defaults, so also
+check your preferred microphone. Virtual-audio drivers are separate third-party
+software with their own licenses and terms.
 
 For source builds, use Windows with Visual Studio 2022 C++ tools, CMake,
 7-Zip, and NSIS. In PowerShell 7 (`pwsh`), not Windows PowerShell 5.1, run:
