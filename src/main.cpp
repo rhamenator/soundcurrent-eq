@@ -2434,6 +2434,7 @@ public:
         refreshRow->addStretch();
         meterLine->addWidget(refreshPart);
         status_ = new QLabel(SC_TR("Equalizer is off. Your audio uses its normal output."));
+        if (noAudioRouteShown_) noteNoAudioRoute();  // the constructor found no route before this label existed
         status_->setWordWrap(true);
         status_->setObjectName("status");
         // The status shares the peak readout's row (as in Studio), saving a footer row for the page above.
@@ -4689,9 +4690,10 @@ private:
     // login start (--background) never open a dialog, and the status line is set only this once so
     // the periodic device refresh cannot overwrite other messages.
     void noteNoAudioRoute() {
+        // The status line is set as soon as the label exists, separately from the one-time dialog.
+        if (!noAudioRouteStatus_ && status_) { status_->setText(SC_TR("SoundCurrent needs a virtual audio endpoint to route your playback, and it does not install one. Install a virtual-audio driver from the website of its maker, then restart Windows."));noAudioRouteStatus_ = true; }
         if (noAudioRouteShown_) return;
         noAudioRouteShown_ = true;
-        if (status_) status_->setText(SC_TR("SoundCurrent needs a virtual audio endpoint to route your playback, and it does not install one. Install a virtual-audio driver from the website of its maker, then restart Windows."));
         for (const auto &arg : QCoreApplication::arguments())
             if (arg == "--ui-self-test" || arg == "--localization-ui-test" || arg == "--preview" || arg == "--background" || arg.startsWith("--windows-")) return;
         QTimer::singleShot(0, this, [this] {
@@ -4700,6 +4702,7 @@ private:
         });
     }
     bool noAudioRouteShown_ = false;
+    bool noAudioRouteStatus_ = false;
     // VB-CABLE settings only when VB-CABLE exists. The app never installs a driver.
     void updateSetupButtons() {
         const QDir folder(QCoreApplication::applicationDirPath());
