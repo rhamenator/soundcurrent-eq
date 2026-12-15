@@ -4662,6 +4662,20 @@ private:
         return *std::max_element(candidates.begin(), candidates.end(), soundcurrent::lessPreferredOutput<Device>);
     }
 
+    void noteOutput(const QString &name) {
+        if (name.isEmpty()) return;
+        recentOutputs_.removeAll(name);
+        recentOutputs_.prepend(name);
+    }
+
+    // Automatic's replacement for a device that went away. Without this it would take whichever
+    // device the system happens to list first, such as the built-in speakers.
+    Device fallbackDevice() const {
+        const auto recent = soundcurrent::mostRecentOutput<Device>(devices_, recentOutputs_);
+        return recent.name.isEmpty() ? bestDevice(devices_) : recent;
+    }
+    QStringList recentOutputs_;
+
     QList<Device> automaticChoices(const QList<Device> &candidates) const {
         QList<Device> result;
         for (const auto &device : candidates)
@@ -4830,6 +4844,9 @@ private:
             devices_ = latest;
             knownNames_.clear();
             for (const auto &device : devices_) knownNames_.append(device.name);
+            // Newest last wins: the device in use, then anything just plugged in.
+            noteOutput(audio_.target());
+            if (!initial) for (const auto &device : automaticChoices(added)) noteOutput(device.name);
             int index = outputCombo_->findData(selectedName);
             if (changed) {
                 outputCombo_->blockSignals(true);
@@ -4896,7 +4913,7 @@ private:
             Device desired;
             if (!selectedName.isEmpty() && index >= 0) desired = findDevice(selectedName);
             else if (!selectedName.isEmpty() && index < 0) {
-                desired = bestDevice(devices_);
+                desired = fallbackDevice();
                 status_->setText(SC_TR("Selected output was unplugged. Switched to automatic output."));
             } else if (const auto arrived = initial ? QList<Device>() : automaticChoices(added); !arrived.isEmpty()) {
                 desired = bestDevice(arrived);
@@ -4905,7 +4922,7 @@ private:
                 const auto current = defaultSink();
                 const auto followed = current != kSink ? findDevice(current) : Device();
                 if (!followed.name.isEmpty() && soundcurrent::automaticEligible(devices_, followed)) desired = followed;
-            } else desired = bestDevice(devices_);
+            } else desired = fallbackDevice();
             if (desired.name != audio_.target() || (sourceChanged && !desired.name.isEmpty())) {
 #ifdef Q_OS_WIN
                 // Free any microphone cable the new source takes before playback starts.
