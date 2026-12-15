@@ -2304,7 +2304,18 @@ public:
         loopbackCombo_->setSizePolicy(QSizePolicy::Expanding, QSizePolicy::Preferred);
         loopbackRow_->addWidget(loopbackCombo_, 1);
         deviceLayout->addWidget(loopbackRow_);
+        // Outside the row above, which is hidden while there is nothing to choose.
+        outputAsSource_ = new QCheckBox(SC_TR("Allow a real output as the playback source"));
+        outputAsSource_->setObjectName("outputAsSource");
+        outputAsSource_->setToolTip(SC_TR("Use without a virtual audio driver: choose a spare output with nothing connected, set to 48 kHz. Anything plugged into it also plays the unprocessed sound."));
+        outputAsSource_->setChecked(QSettings().value(kOutputAsSourceKey, false).toBool());
+        deviceLayout->addWidget(outputAsSource_);
         refreshLoopbackSources();
+        connect(outputAsSource_, &QCheckBox::toggled, this, [this](bool allowed) {
+            QSettings().setValue(kOutputAsSourceKey, allowed);
+            refreshDevices();
+            refreshInputs();
+        });
         // activated, not currentIndexChanged: choosing the item already shown
         // (the fallback while a saved source is unplugged) must still commit it.
         connect(loopbackCombo_, &QComboBox::activated, this, [this] { applyLoopbackSource(); });
@@ -3702,6 +3713,7 @@ private:
         inputCombo_->setEnabled(false);
         outputCombo_->setEnabled(false);
         if (loopbackCombo_) loopbackCombo_->setEnabled(false);
+        if (outputAsSource_) outputAsSource_->setEnabled(false);
         micPower_->setEnabled(false);
         microphone_.stop();
         calibrationStatus_->setText(SC_TR("Playing quiet test audio. Stop if it is uncomfortable."));
@@ -3724,6 +3736,7 @@ private:
             inputCombo_->setEnabled(true);
             outputCombo_->setEnabled(true);
             if (loopbackCombo_) loopbackCombo_->setEnabled(true);
+            if (outputAsSource_) outputAsSource_->setEnabled(true);
             micPower_->setEnabled(true);
             refreshInputs();
             calibrationStatus_->setText(SC_TR("Could not start the measurement."));
@@ -3749,6 +3762,7 @@ private:
         inputCombo_->setEnabled(true);
         outputCombo_->setEnabled(true);
         if (loopbackCombo_) loopbackCombo_->setEnabled(true);
+        if (outputAsSource_) outputAsSource_->setEnabled(true);
         micPower_->setEnabled(true);
         refreshInputs();
         if (cancelled) { calibrationStatus_->setText(SC_TR("Measurement stopped.")); return; }
@@ -4797,6 +4811,7 @@ private:
     QStringList loopbackSourceIds_;
 #endif
     QComboBox *loopbackCombo_ = nullptr;
+    QCheckBox *outputAsSource_ = nullptr;
 #ifdef Q_OS_WIN
     // A small local record of what routing saw, written only when it changes. It is for problems
     // that depend on someone's own devices, such as a newly plugged one not being followed.
