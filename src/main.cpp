@@ -3933,6 +3933,10 @@ private:
 
     void showPlaybackStatus(const Device &device) {
         status_->setText(SC_TR("On · Playing through %1").arg(device.description));
+#ifdef Q_OS_WIN
+        const auto picked = fallbackLoopbackSourceName();
+        if (!picked.isEmpty()) status_->setText(status_->text() + ' ' + SC_TR("No playback source was chosen, so %1 is being used. You can change it under Playback source.").arg(picked));
+#endif
     }
 
     void setupTray() {
@@ -4746,6 +4750,15 @@ private:
         // applies meanwhile. With neither, the placeholder asks for a choice.
         int index = loopbackCombo_->findData(saved);
         if (index < 0 && !builtIn.isEmpty()) index = 0;
+        const auto picked = fallbackLoopbackSourceName();
+        if (index < 0 && !picked.isEmpty()) {
+            index = loopbackCombo_->findData(customLoopbackSource());
+            // Say so once; while the equalizer is on, the playback status carries it.
+            if (status_ && !power_->isChecked() && picked != announcedSource_) {
+                announcedSource_ = picked;
+                status_->setText(SC_TR("No playback source was chosen, so %1 is being used. You can change it under Playback source.").arg(picked));
+            }
+        }
         loopbackCombo_->setCurrentIndex(index);
         if (loopbackRow_) loopbackRow_->setVisible(loopbackCombo_->count() > 0);
         updateSetupButtons();
@@ -4767,6 +4780,7 @@ private:
         });
     }
     bool noAudioRouteShown_ = false;
+    QString announcedSource_;
     bool noAudioRouteStatus_ = false;
     // VB-CABLE settings only when VB-CABLE exists. The app never installs a driver.
     void updateSetupButtons() {
